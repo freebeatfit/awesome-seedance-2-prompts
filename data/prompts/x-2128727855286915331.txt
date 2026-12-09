@@ -1,0 +1,35 @@
+Create a high-quality, cinematic 2D hand-drawn animated adventure inside a gigantic toy store on Christmas Eve. Rich warm colors, expressive characters, beautifully detailed backgrounds, fluid animation, dynamic camera movements, glowing Christmas lights, magical atmosphere and premium feature-film quality. 16:9, 4K.
+
+**CHARACTER CONSISTENCY:**
+One energetic miniature delivery boy (1:6 scale), with rosy cheeks, messy brown hair, green knitted beanie with a red pom-pom, red puffer jacket, brown cargo pants, brown boots and a tiny gold-ribbon-wrapped gift strapped to his back. Maintain identical appearance, proportions and tiny scale throughout.
+
+**STORY:**
+
+The adventure begins in a magical toy store at 11:58 PM. A giant cuckoo clock ticks as the boy checks his delivery card pointing toward the enormous Christmas tree.
+
+He races across wooden blocks, jumps onto a moving toy train, runs across its carriages and ducks through a tunnel. He climbs an enormous teddy bear and slides down its fluffy belly, landing on board games.
+
+He runs across a giant toy piano, hopping between musical keys, then rides a spinning top onto a shelf of building-block castles. Grabbing a paper airplane, he launches into the air, weaving between Christmas ornaments, fairy lights and spinning toy planets.
+
+He dodges a marching wind-up soldier before spiraling downward, landing on a miniature race car. He speeds through a steep loop, crashes softly into plush toys and launches into the air, catching a strand of tinsel on the giant Christmas tree.
+
+**ENDING:**
+
+He climbs the final branch and places his tiny gift beneath the glowing golden star. The clock strikes midnight, its cuckoo bird pops out, and snow begins falling outside.
+
+He proudly poses as the camera pulls back, revealing the enormous toy store and an ordinary-sized family admiring the Christmas tree through the frosted window. His miniature size creates the final visual surprise.
+
+**ON-SCREEN TEXT:**
+
+"THE BIGGEST GIFTS COME IN SMALL PACKAGES."
+
+"MERRY CHRISTMAS."
+
+**ANIMATION & SOUND:**
+
+Fast-paced 2D tracking shots, dramatic perspectives, squash-and-stretch, expressive poses, smooth transitions and layered parallax. Warm reflections and cinematic lighting.
+
+Joyful orchestral Christmas music with sleigh bells, clock ticking, toy train sounds, piano notes, airplane whooshes, race car effects, rustling tinsel and a magical midnight chime.
+
+**NEGATIVE PROMPT:**
+No 3D, CGI, photorealism, live-action, anime, character duplication, outfit changes, inconsistent scale, distorted anatomy, random scene changes, static shots, narration, subtitles or recognizable copyrighted characters.

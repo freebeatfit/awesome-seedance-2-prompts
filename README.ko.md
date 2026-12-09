@@ -1,0 +1,6252 @@
+[English](README.md) | [Português](README.pt.md) | [Español](README.es.md) | [日本語](README.ja.md) | **한국어** | [Deutsch](README.de.md) | [Français](README.fr.md) | [简体中文](README.zh-CN.md)
+
+# Awesome Seedance 2.0 / 2.5 Prompts
+
+<p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087386090315616601&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087386090315616601.jpg" width="240" alt="Cyberpunk holographic dance performance through hand-framed portals" title="Cyberpunk holographic dance performance through hand-framed portals"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083422886686031982&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083422886686031982.jpg" width="240" alt="Two-idol K-pop music video, shot by shot" title="Two-idol K-pop music video, shot by shot"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084992037313507340&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084992037313507340.jpg" width="240" alt="Luxury pop duo editorial music video" title="Luxury pop duo editorial music video"></a></p>
+<p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107685928647160275&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107685928647160275.jpg" width="240" alt="Tree guardian summoned against a dark-fantasy demon horde" title="Tree guardian summoned against a dark-fantasy demon horde"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020687040853975223&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020687040853975223.jpg" width="240" alt="Rainy Street Breakup &amp; Ring Reveal Mini-Drama" title="Rainy Street Breakup &amp; Ring Reveal Mini-Drama"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118187360525414673&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118187360525414673.jpg" width="240" alt="Thirty-second tsunami motorboat rescue in a coastal village" title="Thirty-second tsunami motorboat rescue in a coastal village"></a></p>
+<p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108760866422415701&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108760866422415701.jpg" width="240" alt="Subway train-door shatter and dustbin payback" title="Subway train-door shatter and dustbin payback"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113841913065615450&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113841913065615450.jpg" width="240" alt="Seoul subway platform coffee-splash and bin-slam comedy" title="Seoul subway platform coffee-splash and bin-slam comedy"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079189509586260101&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079189509586260101.jpg" width="240" alt="A beach day filmed on a phone" title="A beach day filmed on a phone"></a></p>
+
+**크리에이터 133명의 프롬프트 330개, 매일 업데이트**
+
+**[▶ 지금 영상 만들기 →](https://freebeat.ai/seedance-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+ByteDance의 Seedance 2.0 및 **Seedance 2.5**(고속 버전 **Seedance 2.5 Flash** 포함)는 **최대 30초의 480p–1080p 영상과 네이티브 사운드·대사·립싱크**를 함께 생성하며, 최대 **50개의 참조 자료**(이미지 30, 영상 10, 오디오 10)와 텍스트·이미지·멀티 참조·영상 편집/연장 모드를 지원합니다.
+
+자매 목록: [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
+
+## 프롬프트 복사 또는 Freebeat에서 원클릭
+
+|  | 프롬프트 복사 | Freebeat에서 열기 |
+| --- | --- | --- |
+| **프롬프트** | 복사, 붙여넣기, 수정 | 이미 입력됨, 생성만 클릭 |
+| **참조 자료** | 지원하는 도구 직접 찾기 | 텍스트, 이미지, 영상, 오디오 |
+| **화면 비율** | 직접 설정 | 21:9 · 16:9 · 4:3 · 1:1 · 3:4 · 9:16 한 번의 탭으로 |
+| **뮤직비디오** | 직접 편집 | 어떤 곡이든 뮤직비디오로 |
+| **시작** | 도구마다 새 계정 만들기 | 최대 **1,300 무료 크레딧** |
+
+## 목차
+
+- [뮤직비디오와 공연](#music-videos) (9)
+- [액션과 모험](#action) (61)
+- [단편 영화](#short-films) (45)
+- [애니메이션과 판타지](#animation) (53)
+- [광고와 패션](#ads-fashion) (70)
+- [대화와 코미디](#dialogue-comedy) (13)
+- [일상](#everyday-life) (38)
+- [카메라 움직임과 효과](#camera-effects) (37)
+- [기타](#more) (4)
+- [스킬 설치](#install-as-a-skill)
+- [프롬프트 추가](#add-a-prompt)
+
+<a id="music-videos"></a>
+## 뮤직비디오와 공연
+
+<a id="x-2087386090315616601"></a>
+### Cyberpunk holographic dance performance through hand-framed portals
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087386090315616601&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087386090315616601.jpg" width="260" alt="Cyberpunk holographic dance performance through hand-framed portals" title="Cyberpunk holographic dance performance through hand-framed portals"></a>
+
+[@Aqsahere_](https://x.com/Aqsahere_/status/2087386090315616601) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087386090315616601&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Setting: A cozy modern indoor room with warm ambient lighting, stylish wall posters, a hanging pendant lamp, and contemporary furniture, filmed with a cinematic handheld camera look.
+
+Subject: A young woman with long dark hair wearing a gray oversize…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2087386090315616601)
+
+</details>
+
+<a id="x-2083422886686031982"></a>
+### Two-idol K-pop music video, shot by shot
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083422886686031982&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083422886686031982.jpg" width="260" alt="Two-idol K-pop music video, shot by shot" title="Two-idol K-pop music video, shot by shot"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2083422886686031982) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083422886686031982&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+30-second ultra-realistic K-pop MV featuring two young East Asian women with flawless synchronization, cinematic lighting, glossy skin, realistic hair and fabric physics, natural body motion, and 4K live-action quality. Vibrant hot pink, electric blu…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2083422886686031982)
+
+</details>
+
+<a id="x-2084992037313507340"></a>
+### Luxury pop duo editorial music video
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084992037313507340&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084992037313507340.jpg" width="260" alt="Luxury pop duo editorial music video" title="Luxury pop duo editorial music video"></a>
+
+[@ZaraIrahh](https://x.com/ZaraIrahh/status/2084992037313507340) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084992037313507340&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a premium 30-second cinematic pop music video in 16:9 landscape with blockbuster production quality.
+
+The video features one female pop superstar and one male pop singer with youthful, attractive faces, expressive eyes, natural skin texture, c…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2084992037313507340)
+
+</details>
+
+<a id="x-2087744765341159503"></a>
+### Vibrant K-pop stage performance
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087744765341159503&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087744765341159503.jpg" width="260" alt="Vibrant K-pop stage performance" title="Vibrant K-pop stage performance"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2087744765341159503) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087744765341159503&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A vibrant K-pop stage performance under bright purple and pink LED lights. Three young East Asian women idols with long dark hair stand in a line on stage, wearing headset microphones and stylish crop tops.
+
+Characters and outfits:…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2087744765341159503)
+
+</details>
+
+<a id="x-2095734903883342292"></a>
+### Neon-lit stage K-pop dance performance with beat sync
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095734903883342292&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2095734903883342292.jpg" width="260" alt="Neon-lit stage K-pop dance performance with beat sync" title="Neon-lit stage K-pop dance performance with beat sync"></a>
+
+[@CaliraVal](https://x.com/CaliraVal/status/2095734903883342292) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095734903883342292&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic K-pop dance performance on a futuristic dark stage illuminated by vibrant purple and magenta neon lights. A confident female dancer with a high ponytail, wearing a fitted white crop top and oversized electric-blue pants, performs sharp, p…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2095734903883342292)
+
+</details>
+
+<a id="x-2085220491233775930"></a>
+### One Life in My Day hip-hop music video
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085220491233775930&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2085220491233775930.jpg" width="260" alt="One Life in My Day hip-hop music video" title="One Life in My Day hip-hop music video"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2085220491233775930) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085220491233775930&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use the uploaded reference image as the exact character reference. Preserve her facial identity, eye color, skin tone, hairstyle, makeup, body proportions, and overall appearance throughout the video. She has long black hair in a sleek high ponytail …
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2085220491233775930)
+
+</details>
+
+<a id="x-2084962268505370835"></a>
+### Industrial studio hip-hop performance
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084962268505370835&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084962268505370835.jpg" width="260" alt="Industrial studio hip-hop performance" title="Industrial studio hip-hop performance"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2084962268505370835) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084962268505370835&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use the uploaded reference image as the exact character reference. Preserve her facial identity, eye color, skin tone, hairstyle, makeup, body proportions, and overall appearance throughout the video. She has long black hair in a sleek high ponytail …
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2084962268505370835)
+
+</details>
+
+<a id="x-2087373534985412906"></a>
+### K-pop dance studio behind-the-scenes selfie vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087373534985412906&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087373534985412906.jpg" width="260" alt="K-pop dance studio behind-the-scenes selfie vlog" title="K-pop dance studio behind-the-scenes selfie vlog"></a>
+
+[@mehvishs25](https://x.com/mehvishs25/status/2087373534985412906) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087373534985412906&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a hyper-realistic 15-second behind-the-scenes vlog filmed by a young Korean woman on a modern flagship smartphone using the front-facing camera. She records herself throughout the rehearsal in a natural, spontaneous way. The phone itself shoul…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#x-2087373534985412906)
+
+</details>
+
+<a id="bytedance-crystal-ball-matchcut"></a>
+### Crystal ball electronic-beat match-cut montage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-crystal-ball-matchcut&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/bytedance-crystal-ball-matchcut.jpg" width="260" alt="Crystal ball electronic-beat match-cut montage" title="Crystal ball electronic-beat match-cut montage"></a>
+
+[@ByteDance Seed](https://seed.bytedance.com/en/seedance2_5) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-crystal-ball-matchcut&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+一部配合动感电子节拍的快节奏、电影级无缝转场（Match-cut）短片。画面正中始终固定一颗完美无瑕的水晶球，内部刻有发光的‘seedance’标志。水晶球保持极致对焦，随着强劲的音乐鼓点，背景高速无缝切换：
+场景1： 微距特写，电影质感的水花在水晶球周围飞溅，折射复杂光影。
+场景2： 晨间复古咖啡馆，水晶球置于原木桌面，背景是升腾的咖啡热气与窗外模糊的通勤人流。…
+```
+
+[전체 프롬프트 보기](prompts/music-videos.md#bytedance-crystal-ball-matchcut)
+
+</details>
+
+<a id="action"></a>
+## 액션과 모험
+
+<a id="x-2107685928647160275"></a>
+### Tree guardian summoned against a dark-fantasy demon horde
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107685928647160275&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107685928647160275.jpg" width="260" alt="Tree guardian summoned against a dark-fantasy demon horde" title="Tree guardian summoned against a dark-fantasy demon horde"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2107685928647160275) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107685928647160275&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic dark fantasy battle, 16:9, photoreal, shallow depth of field, anamorphic lens, moody teal-grey and fiery orange color grade, drifting embers and smoke. A young woman with short wavy brown hair in an emerald green dress is dragged across cra…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2107685928647160275)
+
+</details>
+
+<a id="x-2107346452494381298"></a>
+### Thirty-second suburban outbreak and neighborhood fightback
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107346452494381298&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107346452494381298.jpg" width="260" alt="Thirty-second suburban outbreak and neighborhood fightback" title="Thirty-second suburban outbreak and neighborhood fightback"></a>
+
+[@auqibhabib](https://x.com/auqibhabib/status/2107346452494381298) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107346452494381298&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic horror-action short film, opens with an instant attack, no slow build, grounded practical-effects style, maximum dynamic camera work. Setting: a quiet suburban street at dusk, a small group of neighbors gathered outside their homes. Muted a…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2107346452494381298)
+
+</details>
+
+<a id="x-2092285935056568787"></a>
+### A mage freezes a storm and rewinds the forest
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092285935056568787&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092285935056568787.jpg" width="260" alt="A mage freezes a storm and rewinds the forest" title="A mage freezes a storm and rewinds the forest"></a>
+
+[@minuitIA](https://x.com/minuitIA/status/2092285935056568787) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092285935056568787&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second multi-shot 16:9 ultra-photorealistic live-action cinematic fantasy sequence.
+The sequence must look like a real high-end live-action film scene shot on location with a real performer and practical wardrobe. Absolute photographic re…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2092285935056568787)
+
+</details>
+
+<a id="x-2020717903134204344"></a>
+### Godzilla-Sized Orange Cat Stuck Between Skyscrapers
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020717903134204344&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020717903134204344.jpg" width="260" alt="Godzilla-Sized Orange Cat Stuck Between Skyscrapers" title="Godzilla-Sized Orange Cat Stuck Between Skyscrapers"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2020717903134204344) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020717903134204344&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【风格】伪纪录片（Mockumentary），手机Vlog视角，超写实CG与实景合成，8K画质，毛发物理模拟完美。 【时长】15秒 【场景】重庆洪崖洞或繁华的立交桥路口（具有魔幻8D城市感）。 [00:00-00:05] 镜头1：视觉奇观（The Reveal）。 画面是熙熙攘攘的城市街道。镜头抬起，赫然发现一只**体型如哥斯拉般巨大的橘猫**（Orange Tabby Cat），正卡在两栋摩天大楼中间。 动作：巨猫因为太胖，被卡住了，一脸委屈地挥动着巨大的爪子，试图把自己拔出来。 细节：猫毛在…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2020717903134204344)
+
+</details>
+
+<a id="x-2093162800747282739"></a>
+### Hand-to-hand fight in a tiled subway station
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093162800747282739&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2093162800747282739.jpg" width="260" alt="Hand-to-hand fight in a tiled subway station" title="Hand-to-hand fight in a tiled subway station"></a>
+
+[@laviniavelle](https://x.com/laviniavelle/status/2093162800747282739) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093162800747282739&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A dynamic, cinematic action scene set inside a underground subway station. A young East Asian woman with long black hair, wearing a white tank top and blue jeans, is launched back-first into a large tiled column, causing the pillar to crack violently…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2093162800747282739)
+
+</details>
+
+<a id="x-2021610292979876208"></a>
+### Water Dragon vs Golden Lightning Sword Duel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021610292979876208&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2021610292979876208.jpg" width="260" alt="Water Dragon vs Golden Lightning Sword Duel" title="Water Dragon vs Golden Lightning Sword Duel"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2021610292979876208) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021610292979876208&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+真人漫改·呼吸法决战（15秒·超燃特效版）
+【核心看点】：水之呼吸（蓝色水龙） VS 雷之呼吸（金色闪电），真人极速对决。
+…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2021610292979876208)
+
+</details>
+
+<a id="x-2100444829880914240"></a>
+### A martial artist in a Korean courtyard
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100444829880914240&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2100444829880914240.jpg" width="260" alt="A martial artist in a Korean courtyard" title="A martial artist in a Korean courtyard"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2100444829880914240) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100444829880914240&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Ultra-realistic cinematic scene of a fierce young woman standing confidently in a traditional Korean martial-arts courtyard, wearing a black martial-arts uniform with a white collar, short dark hair moving naturally in the wind, intense focused expre…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2100444829880914240)
+
+</details>
+
+<a id="x-2020688711172620665"></a>
+### Helicopter Arrival Twist at Luxury Wedding
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020688711172620665&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020688711172620665.jpg" width="260" alt="Helicopter Arrival Twist at Luxury Wedding" title="Helicopter Arrival Twist at Luxury Wedding"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2020688711172620665) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020688711172620665&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【风格】国产神豪爽剧（Viral CEO Drama），竖屏构图（Portrait Mode），高饱和度滤镜，极致的面部特写，情绪大开大合。 【时长】15秒 【角色】被羞辱的新郎（穿着廉价西装，眼神隐忍不发）VS 刻薄丈母娘（满身珠宝，一脸嫌弃）。 [00:00-00:05] 镜头1：极致羞辱（Humiliation）。 豪华婚礼现场。丈母娘当着众人的面，将一纸“退婚书”狠狠摔在男主胸口，周围宾客哄堂大笑。 【动作】丈母娘手指戳着男主的额头。 【对白口型指导】“没车没房还想娶我女儿？拿着这一百块…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2020688711172620665)
+
+</details>
+
+<a id="x-2119095636331024796"></a>
+### White-Mecha Angel &amp; Glowing Crystal Core in Ruins
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119095636331024796&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119095636331024796.jpg" width="260" alt="White-Mecha Angel &amp; Glowing Crystal Core in Ruins" title="White-Mecha Angel &amp; Glowing Crystal Core in Ruins"></a>
+
+[@NoshiiAILab](https://x.com/NoshiiAILab/status/2119095636331024796) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119095636331024796&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Seedance 2.0
+
+• Core Theme:…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2119095636331024796)
+
+</details>
+
+<a id="x-2099725642736845113"></a>
+### An action heroine bursts out of a subway pillar
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2099725642736845113&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2099725642736845113.jpg" width="260" alt="An action heroine bursts out of a subway pillar" title="An action heroine bursts out of a subway pillar"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2099725642736845113) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2099725642736845113&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a 20-second cinematic video in a realistic Korean action-drama style, featuring a stylish young Korean woman with long black hair, a white sleeveless top, and relaxed blue jeans. The scene begins inside a quiet underground Korean subway stati…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2099725642736845113)
+
+</details>
+
+<a id="x-2108503425277391053"></a>
+### A woman and a baby dragon hiding under laundry
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108503425277391053&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108503425277391053.jpg" width="260" alt="A woman and a baby dragon hiding under laundry" title="A woman and a baby dragon hiding under laundry"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2108503425277391053) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108503425277391053&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautiful young adult woman with long, dark brown hair, wearing an elegant cream-colored medieval dress and a dark brown shawl. She is standing in a rustic stone courtyard beside…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2108503425277391053)
+
+</details>
+
+<a id="x-2100417339716141116"></a>
+### A warrior and a dragon fight in a stormy sky
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100417339716141116&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2100417339716141116.jpg" width="260" alt="A warrior and a dragon fight in a stormy sky" title="A warrior and a dragon fight in a stormy sky"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2100417339716141116) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100417339716141116&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second cinematic fantasy battle video matching the reference: 0–1s, a futuristic armored warrior floats in a dark stormy sky while a huge black dragon flies behind him; 1–2s, glowing blue energy surrounds the warrior as the camera slowly …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2100417339716141116)
+
+</details>
+
+<a id="x-2102572922674225517"></a>
+### A pink-haired girl falls and wakes with golden eyes
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102572922674225517&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2102572922674225517.jpg" width="260" alt="A pink-haired girl falls and wakes with golden eyes" title="A pink-haired girl falls and wakes with golden eyes"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2102572922674225517) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102572922674225517&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a dramatic top-down shot of a pink-haired anime-style girl falling through a futuristic glass skyscraper at night, surrounded by reflections, lights, and intense motion blur. The camera rapidly rotates and follows her descent, then cut to a d…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2102572922674225517)
+
+</details>
+
+<a id="x-2104390191352103147"></a>
+### A heroine with mechanical wings fights a giant beast
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2104390191352103147&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2104390191352103147.jpg" width="260" alt="A heroine with mechanical wings fights a giant beast" title="A heroine with mechanical wings fights a giant beast"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2104390191352103147) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2104390191352103147&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 31-second ultra-realistic cinematic action sequence set in a destroyed modern city, featuring a powerful female superhero in a sleek black futuristic armored suit with glowing red details, running through a city street as a massive explosion…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2104390191352103147)
+
+</details>
+
+<a id="x-2092121112746287527"></a>
+### A warrior and a white dragon shatter a molten orb
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092121112746287527&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092121112746287527.jpg" width="260" alt="A warrior and a white dragon shatter a molten orb" title="A warrior and a white dragon shatter a molten orb"></a>
+
+[@Zyrellix](https://x.com/Zyrellix/status/2092121112746287527) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092121112746287527&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic dark fantasy epic video in 8K resolution. Extreme macro close-up of a female warrior's eye, iris reflecting a burning molten celestial orb swirling inside dark storm clouds. Low-angle tracking shot as an East Asian female warrior clad in …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2092121112746287527)
+
+</details>
+
+<a id="x-2092828997662978051"></a>
+### A dragon rider strikes an armored giant
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092828997662978051&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092828997662978051.jpg" width="260" alt="A dragon rider strikes an armored giant" title="A dragon rider strikes an armored giant"></a>
+
+[@Zyrellix](https://x.com/Zyrellix/status/2092828997662978051) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092828997662978051&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A low-angle dynamic action tracking shot in a apocalyptic, ruined city modern urban setting at night with smoke, fire, and glowing searchlights. A massive dark dragon with glowing neon blue dorsal spines flies low over city streets. A giant armor-cla…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2092828997662978051)
+
+</details>
+
+<a id="x-2109137173224337478"></a>
+### A silver-haired warrior charges with a flaming spear
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109137173224337478&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109137173224337478.jpg" width="260" alt="A silver-haired warrior charges with a flaming spear" title="A silver-haired warrior charges with a flaming spear"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2109137173224337478) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109137173224337478&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a 15-second ultra-realistic cinematic fantasy action video featuring a powerful female warrior with long silver hair, glowing golden eyes, and a stylish black battle outfit, holding a massive spear surrounded by blazing orange flames. She rus…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2109137173224337478)
+
+</details>
+
+<a id="x-2121113408485617748"></a>
+### Jet-Ski Shark Circle &amp; Dramatic Orca Rescue
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121113408485617748&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121113408485617748.jpg" width="260" alt="Jet-Ski Shark Circle &amp; Dramatic Orca Rescue" title="Jet-Ski Shark Circle &amp; Dramatic Orca Rescue"></a>
+
+[@AvelyrahnAI](https://x.com/AvelyrahnAI/status/2121113408485617748) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121113408485617748&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic 4K action shot, low-angle perspective. A young blonde woman in a school uniform and life jacket rides a high-speed jet ski tearing across the ocean surface. Encircling the area is a massive circle of dozens of great white sharks surrounding…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2121113408485617748)
+
+</details>
+
+<a id="x-2112389039341113538"></a>
+### Escaping a war-torn city with a rifle
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112389039341113538&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2112389039341113538.jpg" width="260" alt="Escaping a war-torn city with a rifle" title="Escaping a war-torn city with a rifle"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2112389039341113538) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112389039341113538&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 28-second vertical 9:16 photorealistic cinematic action video featuring a young Korean woman with long black hair, wearing an oversized white T-shirt and casual shorts, running through a modern city under attack.
+Show her sprinting across a …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2112389039341113538)
+
+</details>
+
+<a id="x-2100088243492385019"></a>
+### A struggle and chase on a rainy street
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100088243492385019&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2100088243492385019.jpg" width="260" alt="A struggle and chase on a rainy street" title="A struggle and chase on a rainy street"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2100088243492385019) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100088243492385019&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second cinematic, ultra-realistic live-action video set on a rainy city street at night, with wet roads reflecting streetlights and passing car headlights. Show a person walking alone along the sidewalk in the heavy rain, carrying a shoul…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2100088243492385019)
+
+</details>
+
+<a id="x-2092195435385630983"></a>
+### A toy dragon grows into a giant in a river
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092195435385630983&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092195435385630983.jpg" width="260" alt="A toy dragon grows into a giant in a river" title="A toy dragon grows into a giant in a river"></a>
+
+[@RuzainaMeer](https://x.com/RuzainaMeer/status/2092195435385630983) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092195435385630983&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+15-Second Realistic Dragon Transformation Prompt Create a 15-second ultra-realistic cinematic fantasy sequence featuring an adult woman in her 20s playing with a small toy dragon beside a crystal-clear river deep inside a lush, mysterious forest. Sce…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2092195435385630983)
+
+</details>
+
+<a id="x-2113128549930729895"></a>
+### An acrobat leaps across poles above a lake
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113128549930729895&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113128549930729895.jpg" width="260" alt="An acrobat leaps across poles above a lake" title="An acrobat leaps across poles above a lake"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2113128549930729895) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113128549930729895&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create it 30-second video featuring a breathtaking cinematic acrobatic performance above a beautiful turquoise lake surrounded by lush green mountains, misty cliffs, and soft cloudy skies. A graceful female acrobat wearing a flowing white outfit perf…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2113128549930729895)
+
+</details>
+
+<a id="x-2082761095538790899"></a>
+### A dancer summons golden energy in a temple
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2082761095538790899&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2082761095538790899.jpg" width="260" alt="A dancer summons golden energy in a temple" title="A dancer summons golden energy in a temple"></a>
+
+[@Inshrah_ali_](https://x.com/Inshrah_ali_/status/2082761095538790899) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2082761095538790899&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Inside an enormous ancient temple with towering stone pillars, cracked marble floors, floating dust particles, and powerful beams of sunlight streaming through the ceiling, a beautiful young female martial artist wearing an elegant flowing pink hanfu…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2082761095538790899)
+
+</details>
+
+<a id="x-2108380075796418791"></a>
+### A dragon chases a woman through a container port
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108380075796418791&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108380075796418791.jpg" width="260" alt="A dragon chases a woman through a container port" title="A dragon chases a woman through a container port"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2108380075796418791) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108380075796418791&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 45-second ultra-realistic cinematic action video set in a large shipping container port at dusk, with wet concrete reflecting dramatic blue-gray skies and industrial lights. A young woman with long dark hair, wearing a white sleeveless crop …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2108380075796418791)
+
+</details>
+
+<a id="x-2126537953014886782"></a>
+### Giant white eagle rescue in snowy ruins
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126537953014886782&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2126537953014886782.jpg" width="260" alt="Giant white eagle rescue in snowy ruins" title="Giant white eagle rescue in snowy ruins"></a>
+
+[@laviniavelle](https://x.com/laviniavelle/status/2126537953014886782) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126537953014886782&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+High budget 3D CGI fantasy action sequence in a vast snowy mountain valley surrounded by jagged snow capped peaks, drifting snowfall, and ruined stone pillars anchored to the frozen ground by heavy iron chains under a moody overcast sky with cold sla…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2126537953014886782)
+
+</details>
+
+<a id="x-2111646777187450940"></a>
+### A lion leaps at a woman taking photos at the zoo
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111646777187450940&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2111646777187450940.jpg" width="260" alt="A lion leaps at a woman taking photos at the zoo" title="A lion leaps at a woman taking photos at the zoo"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2111646777187450940) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111646777187450940&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 20-second cinematic, ultra-realistic AI video featuring a young Korean woman with long, dark, slightly wavy hair, wearing a white blouse and dark pants. Begin with a close-up of her sitting beside a window, looking thoughtfully at her smartp…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2111646777187450940)
+
+</details>
+
+<a id="x-2102260032348078455"></a>
+### Running through an old Korean market in hanbok
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102260032348078455&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2102260032348078455.jpg" width="260" alt="Running through an old Korean market in hanbok" title="Running through an old Korean market in hanbok"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2102260032348078455) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102260032348078455&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a beautiful Korean girl walking confidently through a traditional Korean marketplace, wearing an elegant historical outfit, with long black hair flowing naturally and a detailed ancient Korean street surrounding her. At one second, the camera…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2102260032348078455)
+
+</details>
+
+<a id="x-2106938584431526162"></a>
+### A tiger warrior fights in burning ruins
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106938584431526162&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106938584431526162.jpg" width="260" alt="A tiger warrior fights in burning ruins" title="A tiger warrior fights in burning ruins"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2106938584431526162) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106938584431526162&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic 14.6-second action scene featuring a powerful anthropomorphic orange tiger warrior in a destroyed city surrounded by smoke, fire, and collapsing buildings. The tiger aggressively faces an opponent in the opening shot, then suddenly…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2106938584431526162)
+
+</details>
+
+<a id="x-2104754431434887271"></a>
+### Water and fire warriors clash in sunset ruins
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2104754431434887271&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2104754431434887271.jpg" width="260" alt="Water and fire warriors clash in sunset ruins" title="Water and fire warriors clash in sunset ruins"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2104754431434887271) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2104754431434887271&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a 15-second cinematic fantasy battle scene in a ruined ancient city at sunset, with dramatic golden skies, burning buildings, smoke, and destroyed stone structures. A powerful blue-clad female warrior with dark hair faces a fierce female fire…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2104754431434887271)
+
+</details>
+
+<a id="x-2105162931847807476"></a>
+### A swordswoman in red fights at night in a village
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105162931847807476&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2105162931847807476.jpg" width="260" alt="A swordswoman in red fights at night in a village" title="A swordswoman in red fights at night in a village"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2105162931847807476) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105162931847807476&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second cinematic, ultra-realistic wuxia-style video set at night in an ancient Chinese village, with traditional wooden buildings, a stone-paved street, a small arched bridge, misty mountains in the background, and many glowing red lanter…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2105162931847807476)
+
+</details>
+
+<a id="x-2091546827212636576"></a>
+### A motorcycle carving a mountain road
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091546827212636576&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2091546827212636576.jpg" width="260" alt="A motorcycle carving a mountain road" title="A motorcycle carving a mountain road"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2091546827212636576) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091546827212636576&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an explosive, high-speed motorcycle action sequence in 16:9, 24fps, exactly 16 distinct cuts, total runtime ≈ 16–17 seconds.
+
+A lone rider in a light green helmet and dark riding gear pilots a babypink sportbike along a narrow, winding paved m…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2091546827212636576)
+
+</details>
+
+<a id="x-2090083594622435553"></a>
+### A street girl transforms into a mech to fight a demon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2090083594622435553&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2090083594622435553.jpg" width="260" alt="A street girl transforms into a mech to fight a demon" title="A street girl transforms into a mech to fight a demon"></a>
+
+[@AvelyrahnAI](https://x.com/AvelyrahnAI/status/2090083594622435553) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2090083594622435553&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Scene Setup: A cinematic tracking shot of a young woman with dark hair, wearing wireless headphones and a white tank top, walking down a bustling, wet-paved European city street while looking at her smartphone.
+
+The Threat: She stops and looks up tow…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2090083594622435553)
+
+</details>
+
+<a id="x-2091215411341930633"></a>
+### A martial arts fight inside a jewelry boutique
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091215411341930633&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2091215411341930633.jpg" width="260" alt="A martial arts fight inside a jewelry boutique" title="A martial arts fight inside a jewelry boutique"></a>
+
+[@mimu_ai1](https://x.com/mimu_ai1/status/2091215411341930633) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091215411341930633&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A dynamic, cinematic action sequence inside a luxury jewelry boutique at night. A confident young woman with long dark hair, olive skin, and sharp green eyes is the hero. She wears an elegant emerald silk evening gown and gold earrings. Three masked …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2091215411341930633)
+
+</details>
+
+<a id="x-2094297733175902349"></a>
+### Holding back flying debris in a quake-hit city
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2094297733175902349&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2094297733175902349.jpg" width="260" alt="Holding back flying debris in a quake-hit city" title="Holding back flying debris in a quake-hit city"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2094297733175902349) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2094297733175902349&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Ultra-realistic cinematic disaster scene in a modern city, a brave young woman in a dark brown coat stands in the foreground with one hand raised, facing massive chunks of concrete and debris floating through the air after a devastating earthquake. D…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2094297733175902349)
+
+</details>
+
+<a id="x-2080593896451473497"></a>
+### FPV flight from a spaceship cockpit
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080593896451473497&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080593896451473497.jpg" width="260" alt="FPV flight from a spaceship cockpit" title="FPV flight from a spaceship cockpit"></a>
+
+[@LudovicCreator](https://x.com/LudovicCreator/status/2080593896451473497) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080593896451473497&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Immersive first-person spaceship cockpit perspective, no visible pilot, no HUD, no interface, only the view through the canopy. The spacecraft launches into deep space with overwhelming acceleration, immediately performing violent high-G maneuvers. T…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2080593896451473497)
+
+</details>
+
+<a id="x-2083430135152209926"></a>
+### Wuxia action comedy in a period inn
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083430135152209926&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083430135152209926.jpg" width="260" alt="Wuxia action comedy in a period inn" title="Wuxia action comedy in a period inn"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2083430135152209926) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083430135152209926&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【风格】武侠电影级动作喜剧（Wuxia Action Comedy），古风客栈实景，8K，达芬奇高级调色，升格慢动作与快剪结合，真实布料与木屑物理，横屏16:9
+【时长】30秒
+【场景】古风江湖客栈大堂，木桌长凳、红灯笼、蒸笼冒热气，梁柱交错，光从窗棂斜射带浮尘…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2083430135152209926)
+
+</details>
+
+<a id="x-2089244905960821226"></a>
+### One-shot jet attack on a sea monster
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089244905960821226&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089244905960821226.jpg" width="260" alt="One-shot jet attack on a sea monster" title="One-shot jet attack on a sea monster"></a>
+
+[@Weeleey6](https://x.com/Weeleey6/status/2089244905960821226) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089244905960821226&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Pilot = a fighter pilot around 35, rugged focused face with light stubble, sharp determined eyes, wearing a helmet with visor and oxygen mask, full flight suit. Intense and battle-focused. Face per reference. Appearance only.
+
+Seabaycity = a modern c…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2089244905960821226)
+
+</details>
+
+<a id="x-2083098671609241666"></a>
+### Thirty seconds of action in one unbroken take
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083098671609241666&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083098671609241666.jpg" width="260" alt="Thirty seconds of action in one unbroken take" title="Thirty seconds of action in one unbroken take"></a>
+
+[@tanabe_fragm](https://x.com/tanabe_fragm/status/2083098671609241666) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083098671609241666&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+---------------
+A photorealistic live-action 30-second uninterrupted one-shot action sequence, presented in native 16:9 widescreen cinematic format. Designed specifically for a full-width IMAX composition with an epic sense of horizontal scale. Visua…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2083098671609241666)
+
+</details>
+
+<a id="x-2119302185263743113"></a>
+### Electric-Scythe Subway Skeleton Slasher Combo
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119302185263743113&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119302185263743113.jpg" width="260" alt="Electric-Scythe Subway Skeleton Slasher Combo" title="Electric-Scythe Subway Skeleton Slasher Combo"></a>
+
+[@liluocheng13](https://x.com/liluocheng13/status/2119302185263743113) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119302185263743113&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+0–3秒：瞬杀突进
+
+在脏乱、霓虹灯闪烁的黑暗地铁内，手持镰刀的华丽女子原地爆冲，侧后方镜头以极限速度向前推进，径向动态模糊拉满。…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2119302185263743113)
+
+</details>
+
+<a id="x-2125631977210720296"></a>
+### Lone Black Knight vs Giant Magma Stone Monster
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125631977210720296&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125631977210720296.jpg" width="260" alt="Lone Black Knight vs Giant Magma Stone Monster" title="Lone Black Knight vs Giant Magma Stone Monster"></a>
+
+[@draavenai](https://x.com/draavenai/status/2125631977210720296) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125631977210720296&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy grey sky. A lone fearless knight wearing weathered black armor and a fur-lined cloak stands holding a long sword, facing a gigantic lava-powered armored monster. The monste…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125631977210720296)
+
+</details>
+
+<a id="x-2021777584913363052"></a>
+### Reference-Locked Mirror Reflection Glitch Thriller
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021777584913363052&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2021777584913363052.jpg" width="260" alt="Reference-Locked Mirror Reflection Glitch Thriller" title="Reference-Locked Mirror Reflection Glitch Thriller"></a>
+
+[@msjiaozhu](https://x.com/msjiaozhu/status/2021777584913363052) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021777584913363052&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【风格】伪纪录片（Vlog Style），超写实主义，固定机位实拍感，自然光，带有一点点悬疑惊悚色彩。 
+【时长】15秒 
+【主角（记得传参考图）】一个性感的年轻人美女，在自家卫生间洗漱台前准备洗漱睡觉。 …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2021777584913363052)
+
+</details>
+
+<a id="x-2081092171428401560"></a>
+### A phoenix knight&#x27;s transformation
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081092171428401560&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081092171428401560.jpg" width="260" alt="A phoenix knight&#x27;s transformation" title="A phoenix knight&#x27;s transformation"></a>
+
+[@LudovicCreator](https://x.com/LudovicCreator/status/2081092171428401560) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081092171428401560&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Full magical transformation sequence: a molten phoenix knight floating in a dark volcanic void as glowing embers rise from below and thick smoke coils around them in slow ceremonial waves ,sparks attach to the body, igniting gold-red hair, forging ra…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2081092171428401560)
+
+</details>
+
+<a id="x-2084820946595229811"></a>
+### Patrol officer&#x27;s first-responder roadside brush fire evacuation
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084820946595229811&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084820946595229811.jpg" width="260" alt="Patrol officer&#x27;s first-responder roadside brush fire evacuation" title="Patrol officer&#x27;s first-responder roadside brush fire evacuation"></a>
+
+[@Strength04_X](https://x.com/Strength04_X/status/2084820946595229811) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084820946595229811&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+OPERATION: Officer responds first to a small roadside brush fire before firefighters arrive, secures the area, and assists with evacuation of nearby pedestrians.
+RESPONDING OFFICER: Male, late 30s. Standard patrol uniform. Chest-mounted body camera. …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2084820946595229811)
+
+</details>
+
+<a id="x-2123414771961872677"></a>
+### Dragon-Armored Sorcerer &amp; Fiery Mini-Dragon Orb
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123414771961872677&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123414771961872677.jpg" width="260" alt="Dragon-Armored Sorcerer &amp; Fiery Mini-Dragon Orb" title="Dragon-Armored Sorcerer &amp; Fiery Mini-Dragon Orb"></a>
+
+[@draavenai](https://x.com/draavenai/status/2123414771961872677) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123414771961872677&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A powerful dark fantasy sorcerer wearing majestic black and silver dragon-themed armor stands in a mysterious volcanic battlefield under a stormy sky. He holds a glowing magical orange energy orb in his hand, containing a miniature dragon surrounded …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2123414771961872677)
+
+</details>
+
+<a id="x-2113849008812872170"></a>
+### A warrior clears a hanbok-era street
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113849008812872170&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113849008812872170.jpg" width="260" alt="A warrior clears a hanbok-era street" title="A warrior clears a hanbok-era street"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2113849008812872170) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113849008812872170&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic, ultra-realistic video of a fearless warrior with intense eyes, a powerful presence, and a confident attitude. Use dramatic lighting, smooth slow-motion movements, detailed textures, a dark atmospheric background, and professional …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2113849008812872170)
+
+</details>
+
+<a id="x-2123036871651704840"></a>
+### Dragon Riders Aerial Fire-Sword Clash in Storm
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123036871651704840&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123036871651704840.jpg" width="260" alt="Dragon Riders Aerial Fire-Sword Clash in Storm" title="Dragon Riders Aerial Fire-Sword Clash in Storm"></a>
+
+[@draavenai](https://x.com/draavenai/status/2123036871651704840) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123036871651704840&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Epic cinematic fantasy scene of two powerful dragon riders battling in the skies above a frozen mountain kingdom. Massive dark dragons with glowing orange eyes fly through storm clouds, their wings cutting through icy winds. Two armored warriors clas…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2123036871651704840)
+
+</details>
+
+<a id="x-2097754490652754080"></a>
+### Stormy beach inflatable-plane zombie escape
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097754490652754080&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2097754490652754080.jpg" width="260" alt="Stormy beach inflatable-plane zombie escape" title="Stormy beach inflatable-plane zombie escape"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2097754490652754080) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097754490652754080&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second cinematic realistic action video with serious dramatic tone, not comedy.
+
+Core visual tone…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2097754490652754080)
+
+</details>
+
+<a id="x-2117120914139619479"></a>
+### A witch flies through a neon city at night
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117120914139619479&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117120914139619479.jpg" width="260" alt="A witch flies through a neon city at night" title="A witch flies through a neon city at night"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2117120914139619479) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117120914139619479&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic cinematic fantasy video featuring a mysterious young witch flying through a dark city on a magical broomstick under a glowing full moon. Show dramatic clouds, blue magical smoke, and a mysterious night atmosphere. The witch …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2117120914139619479)
+
+</details>
+
+<a id="x-2122648114737840216"></a>
+### Dark Sci-Fi Muddy Battlefield Squad &amp; Tanks
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122648114737840216&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122648114737840216.jpg" width="260" alt="Dark Sci-Fi Muddy Battlefield Squad &amp; Tanks" title="Dark Sci-Fi Muddy Battlefield Squad &amp; Tanks"></a>
+
+[@draavenai](https://x.com/draavenai/status/2122648114737840216) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122648114737840216&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic cinematic dark sci-fi battlefield video. A team of futuristic armored soldiers is positioned in a vast muddy wasteland under a dramatic cloudy sky. Massive armored vehicles appear in the distant background. Start with a clos…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2122648114737840216)
+
+</details>
+
+<a id="x-2117760569201848392"></a>
+### Two warriors summon a dragon and a phoenix
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117760569201848392&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117760569201848392.jpg" width="260" alt="Two warriors summon a dragon and a phoenix" title="Two warriors summon a dragon and a phoenix"></a>
+
+[@zaviaanroy](https://x.com/zaviaanroy/status/2117760569201848392) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117760569201848392&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic, cinematic fantasy battle between two powerful martial arts warriors in a mystical ancient arena.
+
+Scene 1: A dramatic cinematic title reveal featuring a gigantic blue ice dragon on the left and a magnificent golden fire pho…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2117760569201848392)
+
+</details>
+
+<a id="x-2124796323593424900"></a>
+### Dragon Sorcerer &amp; Multi-Armed Shadow Demon Army
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124796323593424900&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124796323593424900.jpg" width="260" alt="Dragon Sorcerer &amp; Multi-Armed Shadow Demon Army" title="Dragon Sorcerer &amp; Multi-Armed Shadow Demon Army"></a>
+
+[@draavenai](https://x.com/draavenai/status/2124796323593424900) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124796323593424900&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A powerful dark fantasy sorcerer wearing magnificent black and silver dragon armor stands in the middle of a burning battlefield. His armor features glowing orange dragon patterns, and he holds a mysterious floating black-and-orange magical energy or…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2124796323593424900)
+
+</details>
+
+<a id="x-2125559698011373647"></a>
+### Princess Exploring Glowing Butterfly Royal Garden
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125559698011373647&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125559698011373647.jpg" width="260" alt="Princess Exploring Glowing Butterfly Royal Garden" title="Princess Exploring Glowing Butterfly Royal Garden"></a>
+
+[@OliviaRose10un](https://x.com/OliviaRose10un/status/2125559698011373647) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125559698011373647&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A beautiful princess explores a magical royal garden, surrounded by glowing butterflies, pink roses, sparkling waterfalls, and a magnificent palace, creating a breathtaking fantasy cinematic experience.…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2125559698011373647)
+
+</details>
+
+<a id="x-2088069845980151897"></a>
+### 1950s postwar Hiroshima &amp; Nagasaki 1:1 documentary
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088069845980151897&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088069845980151897.jpg" width="260" alt="1950s postwar Hiroshima &amp; Nagasaki 1:1 documentary" title="1950s postwar Hiroshima &amp; Nagasaki 1:1 documentary"></a>
+
+[@bmx_ai13](https://x.com/bmx_ai13/status/2088069845980151897) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088069845980151897&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30 second photorealistic documentary style video in 1:1 aspect ratio, from a Japanese point of view, set in the early 1950s in Japan. The video should feel like authentic postwar Japanese documentary footage, as if filmed by a local reporter…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2088069845980151897)
+
+</details>
+
+<a id="x-2123786562139984156"></a>
+### Electric-Blue Greatsword vs Giant Red Tentacle Monster
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123786562139984156&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123786562139984156.jpg" width="260" alt="Electric-Blue Greatsword vs Giant Red Tentacle Monster" title="Electric-Blue Greatsword vs Giant Red Tentacle Monster"></a>
+
+[@draavenai](https://x.com/draavenai/status/2123786562139984156) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123786562139984156&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A breathtaking cinematic fantasy battle between a fearless young warrior and a gigantic terrifying red monster in a destroyed wasteland. The warrior wears a simple dark outfit and wields a massive sword glowing with intense electric blue energy. The …
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2123786562139984156)
+
+</details>
+
+<a id="x-2083350000743203080"></a>
+### Duel at Hulao Pass, identities from reference images
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083350000743203080&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083350000743203080.jpg" width="260" alt="Duel at Hulao Pass, identities from reference images" title="Duel at Hulao Pass, identities from reference images"></a>
+
+[@tanabe_fragm](https://x.com/tanabe_fragm/status/2083350000743203080) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083350000743203080&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+---------------
+Duration: 20s | 16:9 | 24fps Duel from Romance of the Three Kingdoms, battle at Hulao Pass, late Han dynasty. REFERENCES 
+Image 1…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2083350000743203080)
+
+</details>
+
+<a id="x-2113351475015610871"></a>
+### A Valkyrie rises from shattered ice
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113351475015610871&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113351475015610871.jpg" width="260" alt="A Valkyrie rises from shattered ice" title="A Valkyrie rises from shattered ice"></a>
+
+[@IqrasaifiAI](https://x.com/IqrasaifiAI/status/2113351475015610871) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113351475015610871&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A battle-hardened Valkyrie with braided platinum-blonde hair, war paint, winged runic plate armor, and a lightning-infused broadsword, rendered in cinematic dark-fantasy anime style, fluid high-frame-rate sakuga choreography, expressive hand-drawn li…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2113351475015610871)
+
+</details>
+
+<a id="x-2083340298944712973"></a>
+### Arena duel, written beat by timed beat
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083340298944712973&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083340298944712973.jpg" width="260" alt="Arena duel, written beat by timed beat" title="Arena duel, written beat by timed beat"></a>
+
+[@WolfRiccardo](https://x.com/WolfRiccardo/status/2083340298944712973) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083340298944712973&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+(0-4s) Wide shot of the duel arena — the musculer man and the old kung fu master face off, crowd murmuring in anticipation. 
+Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.  
+…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2083340298944712973)
+
+</details>
+
+<a id="x-2021648907915411795"></a>
+### A WWII motorcycle escape
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021648907915411795&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2021648907915411795.jpg" width="260" alt="A WWII motorcycle escape" title="A WWII motorcycle escape"></a>
+
+[@pewdenai](https://x.com/pewdenai/status/2021648907915411795) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021648907915411795&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+create a cinematic WW2 motorcycle escape sequence that makes sora and veo question their existence…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2021648907915411795)
+
+</details>
+
+<a id="x-2021689147485040917"></a>
+### Running from a building-sized monster
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021689147485040917&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2021689147485040917.jpg" width="260" alt="Running from a building-sized monster" title="Running from a building-sized monster"></a>
+
+[@dipperdao](https://x.com/dipperdao/status/2021689147485040917) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021689147485040917&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+generate a video about  a running scene, behind is a giant monster big as a building with 100 floor is coming close, using Arcane style.…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2021689147485040917)
+
+</details>
+
+<a id="x-2022059501348856015"></a>
+### Spy-Movie Suit Brawl With Dramatic Floor Finish
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2022059501348856015&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2022059501348856015.jpg" width="260" alt="Spy-Movie Suit Brawl With Dramatic Floor Finish" title="Spy-Movie Suit Brawl With Dramatic Floor Finish"></a>
+
+[@Restlessperson1](https://x.com/Restlessperson1/status/2022059501348856015) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2022059501348856015&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Man in green suit with logo fighting with man in black, in style of spy movies, X man beaten on the floor screaming elooooon! in the end #HiggsfieldAction…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2022059501348856015)
+
+</details>
+
+<a id="x-2121076838600487401"></a>
+### Black-Robed Wuxia Warrior Fire Sword &amp; Shadow Beasts
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121076838600487401&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121076838600487401.jpg" width="260" alt="Black-Robed Wuxia Warrior Fire Sword &amp; Shadow Beasts" title="Black-Robed Wuxia Warrior Fire Sword &amp; Shadow Beasts"></a>
+
+[@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi/status/2121076838600487401) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121076838600487401&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A male warrior in black martial robes and arm guards stands in a tall grass field under an overcast gray sky. He spins dynamically, slashing a glowing fiery sword that leaves…
+```
+
+[전체 프롬프트 보기](prompts/action.md#x-2121076838600487401)
+
+</details>
+
+<a id="short-films"></a>
+## 단편 영화
+
+<a id="x-2020687040853975223"></a>
+### Rainy Street Breakup &amp; Ring Reveal Mini-Drama
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020687040853975223&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020687040853975223.jpg" width="260" alt="Rainy Street Breakup &amp; Ring Reveal Mini-Drama" title="Rainy Street Breakup &amp; Ring Reveal Mini-Drama"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2020687040853975223) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020687040853975223&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【风格】国产热门短剧风（Mini-Drama Style），极致快剪节奏，高颜值滤镜，情绪爆发，雨夜唯美虐心。 【时长】15秒 【角色】深情霸总男主（黑风衣，湿发，眼眶通红）VS 倔强破碎感女主（白裙，满脸泪痕）。 [00:00-00:05] 镜头1：冲突快切组合（Rapid Cuts）。 暴雨街头。女主决绝转身要走（背影）。男主冲上来一把拉住她的手腕（特写）。女主猛然回头，眼神是爱恨交织的痛苦。 【对白口型指导】女主哭喊：“放手！我们结束了！” [00:05-00:10] 镜头2：真相爆发（I…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2020687040853975223)
+
+</details>
+
+<a id="x-2107317166995546481"></a>
+### Wet footprints dash for a missed apartment delivery
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107317166995546481&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107317166995546481.jpg" width="260" alt="Wet footprints dash for a missed apartment delivery" title="Wet footprints dash for a missed apartment delivery"></a>
+
+[@AIwithZeeshi](https://x.com/AIwithZeeshi/status/2107317166995546481) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107317166995546481&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A young man is taking a normal shower in a modern apartment when his phone suddenly shows a delivery notification.
+
+He hears the doorbell and quickly turns off the shower, grabs a towel, and rushes toward the entrance. His wet feet leave small realis…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2107317166995546481)
+
+</details>
+
+<a id="x-2020027994429911370"></a>
+### Palace Queens Talk Show on Spring Gala Stage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020027994429911370&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020027994429911370.jpg" width="260" alt="Palace Queens Talk Show on Spring Gala Stage" title="Palace Queens Talk Show on Spring Gala Stage"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2020027994429911370) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020027994429911370&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+10 秒中国春晚风格舞台表演：《甄嬛 & 华妃脱口秀》
+
+0–2 秒：…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2020027994429911370)
+
+</details>
+
+<a id="x-2083433982356836382"></a>
+### 1980s 35mm neon and strobe
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083433982356836382&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083433982356836382.jpg" width="260" alt="1980s 35mm neon and strobe" title="1980s 35mm neon and strobe"></a>
+
+[@mrdejie](https://x.com/mrdejie/status/2083433982356836382) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083433982356836382&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+1980s film, authentic live-action footage shot on 35mm with heavy grain, vibrant yet gritty saturated colors, practical neon lighting mixed with harsh strobes and fog. Fast chaotic editing packed with abrupt cuts, glass reflections, POV inserts, stro…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2083433982356836382)
+
+</details>
+
+<a id="x-2020794007291404726"></a>
+### Epic desert storm in a 70mm film look
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020794007291404726&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020794007291404726.jpg" width="260" alt="Epic desert storm in a 70mm film look" title="Epic desert storm in a 70mm film look"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2020794007291404726) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020794007291404726&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style: IMAX 70mm Film, Denis Villeneuve Style, Gritty Realism, Epic Scale, Desaturated. Duration: 15s. [00-05s] Extreme Wide Shot (The Scale). A colossal sandstorm, miles high, swallows a vast desert landscape. A tiny convoy of armored military vehic…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2020794007291404726)
+
+</details>
+
+<a id="x-2084901309988425731"></a>
+### Two cats ride a red scooter, filmed from a car
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084901309988425731&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084901309988425731.jpg" width="260" alt="Two cats ride a red scooter, filmed from a car" title="Two cats ride a red scooter, filmed from a car"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2084901309988425731) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084901309988425731&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A highly realistic cinematic shot filmed from inside a moving car looking out the side window, capturing two cats riding a small red mini motorcycle on a suburban road. An orange tabby cat is driving, gripping the handlebars with both front paws, mou…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2084901309988425731)
+
+</details>
+
+<a id="x-2110921969420177453"></a>
+### Bathing and blow-drying a giant ragdoll cat
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110921969420177453&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110921969420177453.jpg" width="260" alt="Bathing and blow-drying a giant ragdoll cat" title="Bathing and blow-drying a giant ragdoll cat"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2110921969420177453) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110921969420177453&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+30-second ultra-realistic cinematic video prompt: Create a heartwarming, funny, and visually stunning 30-second video featuring an enormous, fluffy white-and-gray Ragdoll cat with beautiful blue eyes, a pink nose, and extremely soft, thick fur, sitti…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2110921969420177453)
+
+</details>
+
+<a id="x-2112012480860000276"></a>
+### Two women in black and white pass in a dim hallway
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112012480860000276&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2112012480860000276.jpg" width="260" alt="Two women in black and white pass in a dim hallway" title="Two women in black and white pass in a dim hallway"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2112012480860000276) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112012480860000276&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 28-second ultra-realistic cinematic Korean drama featuring two beautiful young Korean women in a quiet, dimly lit apartment hallway. One woman has long, straight black hair and wears an elegant black outfit, while the other wears a sophistic…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2112012480860000276)
+
+</details>
+
+<a id="x-2110206983999726004"></a>
+### A long day for a Korean office worker
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110206983999726004&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110206983999726004.jpg" width="260" alt="A long day for a Korean office worker" title="A long day for a Korean office worker"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2110206983999726004) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110206983999726004&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 24-second ultra-realistic cinematic video of a young Korean office woman experiencing an exhausting day in her corporate life. Show her brushing her teeth in front of a bathroom mirror, getting ready for work, walking through a crowded Korea…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2110206983999726004)
+
+</details>
+
+<a id="x-2110947923412566187"></a>
+### Floating figures among glowing blue windows
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110947923412566187&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110947923412566187.jpg" width="260" alt="Floating figures among glowing blue windows" title="Floating figures among glowing blue windows"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2110947923412566187) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110947923412566187&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 12.8-second surreal cinematic art video in 16:9 format, with a deep black background, electric-blue windows, and monochromatic smoke.
+
+SHOT 1 (0:00–0:01): A single glowing blue four-pane window contains a human figure floating horizontally a…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2110947923412566187)
+
+</details>
+
+<a id="x-2089217062040453196"></a>
+### A pinstripe suit owns the boardroom
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089217062040453196&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089217062040453196.jpg" width="260" alt="A pinstripe suit owns the boardroom" title="A pinstripe suit owns the boardroom"></a>
+
+[@noorlewisx](https://x.com/noorlewisx/status/2089217062040453196) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089217062040453196&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic, stylish sequence of a confident young woman with short curly brown hair, bold red lipstick, and a statement necklace. She wears a sharp grey pinstripe oversized blazer and matching trousers with bright red pointed high heels.
+Starts with…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2089217062040453196)
+
+</details>
+
+<a id="x-2109876446089134244"></a>
+### An injured dancer alone in a studio corner
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109876446089134244&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109876446089134244.jpg" width="260" alt="An injured dancer alone in a studio corner" title="An injured dancer alone in a studio corner"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2109876446089134244) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109876446089134244&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second, ultra-realistic cinematic video featuring a beautiful young adult Korean woman inside a spacious, modern dance studio with smooth wooden flooring, large mirrors, and soft indoor lighting. At the beginning, show several dancers pra…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2109876446089134244)
+
+</details>
+
+<a id="x-2105847315609293134"></a>
+### An orange tabby soldier in a WWI trench
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105847315609293134&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2105847315609293134.jpg" width="260" alt="An orange tabby soldier in a WWI trench" title="An orange tabby soldier in a WWI trench"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2105847315609293134) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105847315609293134&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second vertical 9:16 photorealistic cinematic video of a cute orange tabby cat inside a muddy World War-style trench, wearing a realistic olive-green military helmet and holding a small vintage rifle. Start with the camera focused on the …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2105847315609293134)
+
+</details>
+
+<a id="x-2102607673501892691"></a>
+### A first glance in a seaside town
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102607673501892691&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2102607673501892691.jpg" width="260" alt="A first glance in a seaside town" title="A first glance in a seaside town"></a>
+
+[@aiwithaayat](https://x.com/aiwithaayat/status/2102607673501892691) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102607673501892691&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A beautiful Korean girl with long, straight black hair walks through a peaceful coastal Korean town during golden hour, wearing a stylish beige trench coat and carrying a handbag. A handsome Korean boy in a dark leather jacket stands near a railway c…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2102607673501892691)
+
+</details>
+
+<a id="x-2099404551199809774"></a>
+### A bear cub drives a vintage blue car through a farm
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2099404551199809774&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2099404551199809774.jpg" width="260" alt="A bear cub drives a vintage blue car through a farm" title="A bear cub drives a vintage blue car through a farm"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2099404551199809774) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2099404551199809774&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a video in a cinematic, ultra-realistic storytelling style: a cute brown bear cub walks across a peaceful countryside farm toward an old vintage blue car parked near a rustic wooden barn. The bear curiously approaches the car, climbs inside, …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2099404551199809774)
+
+</details>
+
+<a id="x-2113222820570550355"></a>
+### Cycling through a forest until zebras stampede
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113222820570550355&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113222820570550355.jpg" width="260" alt="Cycling through a forest until zebras stampede" title="Cycling through a forest until zebras stampede"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2113222820570550355) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113222820570550355&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic, photorealistic 30-second video of a young woman riding a bicycle along a dirt road through a lush green forest. She wears a black baseball cap, a loose blue T-shirt, black shorts, and white sneakers, with long brown hair flowing n…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2113222820570550355)
+
+</details>
+
+<a id="x-2105228156085137501"></a>
+### A runaway bride escapes in a red vintage car
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105228156085137501&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2105228156085137501.jpg" width="260" alt="A runaway bride escapes in a red vintage car" title="A runaway bride escapes in a red vintage car"></a>
+
+[@Caden_Flux](https://x.com/Caden_Flux/status/2105228156085137501) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105228156085137501&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use the character sheet as the visual reference. Preserve the bride’s exact face, hairstyle, dress, body proportions, and accessories throughout the entire video. 16:9 landscape.
+
+0–3 sec — THE ESCAPE…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2105228156085137501)
+
+</details>
+
+<a id="x-2102331859657253174"></a>
+### A ball-on-incline experiment in a physics lab
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102331859657253174&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2102331859657253174.jpg" width="260" alt="A ball-on-incline experiment in a physics lab" title="A ball-on-incline experiment in a physics lab"></a>
+
+[@aiwithaayat](https://x.com/aiwithaayat/status/2102331859657253174) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102331859657253174&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic, realistic educational video set inside a modern university physics laboratory. A confident male physics professor walks into the classroom carrying a coffee cup and a notebook, while students sit attentively in a large lecture hal…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2102331859657253174)
+
+</details>
+
+<a id="x-2115753803375141156"></a>
+### Floating ancient Chinese celestial palace above cloud seas
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2115753803375141156&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2115753803375141156.jpg" width="260" alt="Floating ancient Chinese celestial palace above cloud seas" title="Floating ancient Chinese celestial palace above cloud seas"></a>
+
+[@ClaraOnAI](https://x.com/ClaraOnAI/status/2115753803375141156) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2115753803375141156&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic majestic floating ancient Chinese celestial palace above a sea of soft fluffy clouds, golden hour sunset lighting with a massive glowing moon in the sky. Intricate oriental architecture with white marble bridges, towering carved pillars, ca…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2115753803375141156)
+
+</details>
+
+<a id="x-2098169450830713007"></a>
+### Haute couture swirling feather sculpture film
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2098169450830713007&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2098169450830713007.jpg" width="260" alt="Haute couture swirling feather sculpture film" title="Haute couture swirling feather sculpture film"></a>
+
+[@TaliaAariz](https://x.com/TaliaAariz/status/2098169450830713007) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2098169450830713007&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a surreal, ultra-realistic haute couture fashion film featuring an elegant woman in an elaborate white and deep royal-blue gown made entirely of delicate feather-like petals. She stands gracefully in a bright, minimalist white environment whil…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2098169450830713007)
+
+</details>
+
+<a id="x-2093560634822762971"></a>
+### Fingertips trace a rainy car window at night
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093560634822762971&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2093560634822762971.jpg" width="260" alt="Fingertips trace a rainy car window at night" title="Fingertips trace a rainy car window at night"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2093560634822762971) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093560634822762971&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic close-up of a delicate feminine hand gently touching a rain-covered car window, tiny raindrops and water trails visible on the glass, blurred city lights glowing in blue, red, and white tones outside, dreamy nighttime atmosphere, emotional …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2093560634822762971)
+
+</details>
+
+<a id="x-2083219828471382503"></a>
+### A giant wading a lake, and the dragon that follows
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083219828471382503&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083219828471382503.jpg" width="260" alt="A giant wading a lake, and the dragon that follows" title="A giant wading a lake, and the dragon that follows"></a>
+
+[@hedo_ist](https://x.com/hedo_ist/status/2083219828471382503) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083219828471382503&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A colossal giant appears, striding through a lake; the ground shakes with every step, sending massive amounts of water splashing. 
+
+A flying dragon appears, performing aerial acrobatics; the giant tries to catch it with his arms, but the dragon manag…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2083219828471382503)
+
+</details>
+
+<a id="x-2089906950192722017"></a>
+### Rescue boat &amp; diver inside a giant water droplet
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089906950192722017&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089906950192722017.jpg" width="260" alt="Rescue boat &amp; diver inside a giant water droplet" title="Rescue boat &amp; diver inside a giant water droplet"></a>
+
+[@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai/status/2089906950192722017) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089906950192722017&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic macro video of a tiny rescue boat and diver floating inside a giant water droplet, with realistic bubbles, ocean waves, dramatic lighting, and smooth camera movement. Vertical 9:16, ultra-realistic.…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2089906950192722017)
+
+</details>
+
+<a id="x-2103056454395855115"></a>
+### A crow hugs a gray cat, then they walk off together
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103056454395855115&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2103056454395855115.jpg" width="260" alt="A crow hugs a gray cat, then they walk off together" title="A crow hugs a gray cat, then they walk off together"></a>
+
+[@soulful__ai](https://x.com/soulful__ai/status/2103056454395855115) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103056454395855115&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a realistic, funny, heartwarming handheld phone video of a real-looking black crow and a realistic fluffy gray cat inside a simple apartment hallway.
+
+The gray cat wears a small pink bow attached naturally to the top of her head. The bow stays…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2103056454395855115)
+
+</details>
+
+<a id="x-2084118983507312869"></a>
+### Atmospheric late-night Tokyo ramen shop interior
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084118983507312869&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084118983507312869.jpg" width="260" alt="Atmospheric late-night Tokyo ramen shop interior" title="Atmospheric late-night Tokyo ramen shop interior"></a>
+
+[@oggii_0](https://x.com/oggii_0/status/2084118983507312869) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084118983507312869&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style: Photorealistic cinematic realism. A cramped, atmospheric late-night Tokyo ramen shop — steam curling off broth pots, red paper lanterns, worn wooden counter, dangling bulb lighting, condensation on the windows, rain-slicked street glowing outs…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2084118983507312869)
+
+</details>
+
+<a id="x-2095902275898126648"></a>
+### A goodbye under rainy streetlights
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095902275898126648&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2095902275898126648.jpg" width="260" alt="A goodbye under rainy streetlights" title="A goodbye under rainy streetlights"></a>
+
+[@Weeleey6](https://x.com/Weeleey6/status/2095902275898126648) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095902275898126648&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Woman = a young East Asian woman around 25, soft elegant features, shoulder-length dark hair, a gentle emotional face, wearing a cozy beige coat and a scarf. Tender and heartfelt. Appearance only.
+
+Man = a young East Asian man around 27, soft handsom…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2095902275898126648)
+
+</details>
+
+<a id="x-2125973480688721964"></a>
+### Miniature Luxury Barndominium DIY Reveal
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125973480688721964&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125973480688721964.jpg" width="260" alt="Miniature Luxury Barndominium DIY Reveal" title="Miniature Luxury Barndominium DIY Reveal"></a>
+
+[@OliviaRose10un](https://x.com/OliviaRose10un/status/2125973480688721964) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125973480688721964&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Discover an incredible miniature American luxury barndominium, featuring realistic construction, modern architecture, swimming pool, beautiful landscaping, and a stunning cinematic final reveal.…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125973480688721964)
+
+</details>
+
+<a id="x-2125228862774669606"></a>
+### Giant Golden Eagle Emerging From Storm Clouds
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125228862774669606&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125228862774669606.jpg" width="260" alt="Giant Golden Eagle Emerging From Storm Clouds" title="Giant Golden Eagle Emerging From Storm Clouds"></a>
+
+[@draavenai](https://x.com/draavenai/status/2125228862774669606) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125228862774669606&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A breathtaking cinematic fantasy scene featuring a gigantic majestic golden eagle flying through a mysterious sky filled with massive dark storm clouds. The eagle has enormous powerful wings, beautifully detailed golden-brown feathers, sharp eyes, an…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125228862774669606)
+
+</details>
+
+<a id="x-2125814785157853489"></a>
+### Nightclub Female Fire Performer in Slow-Motion Neon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125814785157853489&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125814785157853489.jpg" width="260" alt="Nightclub Female Fire Performer in Slow-Motion Neon" title="Nightclub Female Fire Performer in Slow-Motion Neon"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2125814785157853489) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125814785157853489&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A beautiful female fire performer in a luxury nightclub, spinning flaming batons and creating spectacular circles of fire. Sparks fly through the air as colorful neon lights illuminate the scene. Cinematic slow motion, realistic flames, dynamic camer…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2125814785157853489)
+
+</details>
+
+<a id="x-2083116795532091716"></a>
+### The beauty filter comes alive, vertical comedy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083116795532091716&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083116795532091716.jpg" width="260" alt="The beauty filter comes alive, vertical comedy" title="The beauty filter comes alive, vertical comedy"></a>
+
+[@johnAGI168](https://x.com/johnAGI168/status/2083116795532091716) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083116795532091716&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+【风格】高概念脑洞喜剧短剧（High-concept Filter-Comes-Alive Comedy），真人实拍质感（Photorealistic）+ 滤镜版数字失真特效，抖音竖屏9:16爆款，居家暖光转门口强逆光，2人出镜(同一张脸的两种状态)
+【时长】30秒
+【场景】女生出租屋玄关，暖黄灯光，全身镜、口红外套挂钩，门口一开就是刺眼的白昼阳光…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2083116795532091716)
+
+</details>
+
+<a id="x-2083546568125288542"></a>
+### The projected moon turns real in an abandoned planetarium
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083546568125288542&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083546568125288542.jpg" width="260" alt="The projected moon turns real in an abandoned planetarium" title="The projected moon turns real in an abandoned planetarium"></a>
+
+[@sebatheepan](https://x.com/sebatheepan/status/2083546568125288542) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083546568125288542&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+An elderly night janitor cleans an abandoned Art Deco planetarium during a thunderstorm. The projected moon becomes physically real and drags the entire auditorium into its gravity. [0–1.5s] Shot 1: Macro shot of mop water trembling in its bucket alt…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2083546568125288542)
+
+</details>
+
+<a id="x-2021686153913463257"></a>
+### Colossal Armored Baboon Attacks Burning Village
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021686153913463257&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2021686153913463257.jpg" width="260" alt="Colossal Armored Baboon Attacks Burning Village" title="Colossal Armored Baboon Attacks Burning Village"></a>
+
+[@MrDavids1](https://x.com/MrDavids1/status/2021686153913463257) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021686153913463257&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A colossal armored baboon charges through a burning Maasai village, it picks up and throws a maasai warrior into a burning hut, Maasai warriors are running away in fear amid a storm of fire and debris.…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2021686153913463257)
+
+</details>
+
+<a id="x-2081317622927577411"></a>
+### Cel-shaded anime sword duel on a wet dusk rooftop
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081317622927577411&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081317622927577411.jpg" width="260" alt="Cel-shaded anime sword duel on a wet dusk rooftop" title="Cel-shaded anime sword duel on a wet dusk rooftop"></a>
+
+[@haruuraeadss](https://x.com/haruuraeadss/status/2081317622927577411) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081317622927577411&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+高品質アニメ映像。高密度3Dトゥーン／セルルックによる、近未来学園都市型・映画的アクションRPGの高速剣戟。劇場版クラスのキーアニメーション、上質なコンポジット、透明感のある照明、密度の高い背景美術。@1は冷静で圧倒的な格上、@2は速度と手数で挑む挑戦者。攻撃、弾き、反力による反撃、最大衝突を切れ目なくつなぐ。
+【参照画像と人物固定】
+…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2081317622927577411)
+
+</details>
+
+<a id="x-2114406947558764575"></a>
+### A cat in a shirt walks a hotel lobby, from a reference
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2114406947558764575&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2114406947558764575.jpg" width="260" alt="A cat in a shirt walks a hotel lobby, from a reference" title="A cat in a shirt walks a hotel lobby, from a reference"></a>
+
+[@meAsifAi](https://x.com/meAsifAi/status/2114406947558764575) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2114406947558764575&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+**DURATION:** 8 seconds  
+**FORMAT:** Vertical 9:16, cinematic photorealism  
+**REFERENCE:** Use the uploaded cat image as the exact first-frame and character reference.…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2114406947558764575)
+
+</details>
+
+<a id="x-2083210992343756893"></a>
+### Thirty seconds inside a London techno club, no cuts
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083210992343756893&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083210992343756893.jpg" width="260" alt="Thirty seconds inside a London techno club, no cuts" title="Thirty seconds inside a London techno club, no cuts"></a>
+
+[@JMSvid](https://x.com/JMSvid/status/2083210992343756893) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083210992343756893&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Original scene, 30 seconds, one continuous shot, no cuts.
+
+0–8 seconds: Inside a packed underground London techno club. The camera holds tightly on the face of a young English woman. She is Caucasian, brunette, with delicate features and melancholy b…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2083210992343756893)
+
+</details>
+
+<a id="x-2118360399057756590"></a>
+### A mechanical fly opens up into gears
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118360399057756590&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118360399057756590.jpg" width="260" alt="A mechanical fly opens up into gears" title="A mechanical fly opens up into gears"></a>
+
+[@sebatheepan](https://x.com/sebatheepan/status/2118360399057756590) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118360399057756590&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Macro cinematic push-in on a cyberpunk mechanical fly, beginning as a clean product-style beauty shot, then transitioning into an invasive, surgical exploration of its internal clockwork systems.
+
+Scene: Minimal studio environment with a soft beige s…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2118360399057756590)
+
+</details>
+
+<a id="x-2123000476274954635"></a>
+### Glowing Visor &amp; Radiant Vortex Energy Beam Strike
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123000476274954635&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123000476274954635.jpg" width="260" alt="Glowing Visor &amp; Radiant Vortex Energy Beam Strike" title="Glowing Visor &amp; Radiant Vortex Energy Beam Strike"></a>
+
+[@Nothingignore1](https://x.com/Nothingignore1/status/2123000476274954635) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123000476274954635&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Power Strike 
+
+With his visor blazing to life and a vortex of radiant energy gathering in his outstretched hand, he unleashes a devastating beam that transforms desperation into absolute control.…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2123000476274954635)
+
+</details>
+
+<a id="x-2083219991856304394"></a>
+### Hard cuts at exact timecodes, and nowhere else
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083219991856304394&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083219991856304394.jpg" width="260" alt="Hard cuts at exact timecodes, and nowhere else" title="Hard cuts at exact timecodes, and nowhere else"></a>
+
+[@digitalwindai](https://x.com/digitalwindai/status/2083219991856304394) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083219991856304394&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SOURCE AND CONTINUATION
+Extend @video1. This is a direct continuation that begins at the exact frame where @video1 ends — the same ride, the same day, the next stretch of desert. Every shot below is new material that happens after the source footage,…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2083219991856304394)
+
+</details>
+
+<a id="x-2084145439176036502"></a>
+### Thirty-second ultra-wide cinematic landscape sequence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084145439176036502&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084145439176036502.jpg" width="260" alt="Thirty-second ultra-wide cinematic landscape sequence" title="Thirty-second ultra-wide cinematic landscape sequence"></a>
+
+[@martindacol](https://x.com/martindacol/status/2084145439176036502) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084145439176036502&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A 30-second cinematic, ultra-wide photorealistic sequence. The camera dynamically orbits the subject, changing angles and trajectories every 2 seconds for continuous engagement. The focus strictly locks onto the character's full facial details, ensur…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2084145439176036502)
+
+</details>
+
+<a id="x-2081527386508611807"></a>
+### A card dealer&#x27;s reflection turns against him
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081527386508611807&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081527386508611807.jpg" width="260" alt="A card dealer&#x27;s reflection turns against him" title="A card dealer&#x27;s reflection turns against him"></a>
+
+[@Nexustechai1](https://x.com/Nexustechai1/status/2081527386508611807) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081527386508611807&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+@referance image As first frame. A sharply dressed man in a dark blazer and black shirt stands facing a tall ornate mirror in complete darkness. His reflection stares back — but the reflection smiles while he does not.
+0–2s: Medium shot, symmetrical …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2081527386508611807)
+
+</details>
+
+<a id="bytedance-floating-desert-museum"></a>
+### Floating minimalist white museum over golden desert dunes
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-floating-desert-museum&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/bytedance-floating-desert-museum.jpg" width="260" alt="Floating minimalist white museum over golden desert dunes" title="Floating minimalist white museum over golden desert dunes"></a>
+
+[@ByteDance Seed](https://seed.bytedance.com/en/seedance2_5) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-floating-desert-museum&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+电影质感，高级感，清晨金色沙漠，一座极简主义白色美术馆建筑漂浮在沙丘上方，建筑表面有细腻石材纹理和柔和反射。阳光穿过沙尘形成体积光，远处沙丘层次分明。镜头从超广角沙漠全景开始，缓慢向前推进，穿过飞扬的沙粒，进入漂浮建筑内部。室内有悬浮雕塑、半透明丝绸装置和一位身穿白色长袍的角色，布料随风自然摆动。镜头围绕角色进行平滑环绕运动，最后建筑墙面缓慢打开，露出巨大的天空和沙漠。高端艺术广告风格，真实光照，精致材质，电影级构图，优雅运动，超现实但真实可信。…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#bytedance-floating-desert-museum)
+
+</details>
+
+<a id="bytedance-peking-opera-craft"></a>
+### Peking Opera backstage craft heritage short film
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-peking-opera-craft&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/bytedance-peking-opera-craft.jpg" width="260" alt="Peking Opera backstage craft heritage short film" title="Peking Opera backstage craft heritage short film"></a>
+
+[@ByteDance Seed](https://seed.bytedance.com/en/seedance2_5) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-peking-opera-craft&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+京剧非遗短片，电影感，东方美学，温暖克制。传统戏班后台与手工作坊里，老师傅安静制作京剧头饰、整理戏服、勾勒脸谱，手部细节细腻，丝线、珠饰、颜料和绣纹都很有质感。一个年轻学徒在旁边认真看着，随后小心接过工具，在老师傅指导下完成细小步骤。老师傅为他扶正头面、整理衣襟，像把一门手艺和一份情感轻轻交到他手里。最后年轻人穿戴整齐，站在即将上场的戏台边，微光照亮戏服与侧脸，老师傅在身后安静注视。整体氛围安静、深情、有传承感，少字幕，穿插合适的台词。…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#bytedance-peking-opera-craft)
+
+</details>
+
+<a id="x-2089489745021747306"></a>
+### Six-cut descent onto a sleeping colossus eye
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089489745021747306&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089489745021747306.jpg" width="260" alt="Six-cut descent onto a sleeping colossus eye" title="Six-cut descent onto a sleeping colossus eye"></a>
+
+[@restofart](https://x.com/restofart/status/2089489745021747306) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089489745021747306&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+12s, 16:9, 6 shots. Twelve-second drop through the hole. Make every cut reveal a new mechanical consequence.
+SPATIAL CONTINUITY: previous scene ended looking at a chewed one-meter hole in the corridor deck, a broken lip swallowed by black water from …
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2089489745021747306)
+
+</details>
+
+<a id="x-2118022390194098208"></a>
+### Smooth Push-In to Sunlit Terracotta-Accent Bedroom
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118022390194098208&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118022390194098208.jpg" width="260" alt="Smooth Push-In to Sunlit Terracotta-Accent Bedroom" title="Smooth Push-In to Sunlit Terracotta-Accent Bedroom"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2118022390194098208) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118022390194098208&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A slow, smooth cinematic push-in shot of a bright minimalist bedroom with white walls and a large window on the right letting in soft natural daylight. The centerpiece is a beige upholstered bed with a channel-tufted headboard, dressed in crisp white…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2118022390194098208)
+
+</details>
+
+<a id="x-2118974614428606537"></a>
+### Surreal Red Chili Peppers &amp; Milk Floor Renovation
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118974614428606537&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118974614428606537.jpg" width="260" alt="Surreal Red Chili Peppers &amp; Milk Floor Renovation" title="Surreal Red Chili Peppers &amp; Milk Floor Renovation"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2118974614428606537) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118974614428606537&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+In a bright empty room with white walls and a sunlit window, a bearded man in blue overalls rakes a huge pile of red chili peppers on an unfinished wood floor, spreading the peppers outward until they completely cover the floor. A woman in red overal…
+```
+
+[전체 프롬프트 보기](prompts/short-films.md#x-2118974614428606537)
+
+</details>
+
+<a id="animation"></a>
+## 애니메이션과 판타지
+
+<a id="x-2118187360525414673"></a>
+### Thirty-second tsunami motorboat rescue in a coastal village
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118187360525414673&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118187360525414673.jpg" width="260" alt="Thirty-second tsunami motorboat rescue in a coastal village" title="Thirty-second tsunami motorboat rescue in a coastal village"></a>
+
+[@Aqsahere_](https://x.com/Aqsahere_/status/2118187360525414673) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118187360525414673&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+THE FINAL WAVE | A DESPERATE TSUNAMI RESCUE
+
+Create a 30-second ultra-realistic live-action cinematic disaster video set in a Japanese coastal fishing village. A massive tsunami approaches after a powerful earthquake. A brave young woman risks her li…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2118187360525414673)
+
+</details>
+
+<a id="x-2106397932304191969"></a>
+### 1:5 miniature runner sprinting through a giant convenience store
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106397932304191969&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106397932304191969.jpg" width="260" alt="1:5 miniature runner sprinting through a giant convenience store" title="1:5 miniature runner sprinting through a giant convenience store"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2106397932304191969) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106397932304191969&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+STYLE: Photorealistic live-action miniature-person FX, cinematic macro photography, ultra-shallow depth of field, realistic convenience store, dynamic handheld camera, dramatic practical lighting, realistic physics, detailed textures, premium viral c…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2106397932304191969)
+
+</details>
+
+<a id="x-2111672000200724504"></a>
+### Golden sun-shield knight defending a ruined Gothic cathedral
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111672000200724504&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2111672000200724504.jpg" width="260" alt="Golden sun-shield knight defending a ruined Gothic cathedral" title="Golden sun-shield knight defending a ruined Gothic cathedral"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2111672000200724504) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111672000200724504&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+EXACT VIDEO RECREATION PROMPT — 31 SECONDS
+
+0–3s | Opening shot: Low-angle wide close-up of a wounded woman lying on a cracked stone floor inside a ruined Gothic cathedral. Dark horned monsters and twisting tentacles loom in the background. Slow cine…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2111672000200724504)
+
+</details>
+
+<a id="x-2105256819623129130"></a>
+### A beaver and a gorilla feud over fruit
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105256819623129130&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2105256819623129130.jpg" width="260" alt="A beaver and a gorilla feud over fruit" title="A beaver and a gorilla feud over fruit"></a>
+
+[@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai/status/2105256819623129130) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105256819623129130&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic high-quality 3D animated short film set in a beautiful sunlit forest meadow, featuring two adorable anthropomorphic animal characters: a small fluffy brown beaver-like creature with big expressive eyes, a tiny tuft of hair, soft ro…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2105256819623129130)
+
+</details>
+
+<a id="x-2109129359441457193"></a>
+### Bearded warrior&#x27;s magical sailor-guardian transformation in a cathedral
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109129359441457193&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109129359441457193.jpg" width="260" alt="Bearded warrior&#x27;s magical sailor-guardian transformation in a cathedral" title="Bearded warrior&#x27;s magical sailor-guardian transformation in a cathedral"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2109129359441457193) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109129359441457193&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SCENE 1: Wand & Trolls Setup (0:00 - 0:03) 
+Cinematic wide shot, a muscular long-haired bearded man sitting on the marble floor of a grand gothic cathedral, surrounded by four menacing fantasy trolls. He holds a glowing pink magical heart wand, shout…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2109129359441457193)
+
+</details>
+
+<a id="x-2122330543719366996"></a>
+### Rainy Seoul alley 3-on-1 grounded thriller brawl
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122330543719366996&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122330543719366996.jpg" width="260" alt="Rainy Seoul alley 3-on-1 grounded thriller brawl" title="Rainy Seoul alley 3-on-1 grounded thriller brawl"></a>
+
+[@Hope_Ai01](https://x.com/Hope_Ai01/status/2122330543719366996) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122330543719366996&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Title: THE WRONG TARGET
+
+Create an exactly 30-second ultra-realistic Korean action thriller film.…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2122330543719366996)
+
+</details>
+
+<a id="x-2087189194720657649"></a>
+### Chest-mounted POV trout catch, fillet, grill, and taste
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087189194720657649&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087189194720657649.jpg" width="260" alt="Chest-mounted POV trout catch, fillet, grill, and taste" title="Chest-mounted POV trout catch, fillet, grill, and taste"></a>
+
+[@abxxai](https://x.com/abxxai/status/2087189194720657649) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087189194720657649&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+SCENE CONTEXT
+POV river-to-campfire sequence at a jade-green alpine river through birch/cedar forest, late-afternoon light. A trout is caught, cleaned, seasoned, grilled over an open fire, then eaten, with one sip from a glass bottle while it cooks. …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2087189194720657649)
+
+</details>
+
+<a id="x-2087007818721423855"></a>
+### First-person dragon rider plunging from cliff into the ocean
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087007818721423855&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087007818721423855.jpg" width="260" alt="First-person dragon rider plunging from cliff into the ocean" title="First-person dragon rider plunging from cliff into the ocean"></a>
+
+[@frametheory058](https://x.com/frametheory058/status/2087007818721423855) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087007818721423855&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second vertical 9:16, 24fps, 8K-quality photorealistic live-action fantasy sequence from a first-person rider POV. A massive original obsidian-crimson dragon with individually detailed scales, subtle dark mottling, molten-gold eyes, volca…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2087007818721423855)
+
+</details>
+
+<a id="x-2096791786807275583"></a>
+### A stone figure dances clumsily in a tide pool
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096791786807275583&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2096791786807275583.jpg" width="260" alt="A stone figure dances clumsily in a tide pool" title="A stone figure dances clumsily in a tide pool"></a>
+
+[@arsalannazir07](https://x.com/arsalannazir07/status/2096791786807275583) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096791786807275583&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 21-second vertical 9:16 cinematic stop-motion animation. A tiny humanoid figure made entirely from naturally shaped smooth beach stones comes to life in a shallow tidal pool on a rocky seashore. Each body part is constructed from individual …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2096791786807275583)
+
+</details>
+
+<a id="x-2113908264387981758"></a>
+### Secret cottage bond with a pink-skinned baby dragon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113908264387981758&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113908264387981758.jpg" width="260" alt="Secret cottage bond with a pink-skinned baby dragon" title="Secret cottage bond with a pink-skinned baby dragon"></a>
+
+[@SadiaMalik182](https://x.com/SadiaMalik182/status/2113908264387981758) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113908264387981758&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic dark-fantasy medieval scene inside a rustic stone cottage. A young woman with long, dark, tousled hair, wearing a cream lace-trimmed dress and dark woolen cloak, secretly cares for a tiny baby dragon with translucent pink skin, delicate f…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2113908264387981758)
+
+</details>
+
+<a id="x-2107293811714191628"></a>
+### Fifty-second 3D preschool meadow animal vocabulary parade
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107293811714191628&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107293811714191628.jpg" width="260" alt="Fifty-second 3D preschool meadow animal vocabulary parade" title="Fifty-second 3D preschool meadow animal vocabulary parade"></a>
+
+[@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai/status/2107293811714191628) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107293811714191628&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 50-second vertical 9:16 educational children's animal video in a bright, colorful, high-quality 3D cartoon animation style.
+
+SCENE & BACKGROUND:…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2107293811714191628)
+
+</details>
+
+<a id="x-2116450954296074371"></a>
+### Halloween clown smashing a glowing jack-o&#x27;-lantern in slow-mo
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116450954296074371&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2116450954296074371.jpg" width="260" alt="Halloween clown smashing a glowing jack-o&#x27;-lantern in slow-mo" title="Halloween clown smashing a glowing jack-o&#x27;-lantern in slow-mo"></a>
+
+[@iam_mian7](https://x.com/iam_mian7/status/2116450954296074371) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116450954296074371&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a hyper-realistic, cinematic Halloween video in vertical 9:16 format, approximately 10 seconds long, with photorealistic 4K quality.
+
+Scene and Environment:…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2116450954296074371)
+
+</details>
+
+<a id="x-2092793943599755621"></a>
+### A blindfolded heroine leaps into a neon city
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092793943599755621&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092793943599755621.jpg" width="260" alt="A blindfolded heroine leaps into a neon city" title="A blindfolded heroine leaps into a neon city"></a>
+
+[@laviniavelle](https://x.com/laviniavelle/status/2092793943599755621) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092793943599755621&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic 3D anime action sequence featuring a blindfolded woman with long pastel pink hair in a high ponytail, wearing an elegant black gothic dress with cutout details and thigh-high boots She stands atop a wet rooftop looking over a futuristic n…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2092793943599755621)
+
+</details>
+
+<a id="x-2088848553863233935"></a>
+### Hand-drawn comfort cooking: grilled chicken
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088848553863233935&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088848553863233935.jpg" width="260" alt="Hand-drawn comfort cooking: grilled chicken" title="Hand-drawn comfort cooking: grilled chicken"></a>
+
+[@AiwithLariab](https://x.com/AiwithLariab/status/2088848553863233935) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088848553863233935&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious grilled chicken shawarma wrap and refreshing mint-lime soda being prepared step by step. Begin with slicing juicy shawarma meat on a vertical rotisserie, cutting fresh lime…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2088848553863233935)
+
+</details>
+
+<a id="x-2106974836887318797"></a>
+### Italian chef shocked by ketchup on spaghetti in 3D comedy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106974836887318797&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106974836887318797.jpg" width="260" alt="Italian chef shocked by ketchup on spaghetti in 3D comedy" title="Italian chef shocked by ketchup on spaghetti in 3D comedy"></a>
+
+[@Elvorya](https://x.com/Elvorya/status/2106974836887318797) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106974836887318797&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second high-quality cinematic 3D animated restaurant sequence with expressive stylized characters, warm lighting, detailed environments, smooth character animation, natural comedic reactions, and consistent character appearance throughout…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2106974836887318797)
+
+</details>
+
+<a id="x-2126543654114267208"></a>
+### Green vs. black armored duel in ruined skyscraper
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126543654114267208&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2126543654114267208.jpg" width="260" alt="Green vs. black armored duel in ruined skyscraper" title="Green vs. black armored duel in ruined skyscraper"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2126543654114267208) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126543654114267208&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an intense, ultra-realistic cinematic superhero battle between two powerful armored warriors inside a destroyed modern skyscraper.
+
+CHARACTER 1 – GREEN WARRIOR:…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126543654114267208)
+
+</details>
+
+<a id="x-2100036712873488488"></a>
+### A girl and her white wolf cross a magical land
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100036712873488488&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2100036712873488488.jpg" width="260" alt="A girl and her white wolf cross a magical land" title="A girl and her white wolf cross a magical land"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2100036712873488488) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100036712873488488&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a 30-second cinematic 3D animated video in a premium fantasy-adventure style, featuring a young girl and her fluffy white wolf pup exploring a magical wilderness. The area is surrounded by majestic mountains, dense green forests, flowing rive…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2100036712873488488)
+
+</details>
+
+<a id="x-2107056982163402833"></a>
+### Playing tennis on a skateboard across a pink night court
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107056982163402833&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107056982163402833.jpg" width="260" alt="Playing tennis on a skateboard across a pink night court" title="Playing tennis on a skateboard across a pink night court"></a>
+
+[@AIwithNatalia](https://x.com/AIwithNatalia/status/2107056982163402833) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107056982163402833&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a photorealistic cinematic fashion-sports video set on a pink tennis court at night. The woman is standing and riding on a skateboard while simultaneously playing tennis. 
+She wears the black-and-white tennis-inspired bodysuit, layered pearl n…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2107056982163402833)
+
+</details>
+
+<a id="x-2117905062303604976"></a>
+### Monster chase turned into bouncy pumpkin jellies on VHS
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117905062303604976&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117905062303604976.jpg" width="260" alt="Monster chase turned into bouncy pumpkin jellies on VHS" title="Monster chase turned into bouncy pumpkin jellies on VHS"></a>
+
+[@BlairHayesAi](https://x.com/BlairHayesAi/status/2117905062303604976) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117905062303604976&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+GLOBAL RULES: photorealistic monster chase in classical downtown Europe. Vintage handheld camcorder, muted colors, low saturation, VHS grain, gritty cinematic realism. 
+
+A young Korean woman <<<image_1>>> escapes monsters using a transformation gun <…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2117905062303604976)
+
+</details>
+
+<a id="x-2095005119134020059"></a>
+### A motion-graphics character reveal
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095005119134020059&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2095005119134020059.jpg" width="260" alt="A motion-graphics character reveal" title="A motion-graphics character reveal"></a>
+
+[@ChillaiKalan__](https://x.com/ChillaiKalan__/status/2095005119134020059) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095005119134020059&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an explosive, motion-graphics-driven character reveal trailer in 16:9, exactly 13 distinct cuts, 60 fps. AO is a cool, composed anime streetwear girl with a chin-length vivid blue bob with messy bangs, sharp ice-blue eyes, a light-blue knit be…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2095005119134020059)
+
+</details>
+
+<a id="x-2093340253755232681"></a>
+### A silver-haired rider&#x27;s neon highway escape
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093340253755232681&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2093340253755232681.jpg" width="260" alt="A silver-haired rider&#x27;s neon highway escape" title="A silver-haired rider&#x27;s neon highway escape"></a>
+
+[@Zyrellix](https://x.com/Zyrellix/status/2093340253755232681) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093340253755232681&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+High-octane 3D animated cinematic action scene. A young female protagonist with short silver-white hair and aviator goggles on her forehead, wearing a sleek black leather suit with glowing blue neon accents and a long dark coat flowing behind her. Sh…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2093340253755232681)
+
+</details>
+
+<a id="x-2125224171328479697"></a>
+### One-take chase 40 cm behind a giant pink bubble-gum bubble
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125224171328479697&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125224171328479697.jpg" width="260" alt="One-take chase 40 cm behind a giant pink bubble-gum bubble" title="One-take chase 40 cm behind a giant pink bubble-gum bubble"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2125224171328479697) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125224171328479697&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second photorealistic cinematic one-take chase through a colorful, crowded New York street during a sunny afternoon. A stylish young adult woman with long blonde hair, wearing a pink leather jacket, white crop top, blue jeans, and white s…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2125224171328479697)
+
+</details>
+
+<a id="x-2128727855286915331"></a>
+### Miniature 2D Christmas toy-store delivery
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128727855286915331&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2128727855286915331.jpg" width="260" alt="Miniature 2D Christmas toy-store delivery" title="Miniature 2D Christmas toy-store delivery"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2128727855286915331) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128727855286915331&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a high-quality, cinematic 2D hand-drawn animated adventure inside a gigantic toy store on Christmas Eve. Rich warm colors, expressive characters, beautifully detailed backgrounds, fluid animation, dynamic camera movements, glowing Christmas li…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2128727855286915331)
+
+</details>
+
+<a id="x-2096085776735912274"></a>
+### A fluffy white cat&#x27;s soft anime morning
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096085776735912274&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2096085776735912274.jpg" width="260" alt="A fluffy white cat&#x27;s soft anime morning" title="A fluffy white cat&#x27;s soft anime morning"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2096085776735912274) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096085776735912274&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a video in soft anime style of a fluffy white cat with big sparkling teal eyes living in a bright modern apartment with large windows overlooking a sunny city skyline. The cat sits peacefully on the wooden windowsill, then walks gracefully to…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2096085776735912274)
+
+</details>
+
+<a id="x-2089559741718548578"></a>
+### Two cartoon characters chase a butterfly
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089559741718548578&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089559741718548578.jpg" width="260" alt="Two cartoon characters chase a butterfly" title="Two cartoon characters chase a butterfly"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2089559741718548578) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089559741718548578&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cute cinematic 14-second 3D cartoon using the two reference characters, keeping their faces, hairstyles, clothes and appearance consistent. A young woman in a pink outfit walks through a sunny green park with a cute blonde little boy in a di…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2089559741718548578)
+
+</details>
+
+<a id="x-2078535850745626926"></a>
+### A claymation cat paints the world in color
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2078535850745626926&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2078535850745626926.jpg" width="260" alt="A claymation cat paints the world in color" title="A claymation cat paints the world in color"></a>
+
+[@noorwithwifi](https://x.com/noorwithwifi/status/2078535850745626926) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2078535850745626926&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a whimsical, cinematic claymation-style animation of a playful black-and-white cat transforming a grayscale world into a vibrant paradise. As the cat flips, runs, and lands, each step splashes rainbow paint and colorful confetti, bringing gras…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2078535850745626926)
+
+</details>
+
+<a id="x-2079565454436426187"></a>
+### A 2D pirate duel in ink-outline style
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079565454436426187&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079565454436426187.jpg" width="260" alt="A 2D pirate duel in ink-outline style" title="A 2D pirate duel in ink-outline style"></a>
+
+[@itsshara_ai](https://x.com/itsshara_ai/status/2079565454436426187) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079565454436426187&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Premium stylized 2D animated pirate action sequence, bold black ink-outline comic-animation style, flat cel-shaded coloring with dramatic high-contrast lighting, matching a high-end animated game-cinematic look. 15 seconds, fast-cut action-trailer pa…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2079565454436426187)
+
+</details>
+
+<a id="x-2089563357074559014"></a>
+### Two kids and a kite in 2D anime
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089563357074559014&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089563357074559014.jpg" width="260" alt="Two kids and a kite in 2D anime" title="Two kids and a kite in 2D anime"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2089563357074559014) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089563357074559014&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cute cinematic 14-second 2D anime-style video featuring two completely new child characters in a sunny park: a girl with long dark-brown hair, expressive brown eyes, a pink dress, white socks and pink shoes, and a boy with messy black hair, …
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2089563357074559014)
+
+</details>
+
+<a id="x-2128715157291368803"></a>
+### Warrior nun vs. demon in gothic cathedral
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128715157291368803&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2128715157291368803.jpg" width="260" alt="Warrior nun vs. demon in gothic cathedral" title="Warrior nun vs. demon in gothic cathedral"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2128715157291368803) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128715157291368803&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an extremely cinematic, dark, supernatural fantasy action sequence set inside a massive ancient gothic cathedral.
+
+MAIN CHARACTER:…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2128715157291368803)
+
+</details>
+
+<a id="x-2076979039747920309"></a>
+### A 3D cartoon girl bakes cupcakes
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2076979039747920309&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2076979039747920309.jpg" width="260" alt="A 3D cartoon girl bakes cupcakes" title="A 3D cartoon girl bakes cupcakes"></a>
+
+[@HaniaAi12](https://x.com/HaniaAi12/status/2076979039747920309) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2076979039747920309&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use the uploaded storyboard image as a visual reference only.
+
+Create a single 10-second cinematic 3D animation by recreating every storyboard panel in sequence. Do NOT animate the storyboard page itself. Rebuild every scene as a real animated enviro…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2076979039747920309)
+
+</details>
+
+<a id="x-2080354151750668360"></a>
+### A chaotic morning in 3D cartoon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080354151750668360&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080354151750668360.jpg" width="260" alt="A chaotic morning in 3D cartoon" title="A chaotic morning in 3D cartoon"></a>
+
+[@noorwithwifi](https://x.com/noorwithwifi/status/2080354151750668360) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080354151750668360&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a humorous animated short showing a chaotic morning where a man oversleeps, wakes up in panic, rushes through his routine, grabs a quick breakfast, gets ready in a hurry, and runs through a rainy city trying to catch the bus. After arriving at…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2080354151750668360)
+
+</details>
+
+<a id="x-2079374857159270882"></a>
+### Cooking wild fish soup by a sunlit forest stream
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079374857159270882&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079374857159270882.jpg" width="260" alt="Cooking wild fish soup by a sunlit forest stream" title="Cooking wild fish soup by a sunlit forest stream"></a>
+
+[@0xluffy_eth](https://x.com/0xluffy_eth/status/2079374857159270882) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079374857159270882&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+宁静的动画风河边森林野炊场景，新鲜食材直接从自然采集。
+
+手从清澈溪流捞出银鱼，采摘洗净青菜叶，砧板上切鱼片和蔬菜。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2079374857159270882)
+
+</details>
+
+<a id="x-2128714816617644071"></a>
+### Tiny 2D chef in a giant photoreal kitchen
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128714816617644071&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2128714816617644071.jpg" width="260" alt="Tiny 2D chef in a giant photoreal kitchen" title="Tiny 2D chef in a giant photoreal kitchen"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2128714816617644071) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128714816617644071&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a whimsical mixed-reality animation featuring a miniature hand-drawn 2D girl with curly black hair, oversized round glasses, a pink chef hat, white chef coat, and tiny red shoes, cooking inside a photorealistic giant kitchen.
+
+She struggles to…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2128714816617644071)
+
+</details>
+
+<a id="x-2100050884835332169"></a>
+### A curly high bun pops loose
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100050884835332169&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2100050884835332169.jpg" width="260" alt="A curly high bun pops loose" title="A curly high bun pops loose"></a>
+
+[@soulful__ai](https://x.com/soulful__ai/status/2100050884835332169) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100050884835332169&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cute, polished cinematic 3D animated video, exactly 15 seconds long, using the attached character sheet as the strict visual reference.
+
+CHARACTER…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2100050884835332169)
+
+</details>
+
+<a id="x-2124166885826871631"></a>
+### Torch-Bearing Woman Shields Child From Dusk Wolves
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124166885826871631&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124166885826871631.jpg" width="260" alt="Torch-Bearing Woman Shields Child From Dusk Wolves" title="Torch-Bearing Woman Shields Child From Dusk Wolves"></a>
+
+[@CodesWithAli](https://x.com/CodesWithAli/status/2124166885826871631) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124166885826871631&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic 3D animated fantasy adventure scene in a dark, mysterious forest at dusk. A brave young medieval woman holding a burning torch is protecting a small blonde girl from a pack of aggressive grey wolves. The wolves slowly surround them…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2124166885826871631)
+
+</details>
+
+<a id="x-2126313066413642091"></a>
+### Tiny Samurai Rabbit Warrior in Ruined Battlefield
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126313066413642091&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2126313066413642091.jpg" width="260" alt="Tiny Samurai Rabbit Warrior in Ruined Battlefield" title="Tiny Samurai Rabbit Warrior in Ruined Battlefield"></a>
+
+[@draavenai](https://x.com/draavenai/status/2126313066413642091) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126313066413642091&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic dark fantasy scene featuring a small anthropomorphic white rabbit warrior standing alone in the middle of a devastated battlefield. The rabbit wears traditional samurai-inspired armor, a dark blue warrior outfit, and carries a katana swor…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2126313066413642091)
+
+</details>
+
+<a id="x-2083544722996686991"></a>
+### Anime film look with a different lens on every cut
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083544722996686991&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083544722996686991.jpg" width="260" alt="Anime film look with a different lens on every cut" title="Anime film look with a different lens on every cut"></a>
+
+[@studio_oneroom](https://x.com/studio_oneroom/status/2083544722996686991) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083544722996686991&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+----------
+日本のフルカラーアニメ映画、シネマティック高品質映像。
+BGMなし、セリフなし、字幕なし、文字なし、環境音あり。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2083544722996686991)
+
+</details>
+
+<a id="x-2076415711375970372"></a>
+### Making a pressed-flower bookmark, anime ASMR
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2076415711375970372&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2076415711375970372.jpg" width="260" alt="Making a pressed-flower bookmark, anime ASMR" title="Making a pressed-flower bookmark, anime ASMR"></a>
+
+[@noorwithwifi](https://x.com/noorwithwifi/status/2076415711375970372) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2076415711375970372&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+ASMR anime scene of hands creating a pressed-flower bookmark on a warm wooden desk delicate petals are arranged, laminated, trimmed, and finished with a gold ribbon the translucent bookmark glows in sunlight beside a vintage book ghibli-inspired, dre…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2076415711375970372)
+
+</details>
+
+<a id="x-2078072313686184334"></a>
+### A clay pirate duck sails a bathtub
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2078072313686184334&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2078072313686184334.jpg" width="260" alt="A clay pirate duck sails a bathtub" title="A clay pirate duck sails a bathtub"></a>
+
+[@CharaspowerAI](https://x.com/CharaspowerAI/status/2078072313686184334) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2078072313686184334&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A clay  pirate captain duck with a tiny hat, wooden sword, eye patch and dramatic pose
+Sails across a bathtub ocean, battling giant soap waves and riding a sponge ship toward a rubber duck treasure island
+Bathroom fantasy world with bubbles, towels a…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2078072313686184334)
+
+</details>
+
+<a id="x-2128342031504445454"></a>
+### Photoreal coyote vs. roadrunner slapstick trap
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128342031504445454&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2128342031504445454.jpg" width="260" alt="Photoreal coyote vs. roadrunner slapstick trap" title="Photoreal coyote vs. roadrunner slapstick trap"></a>
+
+[@mehvishs25](https://x.com/mehvishs25/status/2128342031504445454) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128342031504445454&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 20-second photorealistic live-action wildlife comedy video with exaggerated classic cartoon slapstick physics.
+
+STYLE: Bright sunny desert highway surrounded by enormous red sandstone cliffs, realistic animal fur and feathers, sharp cinemati…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2128342031504445454)
+
+</details>
+
+<a id="x-2123125816213299296"></a>
+### Rainy Wooden-Village Straw-Hat Samurai (9:16 3D)
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123125816213299296&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123125816213299296.jpg" width="260" alt="Rainy Wooden-Village Straw-Hat Samurai (9:16 3D)" title="Rainy Wooden-Village Straw-Hat Samurai (9:16 3D)"></a>
+
+[@CodesWithAli](https://x.com/CodesWithAli/status/2123125816213299296) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123125816213299296&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic, ultra-realistic 3D Japanese Samurai warrior video, 20 seconds long, vertical 9:16 format.
+
+Scene 1: A mysterious samurai wearing a traditional black outfit and a wide straw hat stands silently in an ancient Japanese wooden village…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2123125816213299296)
+
+</details>
+
+<a id="x-2079150941648150607"></a>
+### Sky battle VFX with a live 16-panel camera grid
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079150941648150607&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079150941648150607.jpg" width="260" alt="Sky battle VFX with a live 16-panel camera grid" title="Sky battle VFX with a live 16-panel camera grid"></a>
+
+[@noorwithwifi](https://x.com/noorwithwifi/status/2079150941648150607) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079150941648150607&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an epic cinematic 3D animation/VFX camera showcase featuring a golden Garuda-like mythical warrior battling a celestial masked goddess above floating islands and glowing clouds. Demonstrate a sequence of cinematic camera techniques including e…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2079150941648150607)
+
+</details>
+
+<a id="x-2088827610902168020"></a>
+### Sunlit anime avocado toast breakfast
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088827610902168020&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088827610902168020.jpg" width="260" alt="Sunlit anime avocado toast breakfast" title="Sunlit anime avocado toast breakfast"></a>
+
+[@Sairah_0](https://x.com/Sairah_0/status/2088827610902168020) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088827610902168020&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Anime-style video depicting the preparation of avocado toast in a sunlit kitchen.
+
+•Scene 1 (0:00 - 0:01): Close-up of hands cutting a ripe avocado in half on a wooden cutting board with a knife, then using a spoon to scoop out the pit.…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2088827610902168020)
+
+</details>
+
+<a id="x-2080744222571848176"></a>
+### Claymation Odysseus meets the Cyclops
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080744222571848176&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080744222571848176.jpg" width="260" alt="Claymation Odysseus meets the Cyclops" title="Claymation Odysseus meets the Cyclops"></a>
+
+[@miilesus](https://x.com/miilesus/status/2080744222571848176) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080744222571848176&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 3D claymation style animation of a cute caricature of Odysseus, wearing weathered bronze armor, a deep red cape, leather sandals, and windswept hair, sailing alone across a miniature stormy sea in a tiny wooden ship. A gigantic Cyclops sudde…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2080744222571848176)
+
+</details>
+
+<a id="x-2083175095133237600"></a>
+### Neo-retro flat 2D anime, ambient sound only
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083175095133237600&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083175095133237600.jpg" width="260" alt="Neo-retro flat 2D anime, ambient sound only" title="Neo-retro flat 2D anime, ambient sound only"></a>
+
+[@aiehon_aya](https://x.com/aiehon_aya/status/2083175095133237600) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083175095133237600&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+日本のフルカラーアニメ映画風、シネマティックな高品質映像。
+BGMなし、セリフなし、字幕なし、文字なし、環境音のみ。
+…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2083175095133237600)
+
+</details>
+
+<a id="x-2083956213113639013"></a>
+### Hand-drawn animation with fluid transitions, no hard cuts
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083956213113639013&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083956213113639013.jpg" width="260" alt="Hand-drawn animation with fluid transitions, no hard cuts" title="Hand-drawn animation with fluid transitions, no hard cuts"></a>
+
+[@Ciri_ai](https://x.com/Ciri_ai/status/2083956213113639013) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083956213113639013&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Core Style: Fast, vivid, unstable. Fully hand-drawn with rich organic textures. Every transition is fluid and natural—never rigid or mechanically cut. The entire frame, including the background, remains in constant motion, driven simultaneously by em…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2083956213113639013)
+
+</details>
+
+<a id="x-2080976327231107259"></a>
+### A magical-girl battle in a rainy city
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080976327231107259&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080976327231107259.jpg" width="260" alt="A magical-girl battle in a rainy city" title="A magical-girl battle in a rainy city"></a>
+
+[@haruuraeadss](https://x.com/haruuraeadss/status/2080976327231107259) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080976327231107259&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+高品質アニメ映像。高密度3Dトゥーン／セルルック。劇場版クラスのキーアニメーション、上質なコンポジット、透明感のある照明、密度の高い背景美術。舞台は雨に濡れた壮麗な魔法都市。映画的なハイファンタジー・アクションRPGとして描く。参照画像のキャラクターが、自身の前方に展開した主ゲートと、周囲に展開した複数の収束ゲートから連続ビームを放ち、巨大な黒竜を最後は全ゲート同時斉射でオーバーキル気味に撃破する。
+
+【参照キャラクター固定】…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2080976327231107259)
+
+</details>
+
+<a id="x-2074744763505324502"></a>
+### Stop-motion potato chips stack into a brand logo
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2074744763505324502&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2074744763505324502.jpg" width="260" alt="Stop-motion potato chips stack into a brand logo" title="Stop-motion potato chips stack into a brand logo"></a>
+
+[@abs_crea8or](https://x.com/abs_crea8or/status/2074744763505324502) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2074744763505324502&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Stop-Motion Chip Stacking — Chips stack themselves into the logo shape or brand initials, then explode apart — playful, highly shareable.…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2074744763505324502)
+
+</details>
+
+<a id="x-2080539077603172597"></a>
+### An anime sword battle on a rooftop
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080539077603172597&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080539077603172597.jpg" width="260" alt="An anime sword battle on a rooftop" title="An anime sword battle on a rooftop"></a>
+
+[@haruuraeadss](https://x.com/haruuraeadss/status/2080539077603172597) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080539077603172597&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+引用元の投票よろ💕
+                                                                                                                                                     
+高品質アニメ映像。高密度3Dトゥーン／セルルックによる映画的アクションRPGの高速剣戟。劇場版クラスのキーアニメーション、上質なコンポジット、透明感のある照明、密度の高い背景美術。…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2080539077603172597)
+
+</details>
+
+<a id="x-2097837462512951458"></a>
+### Mercury sphere morphing into obsidian-floor EV
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097837462512951458&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2097837462512951458.jpg" width="260" alt="Mercury sphere morphing into obsidian-floor EV" title="Mercury sphere morphing into obsidian-floor EV"></a>
+
+[@IqrasaifiAI](https://x.com/IqrasaifiAI/status/2097837462512951458) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097837462512951458&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A hyper-realistic, photorealistic 8K CGI advertisement sequence for a futuristic luxury electric concept sports car, styled like a high-end commercial with a sleek, powerful, and sophisticated mood.
+
+Setting & EnvironmentSet in an infinite, minimalis…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2097837462512951458)
+
+</details>
+
+<a id="x-2088043186677542968"></a>
+### 21:9 anamorphic desert-planet sci-fi trailer
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088043186677542968&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088043186677542968.jpg" width="260" alt="21:9 anamorphic desert-planet sci-fi trailer" title="21:9 anamorphic desert-planet sci-fi trailer"></a>
+
+[@restofart](https://x.com/restofart/status/2088043186677542968) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088043186677542968&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A 15-second cinematic sci-fi epic movie-trailer montage on a vast desert planet, anamorphic widescreen 21:9, ultra-cinematic large-format look, vintage anamorphic lenses, shallow depth of field, thick atmospheric dust haze, strong horizontal lens fla…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2088043186677542968)
+
+</details>
+
+<a id="x-2021635240985604526"></a>
+### Boy Building LEGO in Sunlit Room (3D Timelapse)
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021635240985604526&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2021635240985604526.jpg" width="260" alt="Boy Building LEGO in Sunlit Room (3D Timelapse)" title="Boy Building LEGO in Sunlit Room (3D Timelapse)"></a>
+
+[@siveill](https://x.com/siveill/status/2021635240985604526) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2021635240985604526&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+男孩子在房间里认真组装乐高积木，画面采用3D动画风格，色彩鲜艳，线条流畅，充满童趣和活力，加入延时摄影效果展示组装过程。
+0-3秒：房间全景，阳光透过窗户洒在桌面上，男孩子坐在桌前专注地组装乐高积木，表情认真，镜头缓慢推近
+3-6秒：延时摄影效果展示男孩子快速拼接乐高积木的动作，积木块在他手中逐渐成型，镜头切换到不同角度…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#x-2021635240985604526)
+
+</details>
+
+<a id="bytedance-deep-sea-jellyfish"></a>
+### Deep-sea coral reef with glowing jellyfish
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-deep-sea-jellyfish&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/bytedance-deep-sea-jellyfish.jpg" width="260" alt="Deep-sea coral reef with glowing jellyfish" title="Deep-sea coral reef with glowing jellyfish"></a>
+
+[@ByteDance Seed](https://seed.bytedance.com/en/seedance2_5) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-deep-sea-jellyfish&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+深海珊瑚礁场景，蓝色主调的热带海底世界，大面积健康繁盛的彩色活珊瑚，包含枝状珊瑚、脑珊瑚、盘状珊瑚和柔软海扇珊瑚，大量热带鱼群自然穿梭其中，近景清晰鲜活，远景逐渐偏蓝偏灰、对比减弱，上方自然光经过海水过滤形成柔和体积光，海水中有细小悬浮颗粒和轻微流动感，软珊瑚轻轻摆动，鱼群运动平滑协调，添加一群半透明的淡紫色发光水母缓缓出现，共 8-12 只，大小各异。伞状体带有柔和的生物荧光效果，触须随波轻柔飘动，触须末端有微弱的紫色光点。水母大小与珊瑚和鱼类比例协调，发光效果柔和不刺眼，在深色海水背景中形成…
+```
+
+[전체 프롬프트 보기](prompts/animation.md#bytedance-deep-sea-jellyfish)
+
+</details>
+
+<a id="ads-fashion"></a>
+## 광고와 패션
+
+<a id="x-2108760866422415701"></a>
+### Subway train-door shatter and dustbin payback
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108760866422415701&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108760866422415701.jpg" width="260" alt="Subway train-door shatter and dustbin payback" title="Subway train-door shatter and dustbin payback"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2108760866422415701) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108760866422415701&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a live-action cinematic revenge-comedy video set in a Seoul subway station. Use realistic handheld camera movement, cold fluorescent lighting, teal-green accents, and real-time action.
+
+A Korean woman in her 20s with a black bob, sunglasses on…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2108760866422415701)
+
+</details>
+
+<a id="x-2106560621932384657"></a>
+### Toddler copying dad&#x27;s shave with a soap-foam Santa beard
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106560621932384657&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106560621932384657.jpg" width="260" alt="Toddler copying dad&#x27;s shave with a soap-foam Santa beard" title="Toddler copying dad&#x27;s shave with a soap-foam Santa beard"></a>
+
+[@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai/status/2106560621932384657) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106560621932384657&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a heartwarming and funny ultra-realistic 3D animated cinematic video in vertical 9:16 format.
+
+Scene: A cute little toddler boy is sitting on the bathroom floor in front of a dark blue liquid soap dispenser. His father is standing behind him i…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2106560621932384657)
+
+</details>
+
+<a id="x-2092783528887083290"></a>
+### A jeweled scorpion turns into a high heel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092783528887083290&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092783528887083290.jpg" width="260" alt="A jeweled scorpion turns into a high heel" title="A jeweled scorpion turns into a high heel"></a>
+
+[@juliaevee](https://x.com/juliaevee/status/2092783528887083290) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092783528887083290&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A close-up vertical shot in 4K resolution depicting a magical transformation. A woman's bare foot steps down onto a large, ornate scorpion made of polished black obsidian, dark red rubies, and gold metal accents resting on a polished marble floor. As…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2092783528887083290)
+
+</details>
+
+<a id="x-2108060187840180394"></a>
+### Top-down ceiling-fan shot for seamless outfit transitions
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108060187840180394&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108060187840180394.jpg" width="260" alt="Top-down ceiling-fan shot for seamless outfit transitions" title="Top-down ceiling-fan shot for seamless outfit transitions"></a>
+
+[@Zoyavelle](https://x.com/Zoyavelle/status/2108060187840180394) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108060187840180394&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic top-down overhead shot of a young Asian woman lying barefoot on an elegant vintage Persian rug in a warm, cozy living room, viewed through the wooden blades of a slowly rotating ceiling fan in the foreground. She has natural black hair an…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2108060187840180394)
+
+</details>
+
+<a id="x-2119757627689431448"></a>
+### Golden-hour convertible road-trip montage with character sheets
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119757627689431448&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119757627689431448.jpg" width="260" alt="Golden-hour convertible road-trip montage with character sheets" title="Golden-hour convertible road-trip montage with character sheets"></a>
+
+[@AIwithNatalia](https://x.com/AIwithNatalia/status/2119757627689431448) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119757627689431448&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+"JUST YOU, ME & THE OPEN ROAD" ❤️
+
+Aspect Ratio: 16:9 (Landscape)…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2119757627689431448)
+
+</details>
+
+<a id="x-2125519396420432258"></a>
+### Fifteen-second rapid-fire sports commercial montage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125519396420432258&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125519396420432258.jpg" width="260" alt="Fifteen-second rapid-fire sports commercial montage" title="Fifteen-second rapid-fire sports commercial montage"></a>
+
+[@iam_mian7](https://x.com/iam_mian7/status/2125519396420432258) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125519396420432258&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+0–2s:
+Explosive sprint start on professional track stadium, close-up of spikes pushing off ground, slow-motion dust burst, low-angle tracking shot.
+2–3s:…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125519396420432258)
+
+</details>
+
+<a id="x-2100456445900710158"></a>
+### A red-dress transformation on a Paris street
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100456445900710158&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2100456445900710158.jpg" width="260" alt="A red-dress transformation on a Paris street" title="A red-dress transformation on a Paris street"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2100456445900710158) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100456445900710158&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a cinematic fashion transformation video featuring a beautiful young woman walking through elegant Parisian streets. She begins in a clean white summer dress, walking naturally along a stylish city sidewalk surrounded by classic architecture,…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2100456445900710158)
+
+</details>
+
+<a id="x-2125089432965632262"></a>
+### Selfie travel vlog through a rainy English village
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125089432965632262&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125089432965632262.jpg" width="260" alt="Selfie travel vlog through a rainy English village" title="Selfie travel vlog through a rainy English village"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2125089432965632262) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125089432965632262&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second ultra-realistic cinematic travel vlog featuring a beautiful young East Asian woman with long, straight dark brown hair, wearing a cream knitted sweater, blue jeans, white sneakers, and a black backpack.
+
+Scene 1 (0–5 seconds):…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125089432965632262)
+
+</details>
+
+<a id="x-2101138386132386252"></a>
+### A sunlit skincare ritual
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101138386132386252&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2101138386132386252.jpg" width="260" alt="A sunlit skincare ritual" title="A sunlit skincare ritual"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2101138386132386252) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101138386132386252&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second photorealistic skincare video featuring a young Korean woman in a bright, elegant white room. Start with an extreme close-up of her natural face as she gently touches her cheek with her fingertip, showing realistic skin texture and…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2101138386132386252)
+
+</details>
+
+<a id="x-2089569072526823464"></a>
+### 60s continuous front-camera gym day vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089569072526823464&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089569072526823464.jpg" width="260" alt="60s continuous front-camera gym day vlog" title="60s continuous front-camera gym day vlog"></a>
+
+[@ZaraIrahh](https://x.com/ZaraIrahh/status/2089569072526823464) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089569072526823464&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 60-second realistic day-in-the-life gym vlog following the same young Korean woman in her early twenties from waking up at home, getting ready, going to the gym, working out, and returning home.
+
+Overall visual style…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2089569072526823464)
+
+</details>
+
+<a id="x-2091529113425297759"></a>
+### Mom serves crepes and Nutella, then steals the chair
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091529113425297759&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2091529113425297759.jpg" width="260" alt="Mom serves crepes and Nutella, then steals the chair" title="Mom serves crepes and Nutella, then steals the chair"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2091529113425297759) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091529113425297759&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A realistic, cinematic short video (about 20 seconds) set in a bright modern kitchen with glossy white cabinets, black granite countertop, stainless steel appliances, a black coffee machine, and a red blender in the background. Natural daylight fills…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2091529113425297759)
+
+</details>
+
+<a id="x-2092438692820295703"></a>
+### Rocket dune buggy desert pipeline firefight
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092438692820295703&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092438692820295703.jpg" width="260" alt="Rocket dune buggy desert pipeline firefight" title="Rocket dune buggy desert pipeline firefight"></a>
+
+[@Zyrellix](https://x.com/Zyrellix/status/2092438692820295703) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092438692820295703&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic 3D render, post-apocalyptic action sequence. A heavily modified dune buggy with flaming rocket boosters speeds along a metallic futuristic pipeline track through a desert canyon during golden hour. A leather-clad warrior swings a spiked fla…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2092438692820295703)
+
+</details>
+
+<a id="x-2093171913698988151"></a>
+### Outfit changes through a pixel field
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093171913698988151&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2093171913698988151.jpg" width="260" alt="Outfit changes through a pixel field" title="Outfit changes through a pixel field"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2093171913698988151) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093171913698988151&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Image 1 SHARON'S REAL FACE — sole source of her features, 100% match, zero drift: soft rounded oval face, warm light-beige skin with tiny freckles and beauty marks, GREEN eyes, dense straight feathered brows, small neat nose, full pink lips, small si…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2093171913698988151)
+
+</details>
+
+<a id="x-2077666970707890376"></a>
+### Sunlit bathroom commercial for a brightening face wash
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2077666970707890376&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2077666970707890376.jpg" width="260" alt="Sunlit bathroom commercial for a brightening face wash" title="Sunlit bathroom commercial for a brightening face wash"></a>
+
+[@Itswsm105f](https://x.com/Itswsm105f/status/2077666970707890376) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2077666970707890376&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a luxurious 15-second skincare commercial featuring a beautiful young woman promoting "LUMINA GLOW Brightening Face Wash." Elegant bathroom setting with soft natural sunlight, warm tones, premium beauty-commercial aesthetics, glowing skin, sha…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2077666970707890376)
+
+</details>
+
+<a id="x-2096440173072674962"></a>
+### Schoolgirl walks from classroom to a coastal railway
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096440173072674962&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2096440173072674962.jpg" width="260" alt="Schoolgirl walks from classroom to a coastal railway" title="Schoolgirl walks from classroom to a coastal railway"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2096440173072674962) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096440173072674962&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A korean girl, approximately 30-second cinematic video of a young East Asian schoolgirl with shoulder-length dark brown hair and soft bangs, wearing a classic school uniform consisting of a light blue collared shirt, cream-colored cardigan, navy blue…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2096440173072674962)
+
+</details>
+
+<a id="x-2079141591449739775"></a>
+### A UGC steak ad with a cartoon cat
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079141591449739775&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079141591449739775.jpg" width="260" alt="A UGC steak ad with a cartoon cat" title="A UGC steak ad with a cartoon cat"></a>
+
+[@RuzainaMeer](https://x.com/RuzainaMeer/status/2079141591449739775) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079141591449739775&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A highly realistic 12-second vertical UGC-style commercial filmed on a smartphone in a bright modern kitchen. A cheerful young creator holds up a pack of fresh premium meat and says excitedly, "You have to see how fresh this is!" As the package is op…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2079141591449739775)
+
+</details>
+
+<a id="x-2103788406392213575"></a>
+### A mugshot-style fashion editorial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103788406392213575&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2103788406392213575.jpg" width="260" alt="A mugshot-style fashion editorial" title="A mugshot-style fashion editorial"></a>
+
+[@Caden_Flux](https://x.com/Caden_Flux/status/2103788406392213575) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103788406392213575&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second fast-paced, smooth luxury fashion editorial video using the character sheet as the visual reference.
+
+Keep the same woman, face, brunette hair, fur jacket, red crop top, distressed denim, chains, makeup, and overall styling consist…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2103788406392213575)
+
+</details>
+
+<a id="x-2091392675912221176"></a>
+### Air-fried chicken and fries in one basket
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091392675912221176&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2091392675912221176.jpg" width="260" alt="Air-fried chicken and fries in one basket" title="Air-fried chicken and fries in one basket"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2091392675912221176) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091392675912221176&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 14-second cinematic, ultra-realistic commercial video using the provided air-fryer reference image and storyboard as visual reference.
+Keep the same modern black air fryer, same girl, same modern kitchen, same lighting, same overall visual s…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2091392675912221176)
+
+</details>
+
+<a id="x-2097194787564658942"></a>
+### A blue gemstone necklace in morning light
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097194787564658942&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2097194787564658942.jpg" width="260" alt="A blue gemstone necklace in morning light" title="A blue gemstone necklace in morning light"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2097194787564658942) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097194787564658942&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a 30-second cinematic luxury jewelry advertisement video in a warm and elegant style.
+The video opens with a beautifully decorated bedroom, soft morning sunlight, and a premium jewelry gift box placed on a wooden table.
+A woman gently picks u…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2097194787564658942)
+
+</details>
+
+<a id="x-2101887507059351894"></a>
+### A face cream surrounded by water and flowers
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101887507059351894&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2101887507059351894.jpg" width="260" alt="A face cream surrounded by water and flowers" title="A face cream surrounded by water and flowers"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2101887507059351894) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101887507059351894&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second ultra-realistic luxury skincare commercial featuring an elegant glass jar labeled “AQUA LUXE – DEEP HYDRATION” in a cool blue, refreshing environment. Start with a soft blue atmospheric background as gentle light rays and subtle wa…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2101887507059351894)
+
+</details>
+
+<a id="x-2109148182873845918"></a>
+### A facial at a luxury skincare clinic
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109148182873845918&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109148182873845918.jpg" width="260" alt="A facial at a luxury skincare clinic" title="A facial at a luxury skincare clinic"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2109148182873845918) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109148182873845918&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 27-second ultra-realistic cinematic beauty and skincare commercial in vertical 9:16 format. The video features a beautiful young Asian woman with long, soft dark-brown hair, natural glowing skin, and elegant makeup visiting a luxurious beaut…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2109148182873845918)
+
+</details>
+
+<a id="x-2091393149805756450"></a>
+### A serum ad on a dark mirror surface
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091393149805756450&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2091393149805756450.jpg" width="260" alt="A serum ad on a dark mirror surface" title="A serum ad on a dark mirror surface"></a>
+
+[@Zyrellix](https://x.com/Zyrellix/status/2091393149805756450) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091393149805756450&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A luxury, 8K ultra-realistic cinematic skincare commercial for "AURELIA SKIN HYDRATION SERUM" shot on 35mm lens in high-end studio lighting against a dark pitch-black background.
+The video opens with a macro extreme close-up of a clear glass serum dr…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2091393149805756450)
+
+</details>
+
+<a id="x-2102952087823044888"></a>
+### Unboxing and swatching a pink lip gloss
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102952087823044888&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2102952087823044888.jpg" width="260" alt="Unboxing and swatching a pink lip gloss" title="Unboxing and swatching a pink lip gloss"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2102952087823044888) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102952087823044888&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a realistic 10-second vertical beauty product video showing hands opening a small elegant cardboard package containing a premium pink lip gloss. The hands carefully remove the gloss from the box and reveal its sleek reflective silver cap and t…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2102952087823044888)
+
+</details>
+
+<a id="x-2091760321866186908"></a>
+### Mediterranean cliffside 3D commercial for a luxury perfume
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091760321866186908&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2091760321866186908.jpg" width="260" alt="Mediterranean cliffside 3D commercial for a luxury perfume" title="Mediterranean cliffside 3D commercial for a luxury perfume"></a>
+
+[@Zyrellix](https://x.com/Zyrellix/status/2091760321866186908) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091760321866186908&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic 3D product commercial for a luxury fragrance set against a sun-drenched Mediterranean coastal cliff overlooking vibrant turquoise water, hyper-realistic, 8k resolution, photorealistic lighting, ray-traced glass reflections, shot on 35mm a…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2091760321866186908)
+
+</details>
+
+<a id="x-2125225700336517601"></a>
+### Snowy wooden cabin porch winter jacket commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125225700336517601&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125225700336517601.jpg" width="260" alt="Snowy wooden cabin porch winter jacket commercial" title="Snowy wooden cabin porch winter jacket commercial"></a>
+
+[@ClaraOnAI](https://x.com/ClaraOnAI/status/2125225700336517601) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125225700336517601&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second cinematic winter jacket commercial, closely following the original video's scene composition, pacing, camera movements, and shot sequence. Replace the original woman with a different young adult woman, around 24 years old, with lon…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125225700336517601)
+
+</details>
+
+<a id="x-2088966649659764899"></a>
+### Fast-cut UGC haul featuring five everyday fashion favorites
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088966649659764899&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088966649659764899.jpg" width="260" alt="Fast-cut UGC haul featuring five everyday fashion favorites" title="Fast-cut UGC haul featuring five everyday fashion favorites"></a>
+
+[@sophiaparkerr_](https://x.com/sophiaparkerr_/status/2088966649659764899) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088966649659764899&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+FORMAT:16:9 widescreen, 15 seconds, realistic influencer-style lifestyle video, cinematic 4K, natural lighting, premium fashion aesthetic, fast-paced editing, authentic creator energy.
+
+0:00–0:03 — HOOK…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2088966649659764899)
+
+</details>
+
+<a id="x-2092087220207493341"></a>
+### Early-2000s Korean alley watermelon camcorder clip
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092087220207493341&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092087220207493341.jpg" width="260" alt="Early-2000s Korean alley watermelon camcorder clip" title="Early-2000s Korean alley watermelon camcorder clip"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2092087220207493341) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092087220207493341&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Main subject: Young Korean woman, early 20s, wearing a loose faded lavender T-shirt, cream pajama-style pants, black sneakers and a delicate necklace. Messy black side ponytail, natural makeup, realistic skin and completely consistent appearance.
+
+Lo…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2092087220207493341)
+
+</details>
+
+<a id="x-2093553083104350554"></a>
+### A morning gym ad with strength training
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093553083104350554&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2093553083104350554.jpg" width="260" alt="A morning gym ad with strength training" title="A morning gym ad with strength training"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2093553083104350554) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093553083104350554&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second ultra-realistic  morning gym advertisement featuring the same adult woman throughout. Start with her sitting on the edge of her bed in a loose dark-grey T-shirt and grey lounge pants, enjoying soft morning sunlight. She gets ready …
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2093553083104350554)
+
+</details>
+
+<a id="x-2077621815598592445"></a>
+### Blush-pink studio UGC ad for a glossy lipstick
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2077621815598592445&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2077621815598592445.jpg" width="260" alt="Blush-pink studio UGC ad for a glossy lipstick" title="Blush-pink studio UGC ad for a glossy lipstick"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2077621815598592445) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2077621815598592445&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use the uploaded reference image as the exact character reference. Preserve her facial identity, hairstyle, eye color, makeup, skin tone, body proportions, white sleeveless fitted top, pearl choker, bracelets, rings, and outfit consistency throughout…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2077621815598592445)
+
+</details>
+
+<a id="x-2095862309285421150"></a>
+### Burgundy studio beauty commercial for a four-pan blush
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095862309285421150&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2095862309285421150.jpg" width="260" alt="Burgundy studio beauty commercial for a four-pan blush" title="Burgundy studio beauty commercial for a four-pan blush"></a>
+
+[@sophiaparkerr_](https://x.com/sophiaparkerr_/status/2095862309285421150) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095862309285421150&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second fast-paced, high-end Huda Beauty cosmetics advertisement featuring the same red-haired female model from the provided facial reference.
+
+CHARACTER LOCK: Preserve her exact facial features, face shape, green eyes, copper-red hair, s…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2095862309285421150)
+
+</details>
+
+<a id="x-2088113339851546923"></a>
+### 85mm f/1.8 luxury Dubai travel vlog montage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088113339851546923&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088113339851546923.jpg" width="260" alt="85mm f/1.8 luxury Dubai travel vlog montage" title="85mm f/1.8 luxury Dubai travel vlog montage"></a>
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2088113339851546923) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088113339851546923&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A first-person cinematic travel vlog montage shot in 8k resolution, raw format, utilizing an 85mm lens at f/1.8 for extreme shallow depth of field and beautiful bokeh. The primary subject is a young woman with a meticulously styled shoulder-length br…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2088113339851546923)
+
+</details>
+
+<a id="x-2092808426024022269"></a>
+### Golden-hour Japanese lane blue popsicle moment
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092808426024022269&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092808426024022269.jpg" width="260" alt="Golden-hour Japanese lane blue popsicle moment" title="Golden-hour Japanese lane blue popsicle moment"></a>
+
+[@RizwanAly07](https://x.com/RizwanAly07/status/2092808426024022269) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092808426024022269&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic cinematic slice-of-life video set in a peaceful Japanese residential neighborhood during a warm summer evening.
+Main subject: A young Japanese woman in her early 20s, natural appearance, shoulder-length dark hair with soft b…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2092808426024022269)
+
+</details>
+
+<a id="x-2097870562349744351"></a>
+### iPhone GRWM to crowded football stadium reel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097870562349744351&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2097870562349744351.jpg" width="260" alt="iPhone GRWM to crowded football stadium reel" title="iPhone GRWM to crowded football stadium reel"></a>
+
+[@ZunairaSaeedAi](https://x.com/ZunairaSaeedAi/status/2097870562349744351) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097870562349744351&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style & Mood: Authentic iPhone GRWM + match-day experience reel with raw handheld realism, warm bedroom daylight evolving into bright stadium energy. Feels like a genuine Instagram/TikTok story — natural, candid, slightly imperfect, zero production g…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2097870562349744351)
+
+</details>
+
+<a id="x-2097791048147677313"></a>
+### Minimalist studio luxury perfume commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097791048147677313&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2097791048147677313.jpg" width="260" alt="Minimalist studio luxury perfume commercial" title="Minimalist studio luxury perfume commercial"></a>
+
+[@TaliaAariz](https://x.com/TaliaAariz/status/2097791048147677313) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097791048147677313&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic luxury perfume commercial featuring an elegant woman in a minimalist studio wearing a sophisticated black outfit, presenting a sleek black perfume bottle to the camera; close-up macro shots highlight the bottle and spray nozzle, followed …
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2097791048147677313)
+
+</details>
+
+<a id="x-2092093059454681420"></a>
+### Gravity-reversing cyber motorcycle chase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092093059454681420&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092093059454681420.jpg" width="260" alt="Gravity-reversing cyber motorcycle chase" title="Gravity-reversing cyber motorcycle chase"></a>
+
+[@NoOneIsHere2603](https://x.com/NoOneIsHere2603/status/2092093059454681420) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092093059454681420&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CHARACTER & VEHICLE CONSISTENCY
+
+Main character: a young Korean woman in her mid-20s, short black hair, wearing a fitted matte-black futuristic riding suit with subtle silver panels and a dark visor helmet. She rides the same sleek black futuristic e…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2092093059454681420)
+
+</details>
+
+<a id="x-2126559245584003409"></a>
+### Blue-dusk Downtown Dubai one-take dart chase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126559245584003409&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2126559245584003409.jpg" width="260" alt="Blue-dusk Downtown Dubai one-take dart chase" title="Blue-dusk Downtown Dubai one-take dart chase"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2126559245584003409) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126559245584003409&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second continuous cinematic dart-chase sequence set in Downtown Dubai at blue dusk. A young adult woman with long glossy black hair, expressive eyes, a royal-blue fitted windbreaker, dark grey cargo trousers, and black sneakers throws a s…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2126559245584003409)
+
+</details>
+
+<a id="x-2081055849556877749"></a>
+### A skincare vlog with a rubber duck
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081055849556877749&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081055849556877749.jpg" width="260" alt="A skincare vlog with a rubber duck" title="A skincare vlog with a rubber duck"></a>
+
+[@IsabellaHan_](https://x.com/IsabellaHan_/status/2081055849556877749) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081055849556877749&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic vertical 9:16 beauty vlog style, 4k resolution, ultra-realistic textures, clean lighting, and smooth camera stabilization.
+​Scene & Timeline Choreography 
+​00:00 - 00:02…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2081055849556877749)
+
+</details>
+
+<a id="x-2113142343675297826"></a>
+### An 8-second spice commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113142343675297826&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113142343675297826.jpg" width="260" alt="An 8-second spice commercial" title="An 8-second spice commercial"></a>
+
+[@olivajaneAI](https://x.com/olivajaneAI/status/2113142343675297826) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113142343675297826&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Here's a Seedance 2.0 Fast optimized prompt with a detailed timeline and fast commercial-style cuts.
+
+Seedance 2.0 Fast | Ultra-Realistic Food Commercial | 8 Seconds | 16:9…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2113142343675297826)
+
+</details>
+
+<a id="x-2092079387072250075"></a>
+### Arctic drone dive &amp; polar bear cub discovery
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092079387072250075&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092079387072250075.jpg" width="260" alt="Arctic drone dive &amp; polar bear cub discovery" title="Arctic drone dive &amp; polar bear cub discovery"></a>
+
+[@jzaib4269](https://x.com/jzaib4269/status/2092079387072250075) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092079387072250075&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a jaw-droppingly cinematic, ultra-realistic 14-second Arctic adventure designed as a “STOP SCROLLING” visual. The video should feel like a once-in-a-lifetime viral travel documentary captured by an elite National Geographic-style cinematograph…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2092079387072250075)
+
+</details>
+
+<a id="x-2118559810035593407"></a>
+### A futuristic sneaker in exploded view
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118559810035593407&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118559810035593407.jpg" width="260" alt="A futuristic sneaker in exploded view" title="A futuristic sneaker in exploded view"></a>
+
+[@ZarnishNael](https://x.com/ZarnishNael/status/2118559810035593407) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118559810035593407&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A premium futuristic sneaker floats in a dark minimalist studio with dramatic spotlighting and a glossy reflective black floor. The shoe slowly separates into multiple individual layers, revealing its advanced internal construction: a sleek upper mes…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2118559810035593407)
+
+</details>
+
+<a id="x-2020267913316561195"></a>
+### Natural-Light Perfume Ad From Script &amp; Bottle Ref
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020267913316561195&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020267913316561195.jpg" width="260" alt="Natural-Light Perfume Ad From Script &amp; Bottle Ref" title="Natural-Light Perfume Ad From Script &amp; Bottle Ref"></a>
+
+[@BFAVicky](https://x.com/BFAVicky/status/2020267913316561195) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020267913316561195&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+根据@图片1的脚本生成@图片2香水产品的广告内容，旁白的声音参考自然的女声用英文读，香水的比例要注意一些，要用自然的光线融入进背景里，不要太重的贴图和抠图感，节奏可以更明快一些。
+#seedance 2.0…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2020267913316561195)
+
+</details>
+
+<a id="x-2078490755958780363"></a>
+### A wireless earbuds product review
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2078490755958780363&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2078490755958780363.jpg" width="260" alt="A wireless earbuds product review" title="A wireless earbuds product review"></a>
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2078490755958780363) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2078490755958780363&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A young creator walks into a bright living room holding a pair of sleek wireless earbuds still inside their charging case. Looking directly into the camera, they smile and say, 'These have honestly become my everyday essential.' They open the case, p…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2078490755958780363)
+
+</details>
+
+<a id="x-2098103270086725812"></a>
+### Moonlit forest creature transformation &amp; duel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2098103270086725812&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2098103270086725812.jpg" width="260" alt="Moonlit forest creature transformation &amp; duel" title="Moonlit forest creature transformation &amp; duel"></a>
+
+[@auqibhabib](https://x.com/auqibhabib/status/2098103270086725812) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2098103270086725812&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic Hollywood-style creature-transformation short film, dramatic and emotionally grounded, edited in quick intercut segments with strategic slow-motion beats during key action moments.
+
+> **[0-3s]** Close-up on a man's face in a dark forest cle…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2098103270086725812)
+
+</details>
+
+<a id="x-2098216888908341418"></a>
+### South Asian college morning GRWM vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2098216888908341418&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2098216888908341418.jpg" width="260" alt="South Asian college morning GRWM vlog" title="South Asian college morning GRWM vlog"></a>
+
+[@HaniaAi12](https://x.com/HaniaAi12/status/2098216888908341418) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2098216888908341418&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Style: Cinematic, realistic, clean, soft morning light, natural movements, professional lifestyle vlog, vertical 9:16.
+
+Scene 1 — 0–5 sec | Wake Up…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2098216888908341418)
+
+</details>
+
+<a id="x-2089169790237814791"></a>
+### 4D cinema screen dragon fire bursting into crowd
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089169790237814791&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089169790237814791.jpg" width="260" alt="4D cinema screen dragon fire bursting into crowd" title="4D cinema screen dragon fire bursting into crowd"></a>
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2089169790237814791) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089169790237814791&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+[STYLE]
+Hyper-realistic handheld smartphone footage filmed by an audience member inside a packed 4D premium cinema, shot from the side seats, in one continuous unbroken take with no cuts. Raw documentary "phone-in-the-theatre" aesthetic: slight overe…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2089169790237814791)
+
+</details>
+
+<a id="x-2114590512208638086"></a>
+### A luxury car cruising a city at golden hour
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2114590512208638086&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2114590512208638086.jpg" width="260" alt="A luxury car cruising a city at golden hour" title="A luxury car cruising a city at golden hour"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2114590512208638086) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2114590512208638086&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic luxury car video featuring a sleek, premium vehicle cruising through a beautiful city at golden hour. Use smooth tracking shots, dramatic lighting, glossy reflections, stylish camera movements, realistic details, and a luxurious at…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2114590512208638086)
+
+</details>
+
+<a id="x-2125822470519472466"></a>
+### Miniature Modern Bridge DIY Engineering Timelapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125822470519472466&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125822470519472466.jpg" width="260" alt="Miniature Modern Bridge DIY Engineering Timelapse" title="Miniature Modern Bridge DIY Engineering Timelapse"></a>
+
+[@OliviaRose10un](https://x.com/OliviaRose10un/status/2125822470519472466) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125822470519472466&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Watch a stunning miniature modern bridge come to life through realistic DIY construction, precision engineering, satisfying timelapse, and breathtaking cinematic details.…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125822470519472466)
+
+</details>
+
+<a id="x-2125814942603563083"></a>
+### Dewy Skin Morning Vanity Luxury Skincare Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125814942603563083&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125814942603563083.jpg" width="260" alt="Dewy Skin Morning Vanity Luxury Skincare Commercial" title="Dewy Skin Morning Vanity Luxury Skincare Commercial"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2125814942603563083) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125814942603563083&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic luxury skincare commercial featuring a beautiful young East Asian woman with natural glowing skin and elegant dark hair styled in a soft bun.
+
+Scene 1: Close-up beauty shot highlighting her clear, dewy skin and delicate faci…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125814942603563083)
+
+</details>
+
+<a id="x-2080969538032611779"></a>
+### Golden-hour home office snack break UGC ad
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080969538032611779&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080969538032611779.jpg" width="260" alt="Golden-hour home office snack break UGC ad" title="Golden-hour home office snack break UGC ad"></a>
+
+[@abs_crea8or](https://x.com/abs_crea8or/status/2080969538032611779) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080969538032611779&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Generated video: premium UGC-style bitbyte ad showing a young professional taking a relaxing break from work in a warm golden-hour home office, naturally enjoying a bitbyte with realistic chocolate and wafer details, ending with the message: “Have a …
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2080969538032611779)
+
+</details>
+
+<a id="x-2124834716192747660"></a>
+### Miniature Two-Story Luxury Mansion DIY Timelapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124834716192747660&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124834716192747660.jpg" width="260" alt="Miniature Two-Story Luxury Mansion DIY Timelapse" title="Miniature Two-Story Luxury Mansion DIY Timelapse"></a>
+
+[@OliviaRose10un](https://x.com/OliviaRose10un/status/2124834716192747660) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124834716192747660&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Watch a stunning miniature two-story luxury mansion come to life through realistic DIY construction, satisfying building timelapses, creative craftsmanship, and cinematic architectural details.…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2124834716192747660)
+
+</details>
+
+<a id="x-2124737214777282802"></a>
+### Burgundy Mask Tube &amp; Exploding Crimson Petals
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124737214777282802&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124737214777282802.jpg" width="260" alt="Burgundy Mask Tube &amp; Exploding Crimson Petals" title="Burgundy Mask Tube &amp; Exploding Crimson Petals"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2124737214777282802) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124737214777282802&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a luxurious cinematic skincare product advertisement featuring a deep burgundy Paula’s Choice Hydrating Treatment Mask tube standing upright in the center. Surround the product with rich crimson and burgundy flower petals. Begin with a dramati…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2124737214777282802)
+
+</details>
+
+<a id="x-2125469696275497437"></a>
+### High-Ponytail Luxury Glass Perfume Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125469696275497437&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125469696275497437.jpg" width="260" alt="High-Ponytail Luxury Glass Perfume Commercial" title="High-Ponytail Luxury Glass Perfume Commercial"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2125469696275497437) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125469696275497437&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-realistic luxury perfume commercial featuring an elegant young woman with sleek dark brown hair tied in a high ponytail, wearing a sophisticated white sleeveless high-neck outfit. She gracefully holds a luxurious transparent glass per…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2125469696275497437)
+
+</details>
+
+<a id="x-2088447546230546444"></a>
+### Late-night wide-angle kitchen ramen vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088447546230546444&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088447546230546444.jpg" width="260" alt="Late-night wide-angle kitchen ramen vlog" title="Late-night wide-angle kitchen ramen vlog"></a>
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2088447546230546444) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088447546230546444&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A late-night, intimate vlog montage shot with a wide-angle lens in a dimly lit kitchen. The subject is a young man with messy wavy dark hair wearing a casual gray hoodie. The sequence covers cooking instant ramen: turning on a blue gas flame, pouring…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2088447546230546444)
+
+</details>
+
+<a id="x-2081218658618188267"></a>
+### Retro VHS-style treadmill cardio vlog in an indoor gym
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081218658618188267&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081218658618188267.jpg" width="260" alt="Retro VHS-style treadmill cardio vlog in an indoor gym" title="Retro VHS-style treadmill cardio vlog in an indoor gym"></a>
+
+[@sereinworld](https://x.com/sereinworld/status/2081218658618188267) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081218658618188267&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+80/90年代复古家用录像带风格健身 vlog。
+
+DV / VHS / 旧 DVD 质感，低清晰度，4:3 画幅，仿佛来自 80 年代末到 90 年代家用摄像机录下来的影像。整体呈现明显的复古磁带美学：轻微噪点、扫描线、磁带颗粒、轻微掉帧感、色彩偏暖且略微褪色、轻微模糊、低分辨率、边缘柔化、偶尔自动曝光漂移、延迟对焦、白平衡不稳定、灯光高光处带有柔和晕影，保留真实粗糙的老录像味道。画面像被翻录过几次的旧 DVD / 家用录像带，带一点年代感和生活气息。…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2081218658618188267)
+
+</details>
+
+<a id="x-2123825895358279903"></a>
+### Black Ribbed Perfume Bottle Water Splash &amp; Smoke
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123825895358279903&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123825895358279903.jpg" width="260" alt="Black Ribbed Perfume Bottle Water Splash &amp; Smoke" title="Black Ribbed Perfume Bottle Water Splash &amp; Smoke"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2123825895358279903) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123825895358279903&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic luxury perfume commercial featuring a sophisticated black ribbed glass perfume bottle with elegant gold detailing. Begin with a dramatic splash of crystal-clear water surrounding the bottle, followed by swirling atmospheric smoke. …
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2123825895358279903)
+
+</details>
+
+<a id="x-2081386564525953050"></a>
+### 2D sticker capybara pranks a live-action stir-fry
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081386564525953050&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081386564525953050.jpg" width="260" alt="2D sticker capybara pranks a live-action stir-fry" title="2D sticker capybara pranks a live-action stir-fry"></a>
+
+[@Soranlan](https://x.com/Soranlan/status/2081386564525953050) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081386564525953050&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+真人实拍 + 2D 动漫贴纸合成搞笑短视频
+【风格】
+真人实拍 + Flat 2D Sticker Composite 搞笑短视频。…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2081386564525953050)
+
+</details>
+
+<a id="x-2117152909758730271"></a>
+### 30-Year Lifespan Cultivation Sacrifice Drama
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117152909758730271&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117152909758730271.jpg" width="260" alt="30-Year Lifespan Cultivation Sacrifice Drama" title="30-Year Lifespan Cultivation Sacrifice Drama"></a>
+
+[@Soranlan](https://x.com/Soranlan/status/2117152909758730271) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117152909758730271&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Seedance 2.0 Mini｜《三十年阳寿》
+
+模型：Seedance 2.0 Mini…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2117152909758730271)
+
+</details>
+
+<a id="x-2080960631180570913"></a>
+### A luxury salon makeover
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080960631180570913&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080960631180570913.jpg" width="260" alt="A luxury salon makeover" title="A luxury salon makeover"></a>
+
+[@KrevixAi](https://x.com/KrevixAi/status/2080960631180570913) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080960631180570913&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Ultra-realistic cinematic beauty transformation, 15s, luxury salon commercial, hyper dynamic, seamless match cuts, speed ramps. Start in a bright minimalist studio with a static front-facing shot. A messy girl in an oversized gray T-shirt and round g…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2080960631180570913)
+
+</details>
+
+<a id="x-2081379282442420321"></a>
+### Wuxia water-walking master exposed by hidden stone pillars
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081379282442420321&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081379282442420321.jpg" width="260" alt="Wuxia water-walking master exposed by hidden stone pillars" title="Wuxia water-walking master exposed by hidden stone pillars"></a>
+
+[@Soranlan](https://x.com/Soranlan/status/2081379282442420321) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081379282442420321&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Seedance 2.0 视频生成词
+诗意仙侠冷面反转喜剧
+【风格】…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2081379282442420321)
+
+</details>
+
+<a id="x-2117171375064719437"></a>
+### Secret Sword Practice on Day Off Comedy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117171375064719437&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117171375064719437.jpg" width="260" alt="Secret Sword Practice on Day Off Comedy" title="Secret Sword Practice on Day Off Comedy"></a>
+
+[@Soranlan](https://x.com/Soranlan/status/2117171375064719437) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117171375064719437&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Seedance 2.0 Mini｜《今日放假》
+
+模型：Seedance 2.0 Mini…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2117171375064719437)
+
+</details>
+
+<a id="x-2119271742443327736"></a>
+### Xianxia Birthday Gift Misunderstanding Comedy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119271742443327736&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119271742443327736.jpg" width="260" alt="Xianxia Birthday Gift Misunderstanding Comedy" title="Xianxia Birthday Gift Misunderstanding Comedy"></a>
+
+[@Soranlan](https://x.com/Soranlan/status/2119271742443327736) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119271742443327736&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+《误会寿礼》｜Seedance 2.0 Mini 中文完整提示词
+一、项目总设定
+生成一部 15秒、16:9横屏、适配 Seedance 2.0 Mini 的 电影级真人仙侠反转喜剧短片。…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2119271742443327736)
+
+</details>
+
+<a id="x-2087723707443843262"></a>
+### Silent orbiting-light emotional kitchen monologue
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087723707443843262&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087723707443843262.jpg" width="260" alt="Silent orbiting-light emotional kitchen monologue" title="Silent orbiting-light emotional kitchen monologue"></a>
+
+[@clarkrhuz](https://x.com/clarkrhuz/status/2087723707443843262) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087723707443843262&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Close-up of an emotional monologue. The woman in @(image1) its at a wooden dining table in the dimly lit, warm wooden kitchen of @(image2)—wooden cabinets, deeply blurred bowls, plates, and storage shelves behind her, night outside the window. There …
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2087723707443843262)
+
+</details>
+
+<a id="x-2117159952251040147"></a>
+### Severing Ascension to Remember a Forgotten Sister
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117159952251040147&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117159952251040147.jpg" width="260" alt="Severing Ascension to Remember a Forgotten Sister" title="Severing Ascension to Remember a Forgotten Sister"></a>
+
+[@Soranlan](https://x.com/Soranlan/status/2117159952251040147) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117159952251040147&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Seedance 2.0 Mini｜《再认识一次》
+
+模型：Seedance 2.0 Mini…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2117159952251040147)
+
+</details>
+
+<a id="x-2089899904252747793"></a>
+### Goggled pillion dog rocket &amp; minigun chase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089899904252747793&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089899904252747793.jpg" width="260" alt="Goggled pillion dog rocket &amp; minigun chase" title="Goggled pillion dog rocket &amp; minigun chase"></a>
+
+[@justcamilleing](https://x.com/justcamilleing/status/2089899904252747793) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089899904252747793&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+ONE CONTINUOUS SHOT, NO CUTS. 
+
+The camera stays locked to the speeding motorcycle for the whole fifteen seconds, hard engine vibration and wind buffeting throughout. The coast road, dunes and breaking surf streak past in heavy motion blur while the …
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2089899904252747793)
+
+</details>
+
+<a id="bytedance-red-dunes-boots"></a>
+### Gravity-flip brand film for suede boots on red dunes
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-red-dunes-boots&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/bytedance-red-dunes-boots.jpg" width="260" alt="Gravity-flip brand film for suede boots on red dunes" title="Gravity-flip brand film for suede boots on red dunes"></a>
+
+[@ByteDance Seed](https://seed.bytedance.com/en/seedance2_5) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-red-dunes-boots&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+一部极具视觉张力的30秒高级品牌概念短片。开场采用超现实的颠倒视角，镜头随重力翻转，展现模特穿着复古麂皮靴的双脚轻踏在起伏的赤色沙丘上，微距镜头特写靴子表面的磨砂绒感与沾染的粗糙红沙颗粒。随后切入一系列充满失重感与梦幻色彩的蒙太奇：年轻的男女模特在暗流涌动的琥珀色风沙与冷冽的边缘轮廓光中轻盈向后坠落；镜头迅速切入面部的极锐利特写——风沙吹拂过沾着微小金沙的睫毛，模特佩戴着复古金属框架墨镜，弧形镜片中清晰地反射出荒野的烈日与风暴。随后，佩戴着做旧厚重银戒的手指，轻柔拂过粗粝沧桑的岩壁与随风狂舞的芦…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#bytedance-red-dunes-boots)
+
+</details>
+
+<a id="x-2089173407971811749"></a>
+### Music streaming vertical ad with crowd motion blur
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089173407971811749&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089173407971811749.jpg" width="260" alt="Music streaming vertical ad with crowd motion blur" title="Music streaming vertical ad with crowd motion blur"></a>
+
+[@AliceAICreator](https://x.com/AliceAICreator/status/2089173407971811749) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089173407971811749&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a product video ad from [image1],[image2], script "9:16, 24fps, 15 seconds. 0-3s: Close-up shot. In a dim room lit by warm ambient lamps, a stylish girl with bangs and freckles calmly puts on her over-ear headphones. 3-5s: Close-up of a finger…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2089173407971811749)
+
+</details>
+
+<a id="x-2117570244390629582"></a>
+### Blue &amp; Purple Acrylic Gem Floor Spread Timelapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117570244390629582&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117570244390629582.jpg" width="260" alt="Blue &amp; Purple Acrylic Gem Floor Spread Timelapse" title="Blue &amp; Purple Acrylic Gem Floor Spread Timelapse"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2117570244390629582) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117570244390629582&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical 9:16 video, fast-motion timelapse style in a bright empty room with white walls, bare concrete floor and a large window with greenery outside. A man in blue overalls and a white t-shirt uses a wide rake to spread a huge pyramid-shaped pile o…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2117570244390629582)
+
+</details>
+
+<a id="x-2117619279042363438"></a>
+### Teal &amp; Bronze Pebble Epoxy Terrazzo Floor
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117619279042363438&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117619279042363438.jpg" width="260" alt="Teal &amp; Bronze Pebble Epoxy Terrazzo Floor" title="Teal &amp; Bronze Pebble Epoxy Terrazzo Floor"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2117619279042363438) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117619279042363438&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A man in blue overalls uses a long rake to spread a large pile of smooth colorful pebbles evenly across the concrete floor of an empty sunlit room with white walls and a large window, the stones shimmering in teal, purple and bronze tones. Next, a wo…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2117619279042363438)
+
+</details>
+
+<a id="x-2117620262606614546"></a>
+### Wood Log-Slice Mosaic Epoxy Floor Timelapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117620262606614546&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117620262606614546.jpg" width="260" alt="Wood Log-Slice Mosaic Epoxy Floor Timelapse" title="Wood Log-Slice Mosaic Epoxy Floor Timelapse"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2117620262606614546) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117620262606614546&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical timelapse-style renovation video, fixed wide shot of a bright empty room with white walls, a large window on the right and blue painter's tape along the skirting boards. A workman in orange overalls dumps a heap of round log-slice discs onto…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2117620262606614546)
+
+</details>
+
+<a id="x-2119092317059481917"></a>
+### Colorful Metal Bottle-Cap Mosaic Epoxy Floor Renovation
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119092317059481917&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119092317059481917.jpg" width="260" alt="Colorful Metal Bottle-Cap Mosaic Epoxy Floor Renovation" title="Colorful Metal Bottle-Cap Mosaic Epoxy Floor Renovation"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2119092317059481917) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119092317059481917&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical satisfying renovation video in a bright empty room with white walls and a sunlit window. A man in denim overalls rakes an enormous pile of thousands of colorful metal bottle caps, spreading them into a perfectly even layer covering the entir…
+```
+
+[전체 프롬프트 보기](prompts/ads-fashion.md#x-2119092317059481917)
+
+</details>
+
+<a id="dialogue-comedy"></a>
+## 대화와 코미디
+
+<a id="x-2113841913065615450"></a>
+### Seoul subway platform coffee-splash and bin-slam comedy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113841913065615450&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113841913065615450.jpg" width="260" alt="Seoul subway platform coffee-splash and bin-slam comedy" title="Seoul subway platform coffee-splash and bin-slam comedy"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2113841913065615450) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113841913065615450&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a ultra-realistic live-action revenge-comedy scene inside a Seoul subway station. Natural handheld camera movement, cold fluorescent lighting, authentic subway ambience, realistic physical interactions, fast-paced action, and spontaneous facia…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2113841913065615450)
+
+</details>
+
+<a id="x-2083094742682787939"></a>
+### Ten-step mini DV morning espresso ASMR vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083094742682787939&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083094742682787939.jpg" width="260" alt="Ten-step mini DV morning espresso ASMR vlog" title="Ten-step mini DV morning espresso ASMR vlog"></a>
+
+[@Strength04_X](https://x.com/Strength04_X/status/2083094742682787939) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083094742682787939&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CAMERA / LOOK: Handheld mini DV camcorder footage filmed by the subject herself. Slight hand shake, occasional focus hunting, imperfect framing, natural zoom adjustments, soft tape-like image quality, subtle grain, realistic auto-exposure shifts from…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2083094742682787939)
+
+</details>
+
+<a id="x-2095351192054595892"></a>
+### Tennis-ball match cut from bleak ruin to sunny court
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095351192054595892&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2095351192054595892.jpg" width="260" alt="Tennis-ball match cut from bleak ruin to sunny court" title="Tennis-ball match cut from bleak ruin to sunny court"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2095351192054595892) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095351192054595892&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Multi-shot sequence with hard cuts between shots. Keep the same characters and visual style throughout. No music or score — only natural diegetic sound.
+
+SHOT 1 …
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2095351192054595892)
+
+</details>
+
+<a id="x-2109218767620444331"></a>
+### 2011 iPhone 4 front-camera selfie vlog in Seoul
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109218767620444331&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109218767620444331.jpg" width="260" alt="2011 iPhone 4 front-camera selfie vlog in Seoul" title="2011 iPhone 4 front-camera selfie vlog in Seoul"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2109218767620444331) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109218767620444331&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CAMERA:
+Early-2010s smartphone front-camera selfie vlog, filmed on an old iPhone 4 or Samsung Galaxy S2. The girl holds the phone at arm's length, occasionally switching to the rear camera to show her surroundings. Natural hand tremors, awkward frami…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2109218767620444331)
+
+</details>
+
+<a id="x-2110990656105807984"></a>
+### Barefoot pink-haired woman walking away from a midnight fireball
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110990656105807984&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110990656105807984.jpg" width="260" alt="Barefoot pink-haired woman walking away from a midnight fireball" title="Barefoot pink-haired woman walking away from a midnight fireball"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2110990656105807984) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110990656105807984&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+VISUAL STYLE
+
+Ultra-photorealistic Hollywood blockbuster cinematography. A dramatic nighttime explosion sequence featuring a mysterious young woman walking calmly toward the camera while a massive fireball erupts behind her. Realistic fire simulation…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2110990656105807984)
+
+</details>
+
+<a id="x-2106702315239686628"></a>
+### Storm-cage lightning warrior tearing reality in an IMAX beat sheet
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106702315239686628&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106702315239686628.jpg" width="260" alt="Storm-cage lightning warrior tearing reality in an IMAX beat sheet" title="Storm-cage lightning warrior tearing reality in an IMAX beat sheet"></a>
+
+[@itxabdullaa](https://x.com/itxabdullaa/status/2106702315239686628) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106702315239686628&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+16:9 • RAW DOCUMENTARY PHOTOREALISM • LIVE-ACTION IMAX/HDR • REALISTIC PHYSICS
+
+A dark-fantasy warrior with long disheveled black hair, cold expression, tattered gray-white scarf, shattered dark cloak and white-gray outfit awakens an abandoned battle…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2106702315239686628)
+
+</details>
+
+<a id="x-2085640281941307648"></a>
+### Seven-shot bedroom candid with a cat and a doorbell
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085640281941307648&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2085640281941307648.jpg" width="260" alt="Seven-shot bedroom candid with a cat and a doorbell" title="Seven-shot bedroom candid with a cat and a doorbell"></a>
+
+[@oggii_0](https://x.com/oggii_0/status/2085640281941307648) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085640281941307648&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Montage, multi-shot candid observational footage. Do not use a single camera angle or continuous take. Handheld documentary style with the feeling of accidental real-life capture. Slightly imperfect framing, subtle handheld shake, tiny reframing adju…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2085640281941307648)
+
+</details>
+
+<a id="x-2091737661061095648"></a>
+### Midday Korean pool splash vlog on a 2000s DV camcorder
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091737661061095648&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2091737661061095648.jpg" width="260" alt="Midday Korean pool splash vlog on a 2000s DV camcorder" title="Midday Korean pool splash vlog on a 2000s DV camcorder"></a>
+
+[@Strength04_X](https://x.com/Strength04_X/status/2091737661061095648) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2091737661061095648&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Main Subject:
+Young Korean woman, early 20s, navy one-piece swimsuit with a loose oversized shirt worn open over it, hair tied up in a high bun, swim goggles around her neck, playful cheerful energy.
+Location: Quiet outdoor community pool, sunny midd…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2091737661061095648)
+
+</details>
+
+<a id="x-2125432882412061128"></a>
+### Rainy temple showdown: female shinobi vs giant masked samurai
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125432882412061128&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125432882412061128.jpg" width="260" alt="Rainy temple showdown: female shinobi vs giant masked samurai" title="Rainy temple showdown: female shinobi vs giant masked samurai"></a>
+
+[@aniyaintel](https://x.com/aniyaintel/status/2125432882412061128) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125432882412061128&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second, 1080p ultra-photorealistic live-action Japanese supernatural martial arts battle featuring Hollywood-level action choreography, breathtaking cinematography, realistic physics, and spectacular practical-feeling VFX.
+
+OPENING SCENE:…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2125432882412061128)
+
+</details>
+
+<a id="x-2119293619282567471"></a>
+### Hand-painted snowy Upper West Side walk that never stops moving
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119293619282567471&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119293619282567471.jpg" width="260" alt="Hand-painted snowy Upper West Side walk that never stops moving" title="Hand-painted snowy Upper West Side walk that never stops moving"></a>
+
+[@ZaraIrahh](https://x.com/ZaraIrahh/status/2119293619282567471) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119293619282567471&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+AUDIO RULE: Natural sound only. No music, no score, no voiceover, no dialogue. Ambient winter city sound and foley only.
+
+MOTION RULE: Continuous movement in every shot. The couple never stop, freeze or hold a pose, and the camera is always moving. E…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2119293619282567471)
+
+</details>
+
+<a id="x-2088694686232031652"></a>
+### Early-morning corner coffee shop vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088694686232031652&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088694686232031652.jpg" width="260" alt="Early-morning corner coffee shop vlog" title="Early-morning corner coffee shop vlog"></a>
+
+[@Strength04_X](https://x.com/Strength04_X/status/2088694686232031652) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088694686232031652&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Main Subject:
+Young American woman, early 20s, natural everyday appearance, cropped puffer vest over a long-sleeve tee, biker shorts, white sneakers, hair in a high ponytail, minimal makeup, realistic skin texture, energetic morning-person personalit…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2088694686232031652)
+
+</details>
+
+<a id="x-2092444442250924417"></a>
+### 2000s Korean MiniDV 4:3 home tape test
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092444442250924417&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092444442250924417.jpg" width="260" alt="2000s Korean MiniDV 4:3 home tape test" title="2000s Korean MiniDV 4:3 home tape test"></a>
+
+[@mehvishs25](https://x.com/mehvishs25/status/2092444442250924417) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092444442250924417&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a highly realistic 30-second Seedance 2.5 video that feels like genuine early-2000s Korean MiniDV home-video footage accidentally preserved on tape. 4:3 aspect ratio, photorealistic and nostalgic, imperfect rather…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2092444442250924417)
+
+</details>
+
+<a id="x-2083148007843774669"></a>
+### Podcast interview driven by voice references
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083148007843774669&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083148007843774669.jpg" width="260" alt="Podcast interview driven by voice references" title="Podcast interview driven by voice references"></a>
+
+[@Nabilidosoo](https://x.com/Nabilidosoo/status/2083148007843774669) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083148007843774669&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+El entrevistador esta en su podcast  entrevistando a @8993a3ce-444a-414b-9800-6798a9c997eb y le pregunta con su voz @0949c9e6-24ae-4895-b567-94aa844e0150: " Buenas mi gente, tenemos un nuevo modelo de IA y hemos traido a un experto en ello, Nabil cue…
+```
+
+[전체 프롬프트 보기](prompts/dialogue-comedy.md#x-2083148007843774669)
+
+</details>
+
+<a id="everyday-life"></a>
+## 일상
+
+<a id="x-2079189509586260101"></a>
+### A beach day filmed on a phone
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079189509586260101&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079189509586260101.jpg" width="260" alt="A beach day filmed on a phone" title="A beach day filmed on a phone"></a>
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2079189509586260101) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079189509586260101&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Super casual real smartphone home video footage of a sunny beach day outing with friends. Natural mobile phone camera recording with slight authentic handheld shake, normal frame rate with smooth natural motion, rapid-fire montage with constant quick…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2079189509586260101)
+
+</details>
+
+<a id="x-2083659648108990925"></a>
+### Day-in-the-Life Travel Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083659648108990925&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083659648108990925.jpg" width="260" alt="Day-in-the-Life Travel Vlog" title="Day-in-the-Life Travel Vlog"></a>
+
+[@BubbleBrain](https://x.com/BubbleBrain/status/2083659648108990925) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083659648108990925&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A realistic handheld travel vlog filmed by a friend following the main character throughout the day. Use the woman from the reference image as the main subject. Maintain her exact facial identity, hairstyle, facial features, and body proportions thro…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2083659648108990925)
+
+</details>
+
+<a id="x-2079818537137475762"></a>
+### Claymation Haaland plants a giant leek and takes a selfie
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079818537137475762&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079818537137475762.jpg" width="260" alt="Claymation Haaland plants a giant leek and takes a selfie" title="Claymation Haaland plants a giant leek and takes a selfie"></a>
+
+[@noorwithwifi](https://x.com/noorwithwifi/status/2079818537137475762) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079818537137475762&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 3D claymation-style animation of a cute caricature of Erling Haaland wearing Norway's red number 9 football kit, white shorts, red socks, and red boots, with his signature blonde ponytail, walking across a simple muted green background while…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2079818537137475762)
+
+</details>
+
+<a id="x-2085422370362110168"></a>
+### Handheld DV morning dog-walk vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085422370362110168&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2085422370362110168.jpg" width="260" alt="Handheld DV morning dog-walk vlog" title="Handheld DV morning dog-walk vlog"></a>
+
+[@maxxmalist](https://x.com/maxxmalist/status/2085422370362110168) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085422370362110168&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CAMERA: Handheld DV 16mm daily vlog footage. The video MUST begin with her holding the camera at arm's length in selfie mode while stepping outside her apartment building with her dog. The first 20–30 seconds are entirely handheld. Later she occasion…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2085422370362110168)
+
+</details>
+
+<a id="x-2107530733212590250"></a>
+### 1800s Tuscany farm chores filmed on consumer DV
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107530733212590250&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107530733212590250.jpg" width="260" alt="1800s Tuscany farm chores filmed on consumer DV" title="1800s Tuscany farm chores filmed on consumer DV"></a>
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2107530733212590250) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107530733212590250&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+30-second ultra-realistic documentary slice-of-life video, early-2000s consumer DV camcorder aesthetic. A young Italian peasant woman in her early 20s, sun-weathered olive skin with freckles, dark brown wavy hair loosely tied with a faded scarf, worn…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2107530733212590250)
+
+</details>
+
+<a id="x-2085035378151510274"></a>
+### A 16mm gym diary vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085035378151510274&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2085035378151510274.jpg" width="260" alt="A 16mm gym diary vlog" title="A 16mm gym diary vlog"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2085035378151510274) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085035378151510274&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CAMERA:
+Handheld DV 16mm vlog footage. CHASE films herself at arm’s length and occasionally places the camera on a bench, gym bag, or near the stretching mat. Keep subtle hand movement, drifting composition, autofocus hunting, rushed reframing, uneve…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2085035378151510274)
+
+</details>
+
+<a id="x-2100070781174907387"></a>
+### A morning beauty and café routine
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100070781174907387&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2100070781174907387.jpg" width="260" alt="A morning beauty and café routine" title="A morning beauty and café routine"></a>
+
+[@aiwithaayat](https://x.com/aiwithaayat/status/2100070781174907387) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2100070781174907387&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a video of a Korean girl enjoying a calm, realistic morning beauty and café routine. A Korean girl with natural fair skin, long straight black hair, delicate facial features, and a soft elegant appearance starts her morning peacefully, applyi…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2100070781174907387)
+
+</details>
+
+<a id="x-2085045466719232351"></a>
+### A MiniDV tour of a palace above the clouds
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085045466719232351&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2085045466719232351.jpg" width="260" alt="A MiniDV tour of a palace above the clouds" title="A MiniDV tour of a palace above the clouds"></a>
+
+[@john87445528](https://x.com/john87445528/status/2085045466719232351) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085045466719232351&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Hướng dẫn: Phần A: Nữ chính 24 tuổi, gốc Đông Á, mặc đồ trắng (#1) và (#2), với các đặc điểm, độ tuổi và phong thái nhất quán xuyên suốt. Cô ấy có đôi mắt đen, hơi ẩm, sống mũi thanh tú và đôi môi hồng nhạt tự nhiên; làn da vẫn giữ được lỗ chân lông …
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2085045466719232351)
+
+</details>
+
+<a id="x-2083779989414019109"></a>
+### Korean Laundry Home Video
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083779989414019109&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083779989414019109.jpg" width="260" alt="Korean Laundry Home Video" title="Korean Laundry Home Video"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2083779989414019109) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083779989414019109&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+15s handheld home-video vlog, 7-shot montage. Photorealistic phone footage with slight tilt, natural shake, window light, subtle film grain.
+
+A woman (use Image1 only for facial identity and hairstyle) does laundry alone on a quiet morning. Outfit: o…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2083779989414019109)
+
+</details>
+
+<a id="x-2081353850779550056"></a>
+### A backstage fitting vlog on a MiniDV
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081353850779550056&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081353850779550056.jpg" width="260" alt="A backstage fitting vlog on a MiniDV" title="A backstage fitting vlog on a MiniDV"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2081353850779550056) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081353850779550056&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+DV 16mm handheld camcorder POV, CHASE filming herself, occasionally propped against a fitting-room mirror. Natural hand shake, imperfect framing, delayed focus, clumsy zooms, tape blur/noise, bloomed vanity lights, flickering auto-exposure, muted con…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2081353850779550056)
+
+</details>
+
+<a id="x-2094243156225315270"></a>
+### Snowboarding and catching air in the Alps
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2094243156225315270&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2094243156225315270.jpg" width="260" alt="Snowboarding and catching air in the Alps" title="Snowboarding and catching air in the Alps"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2094243156225315270) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2094243156225315270&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic vertical video of a young East Asian woman with long straight black hair snowboarding at a high-alpine ski resort on a bright sunny day. She wears a vibrant turquoise-blue ski jacket, black snow pants, white helmet, reflective orange-tinted…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2094243156225315270)
+
+</details>
+
+<a id="x-2088846290130190784"></a>
+### A slow morning: bed, waffles and the sea
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088846290130190784&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088846290130190784.jpg" width="260" alt="A slow morning: bed, waffles and the sea" title="A slow morning: bed, waffles and the sea"></a>
+
+[@AiwithElisia](https://x.com/AiwithElisia/status/2088846290130190784) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088846290130190784&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic, photorealistic lifestyle video of a young East Asian woman in a cozy modern apartment by the sea. The video has a warm, natural morning atmosphere with soft daylight coming through large windows, realistic skin texture, subtle fac…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2088846290130190784)
+
+</details>
+
+<a id="x-2096105365419209139"></a>
+### Rain, coffee and vinyl on a quiet afternoon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096105365419209139&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2096105365419209139.jpg" width="260" alt="Rain, coffee and vinyl on a quiet afternoon" title="Rain, coffee and vinyl on a quiet afternoon"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2096105365419209139) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096105365419209139&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A beautiful young East Asian woman with long straight black hair, wearing a soft off-white oversized sweater and matching loose pants, spends a quiet day alone in a high-rise apartment. Her mood is calm, slightly melancholic, and contemplative. She f…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2096105365419209139)
+
+</details>
+
+<a id="x-2109852187186827283"></a>
+### Late-night ramen at a convenience store
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109852187186827283&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109852187186827283.jpg" width="260" alt="Late-night ramen at a convenience store" title="Late-night ramen at a convenience store"></a>
+
+[@aiwithaayat](https://x.com/aiwithaayat/status/2109852187186827283) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109852187186827283&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a video 30 seconds, Beautiful Korean girls enjoying a late-night ramen break at a Korean convenience store. Three stylish young Korean women with natural Korean beauty, realistic skin texture, dark expressive eyes, and casual streetwear gathe…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2109852187186827283)
+
+</details>
+
+<a id="x-2103359307874226667"></a>
+### Slow winter days in a snowy cabin
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103359307874226667&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2103359307874226667.jpg" width="260" alt="Slow winter days in a snowy cabin" title="Slow winter days in a snowy cabin"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2103359307874226667) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103359307874226667&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a highly realistic cinematic winter video of a peaceful woman staying in a cozy wooden cabin surrounded by a beautiful snow-covered mountain landscape. Start with an intimate close-up of the woman resting peacefully indoors as warm golden sunl…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2103359307874226667)
+
+</details>
+
+<a id="x-2103702041365557449"></a>
+### A day at a village vegetable stall
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103702041365557449&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2103702041365557449.jpg" width="260" alt="A day at a village vegetable stall" title="A day at a village vegetable stall"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2103702041365557449) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103702041365557449&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a realistic 30-second cinematic vlog-style video featuring a young Korean girl working as a vegetable seller at a small countryside village market in Korea. She looks natural and friendly, wearing a simple cream knitted sweater, dark brown apr…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2103702041365557449)
+
+</details>
+
+<a id="x-2116042775007474169"></a>
+### An autumn day in Seoul
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116042775007474169&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2116042775007474169.jpg" width="260" alt="An autumn day in Seoul" title="An autumn day in Seoul"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2116042775007474169) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116042775007474169&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a video, a beautiful 15-second cinematic Korean girl lifestyle mini vlog. Feature a consistent 24-year-old Korean woman with natural beauty, long black hair, soft bangs, wearing an oversized maroon hoodie, loose pants, and a canvas shoulder b…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2116042775007474169)
+
+</details>
+
+<a id="x-2096465196856340515"></a>
+### Watermelon by a stream on a summer day
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096465196856340515&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2096465196856340515.jpg" width="260" alt="Watermelon by a stream on a summer day" title="Watermelon by a stream on a summer day"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2096465196856340515) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096465196856340515&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A graceful young Korean woman with soft short wavy brown hair, delicate features, gentle smiling eyes and a warm serene expression, wearing a light straw hat with frayed edges and a sleeveless white floral summer dress with subtle small patterns that…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2096465196856340515)
+
+</details>
+
+<a id="x-2084238339469615320"></a>
+### Tropical travel vlog, one face throughout
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084238339469615320&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084238339469615320.jpg" width="260" alt="Tropical travel vlog, one face throughout" title="Tropical travel vlog, one face throughout"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2084238339469615320) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084238339469615320&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A cinematic 30-second tropical travel vlog montage featuring a beautiful 20-year-old East Asian woman with dark hair exploring Hawaii during a dreamy summer vacation. Shot like an authentic luxury travel diary with handheld camera movement, candid mo…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2084238339469615320)
+
+</details>
+
+<a id="x-2089573549044568375"></a>
+### A gym vlog with continuous dialogue
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089573549044568375&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089573549044568375.jpg" width="260" alt="A gym vlog with continuous dialogue" title="A gym vlog with continuous dialogue"></a>
+
+[@noorlewisx](https://x.com/noorlewisx/status/2089573549044568375) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089573549044568375&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+15-Second Gym Vlog — Continuous Dialogue
+
+Character: The same young adult woman throughout the entire video, wearing a black T-shirt and sporty gym pants. Keep her face, hairstyle, outfit, and appearance consistent from beginning to end.…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2089573549044568375)
+
+</details>
+
+<a id="x-2113502626016825590"></a>
+### A peaceful day in Seoul
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113502626016825590&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113502626016825590.jpg" width="260" alt="A peaceful day in Seoul" title="A peaceful day in Seoul"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2113502626016825590) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113502626016825590&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 27-second photorealistic cinematic lifestyle film featuring a young Korean woman experiencing a peaceful day in Seoul, with a natural, emotional, slice-of-life atmosphere. Begin inside a modern office or study space as she stretches gently a…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2113502626016825590)
+
+</details>
+
+<a id="x-2109121097803374790"></a>
+### A coastal village walk at sunset
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109121097803374790&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109121097803374790.jpg" width="260" alt="A coastal village walk at sunset" title="A coastal village walk at sunset"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2109121097803374790) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109121097803374790&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second ultra-realistic cinematic lifestyle vlog featuring a beautiful young Korean woman with natural makeup and long dark hair tied in a ponytail. She wears a loose cream-colored jacket, beige trousers, white sneakers, and carries a brow…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2109121097803374790)
+
+</details>
+
+<a id="x-2110597035502272787"></a>
+### Tokyo from sunset to neon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110597035502272787&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110597035502272787.jpg" width="260" alt="Tokyo from sunset to neon" title="Tokyo from sunset to neon"></a>
+
+[@Aiwithmaha](https://x.com/Aiwithmaha/status/2110597035502272787) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110597035502272787&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 26-second ultra-realistic cinematic travel video featuring a beautiful young Korean woman exploring the streets of Tokyo, Japan, at night and during sunset, wearing a stylish black leather jacket with natural makeup and soft, wavy black hair…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2110597035502272787)
+
+</details>
+
+<a id="x-2101911177962090931"></a>
+### Slow days in a vintage countryside
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101911177962090931&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2101911177962090931.jpg" width="260" alt="Slow days in a vintage countryside" title="Slow days in a vintage countryside"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2101911177962090931) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101911177962090931&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A beautiful Korean girl in a dreamy vintage countryside setting.
+She wears a delicate white dress with black ribbon details and a lace headband.
+She rides a classic bicycle through a peaceful wildflower meadow under warm sunlight.…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2101911177962090931)
+
+</details>
+
+<a id="x-2099369971206013374"></a>
+### A productive day as a university student
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2099369971206013374&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2099369971206013374.jpg" width="260" alt="A productive day as a university student" title="A productive day as a university student"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2099369971206013374) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2099369971206013374&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic, realistic lifestyle video following a young Korean university girl through a peaceful and productive day.
+
+Start with her commuting to campus by city bus in the morning. Then show her studying in a bright university classroom with…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2099369971206013374)
+
+</details>
+
+<a id="x-2103701422252683461"></a>
+### A golden-hour road trip with friends
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103701422252683461&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2103701422252683461.jpg" width="260" alt="A golden-hour road trip with friends" title="A golden-hour road trip with friends"></a>
+
+[@aiwithaayat](https://x.com/aiwithaayat/status/2103701422252683461) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2103701422252683461&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Creative 30-second video, cinematic lifestyle road-trip short film with a warm, natural and nostalgic atmosphere, following two young women as they enjoy a spontaneous day together. Begin with a playful low-angle shot from inside a shopping cart, cap…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2103701422252683461)
+
+</details>
+
+<a id="x-2095356156487127394"></a>
+### Shopping a Korean fashion market
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095356156487127394&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2095356156487127394.jpg" width="260" alt="Shopping a Korean fashion market" title="Shopping a Korean fashion market"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2095356156487127394) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095356156487127394&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A young Korean girl shopping in a busy Korean fashion market.
+Keep the SAME Korean girl, SAME face, SAME hairstyle, SAME outfit, SAME body proportions, and SAME black handbag throughout the entire video. Maintain strong character and visual consisten…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2095356156487127394)
+
+</details>
+
+<a id="x-2101889590621536594"></a>
+### A dreamy day at the playground
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101889590621536594&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2101889590621536594.jpg" width="260" alt="A dreamy day at the playground" title="A dreamy day at the playground"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2101889590621536594) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2101889590621536594&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created a video of a beautiful Korean girl having a playful, dreamy day at a colorful outdoor playground.
+She wears a casual white shirt, dark jeans, sneakers, and carries a stylish leopard-print shoulder bag.
+Show her relaxing and playfully lying on…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2101889590621536594)
+
+</details>
+
+<a id="x-2083131866580672827"></a>
+### An ordinary day, deliberately unpolished
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083131866580672827&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083131866580672827.jpg" width="260" alt="An ordinary day, deliberately unpolished" title="An ordinary day, deliberately unpolished"></a>
+
+[@Strength04_X](https://x.com/Strength04_X/status/2083131866580672827) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083131866580672827&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Main Subject:
+Young Korean woman, early 20s, natural everyday appearance, oversized faded t-shirt tucked into shorts, hair tied up in a claw clip, minimal makeup, realistic skin texture, cheerful relaxed personality.
+Location: Small house window faci…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2083131866580672827)
+
+</details>
+
+<a id="x-2081195428922708039"></a>
+### A 2000s MiniDV bike ride by the Han River
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081195428922708039&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081195428922708039.jpg" width="260" alt="A 2000s MiniDV bike ride by the Han River" title="A 2000s MiniDV bike ride by the Han River"></a>
+
+[@ZephyraLeigh](https://x.com/ZephyraLeigh/status/2081195428922708039) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081195428922708039&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Main Subject: Young Korean woman, 22, natural appearance, shoulder-length dark brown hair tied in a loose ponytail with wispy bangs. Wearing a light blue oversized hoodie, black cycling shorts, white sneakers, and a small grey crossbody bag.
+
+Minimal…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2081195428922708039)
+
+</details>
+
+<a id="x-2093213626664706410"></a>
+### Three friends explore a Japanese market street
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093213626664706410&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2093213626664706410.jpg" width="260" alt="Three friends explore a Japanese market street" title="Three friends explore a Japanese market street"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2093213626664706410) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093213626664706410&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+STYLE: Ultra-realistic cinematic travel vlog, natural handheld camera, vibrant Japanese market, authentic Japanese street atmosphere, realistic crowd movement, warm daylight, natural facial expressions, smooth motion, 4K quality, 16:9.
+
+SCENE 1: Thre…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2093213626664706410)
+
+</details>
+
+<a id="x-2080999754859991152"></a>
+### A 16mm aerobics workout vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080999754859991152&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080999754859991152.jpg" width="260" alt="A 16mm aerobics workout vlog" title="A 16mm aerobics workout vlog"></a>
+
+[@saniaspeaks_](https://x.com/saniaspeaks_/status/2080999754859991152) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080999754859991152&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+DV 16mm handheld tape camcorder POV by CHASE, who occasionally props the camera on a treadmill console or nearby bench. Natural hand shake, crooked framing, delayed autofocus, clumsy zooms, imperfect framing; camcorder never visible. Soft vintage tap…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2080999754859991152)
+
+</details>
+
+<a id="x-2083539372478251247"></a>
+### DV 16mm first-person location diary
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083539372478251247&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083539372478251247.jpg" width="260" alt="DV 16mm first-person location diary" title="DV 16mm first-person location diary"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2083539372478251247) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083539372478251247&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+**CAMERA:**
+DV 16mm tape camcorder handheld feel. POV of CHASE holding the camera herself throughout each location, occasionally propped briefly for hands-free moments. Hand shake, misaligned framing, delayed focus pulls, clumsy zooms, occasional fac…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2083539372478251247)
+
+</details>
+
+<a id="x-2083520337157787838"></a>
+### A selfie vlog that looks like a real phone recording
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083520337157787838&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083520337157787838.jpg" width="260" alt="A selfie vlog that looks like a real phone recording" title="A selfie vlog that looks like a real phone recording"></a>
+
+[@saniaspeaks_](https://x.com/saniaspeaks_/status/2083520337157787838) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083520337157787838&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A photorealistic smartphone selfie vlog that looks exactly like a real mobile phone recording. A young Korean woman (image = her face and hair) visits a beautiful strawberry farm in Japan on a sunny spring morning. She naturally speaks Japanese throu…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2083520337157787838)
+
+</details>
+
+<a id="x-2083763307672981913"></a>
+### Mini DV kite-flying ASMR vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083763307672981913&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083763307672981913.jpg" width="260" alt="Mini DV kite-flying ASMR vlog" title="Mini DV kite-flying ASMR vlog"></a>
+
+[@Strength04_X](https://x.com/Strength04_X/status/2083763307672981913) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083763307672981913&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CAMERA / LOOK: Handheld mini DV camcorder footage filmed by the subject herself. Slight hand shake, occasional focus hunting, imperfect framing, natural zoom adjustments, soft tape-like image quality, subtle grain, realistic auto-exposure shifts from…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2083763307672981913)
+
+</details>
+
+<a id="x-2080938085081403765"></a>
+### A rainy riverside documentary shot
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080938085081403765&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080938085081403765.jpg" width="260" alt="A rainy riverside documentary shot" title="A rainy riverside documentary shot"></a>
+
+[@iamrealsnow](https://x.com/iamrealsnow/status/2080938085081403765) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080938085081403765&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Main subject: Young Korean man, early 20s, natural everyday appearance, oversized cream knit sweater with sleeves slightly covering his hands, relaxed dark olive cargo pants, white worn sneakers, simple silver bracelet on left wrist, medium-length bl…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2080938085081403765)
+
+</details>
+
+<a id="x-2079066277650600170"></a>
+### Fast-cut handheld vlog of a Hongdae tattoo and waffle tour
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079066277650600170&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079066277650600170.jpg" width="260" alt="Fast-cut handheld vlog of a Hongdae tattoo and waffle tour" title="Fast-cut handheld vlog of a Hongdae tattoo and waffle tour"></a>
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2079066277650600170) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079066277650600170&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Character Consistency: The subject is the young male influencer from the reference image @Image 1. In every time period and from every angle, the face shape, facial features, and skin tone must match @Image 1 exactly. Do not alter or distort the face…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2079066277650600170)
+
+</details>
+
+<a id="x-2081028788771815678"></a>
+### A paragliding travel vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081028788771815678&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081028788771815678.jpg" width="260" alt="A paragliding travel vlog" title="A paragliding travel vlog"></a>
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2081028788771815678) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081028788771815678&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Ultra-realistic live-action cinematic travel vlog, absolutely NO CGI, NO animation, NO game graphics, NO artificial visual effects.
+
+A young East Asian woman with long layered maroon hair, wearing the EXACT SAME professional paragliding outfit throug…
+```
+
+[전체 프롬프트 보기](prompts/everyday-life.md#x-2081028788771815678)
+
+</details>
+
+<a id="camera-effects"></a>
+## 카메라 움직임과 효과
+
+<a id="x-2092971211169100048"></a>
+### Old Seoul summer evening walk on a 2000s DV camcorder
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092971211169100048&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2092971211169100048.jpg" width="260" alt="Old Seoul summer evening walk on a 2000s DV camcorder" title="Old Seoul summer evening walk on a 2000s DV camcorder"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2092971211169100048) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2092971211169100048&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Prompt: Create a 30-second, 1080p ultra-realistic personal home-video showing an ordinary summer evening in the life of a young Korean woman. No reference image.
+
+MAIN SUBJECT…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2092971211169100048)
+
+</details>
+
+<a id="x-2124793660151603212"></a>
+### Late-night Korean ATM lobby disarm and beatdown
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124793660151603212&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124793660151603212.jpg" width="260" alt="Late-night Korean ATM lobby disarm and beatdown" title="Late-night Korean ATM lobby disarm and beatdown"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2124793660151603212) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124793660151603212&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CHARACTERS
+FEMALE LEAD — BO RA (25 Years Old)
+…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2124793660151603212)
+
+</details>
+
+<a id="x-2108049177259462719"></a>
+### Three-part nun-to-chainsaw-angel cathedral battle
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108049177259462719&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108049177259462719.jpg" width="260" alt="Three-part nun-to-chainsaw-angel cathedral battle" title="Three-part nun-to-chainsaw-angel cathedral battle"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2108049177259462719) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108049177259462719&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic 16:9 dark fantasy, photorealistic, Gothic cathedral, emerald-green glowing magic, dramatic low light, film grain. Generate in 3 parts of about 10 seconds each.
+
+PART 1…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2108049177259462719)
+
+</details>
+
+<a id="x-2120395099473322132"></a>
+### Reindeer-mounted rifleman fighting mutants in a foggy ruined city
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2120395099473322132&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2120395099473322132.jpg" width="260" alt="Reindeer-mounted rifleman fighting mutants in a foggy ruined city" title="Reindeer-mounted rifleman fighting mutants in a foggy ruined city"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2120395099473322132) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2120395099473322132&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+THE LAST RIDE — ASHEN HUNTERS
+
+Create an exactly 30-second, 16:9 photorealistic live-action survival-action film. Hollywood cinematography, dynamic camera, realistic physics and gray-blue lighting.…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2120395099473322132)
+
+</details>
+
+<a id="x-2126555812495806873"></a>
+### Rainy mountain shrine dragon vs. shadow duel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126555812495806873&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2126555812495806873.jpg" width="260" alt="Rainy mountain shrine dragon vs. shadow duel" title="Rainy mountain shrine dragon vs. shadow duel"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2126555812495806873) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126555812495806873&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+GOLDEN DRAGON FIST vs. DEMONIC SHADOW CLAWS — 30-SECOND CINEMATIC DUEL
+
+DURATION: Exactly 30 seconds | 16:9 | 24 FPS | 4K UHD…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2126555812495806873)
+
+</details>
+
+<a id="x-2124806317655138351"></a>
+### Gravity-bending Manhattan chase through rotating skyscrapers
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124806317655138351&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124806317655138351.jpg" width="260" alt="Gravity-bending Manhattan chase through rotating skyscrapers" title="Gravity-bending Manhattan chase through rotating skyscrapers"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2124806317655138351) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124806317655138351&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 26-second ultra-realistic Hollywood action sequence featuring @image1 as the protagonist and @image2 as the antagonist. Use the uploaded character references to preserve both characters’ facial identity, hairstyle, body proportions, and appe…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2124806317655138351)
+
+</details>
+
+<a id="x-2107096810783461509"></a>
+### Burgundy heels climbing a cloud-piercing spire house with groceries
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107096810783461509&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107096810783461509.jpg" width="260" alt="Burgundy heels climbing a cloud-piercing spire house with groceries" title="Burgundy heels climbing a cloud-piercing spire house with groceries"></a>
+
+[@sophiaparkerr_](https://x.com/sophiaparkerr_/status/2107096810783461509) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107096810783461509&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a cinematic, photorealistic 30-second vertical video using the provided girl reference image as the strict character reference.
+
+Preserve her exact facial identity, facial structure, skin tone, hairstyle, age, and natural proportions throughou…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2107096810783461509)
+
+</details>
+
+<a id="x-2106251329085874184"></a>
+### Seoul&#x27;s first snow on a 2000s DV camcorder
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106251329085874184&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106251329085874184.jpg" width="260" alt="Seoul&#x27;s first snow on a 2000s DV camcorder" title="Seoul&#x27;s first snow on a 2000s DV camcorder"></a>
+
+[@nawalsehar](https://x.com/nawalsehar/status/2106251329085874184) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106251329085874184&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second ultra-photorealistic early-2000s Korean DV-camcorder home video of a young Korean woman experiencing Seoul’s first snowfall of winter. Use the attached image as the character reference and keep her face, hairstyle, body proportions…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2106251329085874184)
+
+</details>
+
+<a id="x-2081371164728041980"></a>
+### Renovating an empty room in one locked shot
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081371164728041980&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081371164728041980.jpg" width="260" alt="Renovating an empty room in one locked shot" title="Renovating an empty room in one locked shot"></a>
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2081371164728041980) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081371164728041980&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 15-second seamless architectural space renovation animation.
+
+The camera remains completely fixed in the exact same position, angle, focal length, perspective, and composition throughout the entire video. No camera push-in, pull-out, panning…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2081371164728041980)
+
+</details>
+
+<a id="x-2102330407404572896"></a>
+### Coffee moments in a modern café
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102330407404572896&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2102330407404572896.jpg" width="260" alt="Coffee moments in a modern café" title="Coffee moments in a modern café"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2102330407404572896) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2102330407404572896&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Created this cozy cinematic coffee video, featuring the beautiful atmosphere of a modern café. The video begins with a warm cup of coffee placed on a marble table, creating a calm and inviting mood. Close-up shots capture the espresso flowing smoothl…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2102330407404572896)
+
+</details>
+
+<a id="x-2089188362490200313"></a>
+### Fingertip black-and-white manga portal
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089188362490200313&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089188362490200313.jpg" width="260" alt="Fingertip black-and-white manga portal" title="Fingertip black-and-white manga portal"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2089188362490200313) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089188362490200313&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A vertical cinematic shot of a woman wearing a pink short skirt in an indoor room manipulating an invisible portal with her fingertips. The space between her hands reveals a black-and-white manga illustrated version of her face and surroundings, perf…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2089188362490200313)
+
+</details>
+
+<a id="x-2093288705448685975"></a>
+### A pizza shop from morning prep to the dinner rush
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093288705448685975&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2093288705448685975.jpg" width="260" alt="A pizza shop from morning prep to the dinner rush" title="A pizza shop from morning prep to the dinner rush"></a>
+
+[@heyfatema](https://x.com/heyfatema/status/2093288705448685975) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2093288705448685975&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A warm, energetic 15-second ultra-realistic food commercial opens wide on a sunlit neighborhood pizza storefront with glowing signage as a young entrepreneur-chef in a black tee and tan apron unlocks the door and steps into the morning light, a gentl…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2093288705448685975)
+
+</details>
+
+<a id="x-2083246033761694117"></a>
+### One image overrides every earlier performer reference
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083246033761694117&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083246033761694117.jpg" width="260" alt="One image overrides every earlier performer reference" title="One image overrides every earlier performer reference"></a>
+
+[@EHuanglu](https://x.com/EHuanglu/status/2083246033761694117) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083246033761694117&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+@Image1 is the absolute reference for THE RAPPER and completely replaces every previous performer reference. Preserve his exact identity: middle-aged man with a high receding hairline, short salt-and-pepper hair, thick dark eyebrows, dark eyes and a …
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2083246033761694117)
+
+</details>
+
+<a id="x-2089547819103273211"></a>
+### Quiet-luxury gold watch product campaign
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089547819103273211&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089547819103273211.jpg" width="260" alt="Quiet-luxury gold watch product campaign" title="Quiet-luxury gold watch product campaign"></a>
+
+[@codewithhajra](https://x.com/codewithhajra/status/2089547819103273211) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089547819103273211&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create an ultra-luxurious cinematic fashion campaign featuring the exact gold rectangular Fossil watch from the reference image. Preserve the watch’s exact case shape, gold bracelet, white dial, Roman numerals, hands, date window, logo, proportions, …
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2089547819103273211)
+
+</details>
+
+<a id="x-2070862852735594771"></a>
+### Ten-second sourdough bread baking timelapse, hands only
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2070862852735594771&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2070862852735594771.jpg" width="260" alt="Ten-second sourdough bread baking timelapse, hands only" title="Ten-second sourdough bread baking timelapse, hands only"></a>
+
+[@Caden_Flux](https://x.com/Caden_Flux/status/2070862852735594771) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2070862852735594771&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Cinematic 10-sec sourdough recipe timelapse. 
+Hands + ingredients only, NO faces. 
+Warm natural kitchen lighting throughout.…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2070862852735594771)
+
+</details>
+
+<a id="x-2088690280979718295"></a>
+### 1980s Japanese TV obstacle-course splashdown
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088690280979718295&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2088690280979718295.jpg" width="260" alt="1980s Japanese TV obstacle-course splashdown" title="1980s Japanese TV obstacle-course splashdown"></a>
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2088690280979718295) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2088690280979718295&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Create a 30-second authentic 1980s Japanese game-show broadcast sequence inspired by classic Japanese obstacle-course television. Realistic live-action footage, broadcast-camera aesthetics, natural handheld movement, analog film grain, slightly washe…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2088690280979718295)
+
+</details>
+
+<a id="x-2087007129849012374"></a>
+### Identity-locked full-day career lifestyle reel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087007129849012374&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087007129849012374.jpg" width="260" alt="Identity-locked full-day career lifestyle reel" title="Identity-locked full-day career lifestyle reel"></a>
+
+[@mehvishs25](https://x.com/mehvishs25/status/2087007129849012374) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087007129849012374&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Use the attached reference image as the identity reference. Preserve the girl's face, hairstyle, body proportions, age, and overall appearance with near-perfect consistency across every shot. She wears realistic outfits appropriate for each scene whi…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2087007129849012374)
+
+</details>
+
+<a id="x-2084818925213065219"></a>
+### Glowing-staff traveler sitting down at a reference-guided market
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084818925213065219&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084818925213065219.jpg" width="260" alt="Glowing-staff traveler sitting down at a reference-guided market" title="Glowing-staff traveler sitting down at a reference-guided market"></a>
+
+[@chrisfirst](https://x.com/chrisfirst/status/2084818925213065219) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084818925213065219&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+We see [Reference Image] walking through a market inspired by [Reference Image] His staff has a slight glow from the light at the top. He approaches the food stand and sits down at a chair outdoors with a small table in front of it and he sit down. T…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2084818925213065219)
+
+</details>
+
+<a id="x-2089326041105915906"></a>
+### Girl swings on a web line across New York streets
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089326041105915906&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089326041105915906.jpg" width="260" alt="Girl swings on a web line across New York streets" title="Girl swings on a web line across New York streets"></a>
+
+[@MayaAiCreator](https://x.com/MayaAiCreator/status/2089326041105915906) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089326041105915906&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A young East Asian woman with a short bob haircut sits on a wide windowsill in a messy Brooklyn-style apartment bedroom. She wears a black long-sleeve top, red collared shirt with a dark tie, gray cargo pants with a light blue sweater tied around her…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2089326041105915906)
+
+</details>
+
+<a id="x-2075669026508853393"></a>
+### From a floor plan to a finished house
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2075669026508853393&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2075669026508853393.jpg" width="260" alt="From a floor plan to a finished house" title="From a floor plan to a finished house"></a>
+
+[@craftian_keskin](https://x.com/craftian_keskin/status/2075669026508853393) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2075669026508853393&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+,Use both attached images as strict reference material. The floor plan defines the exact room layout, dimensions, window placement, door locations, garage position, bathrooms, kitchen, living room, and bedroom. The exterior reference defines the exac…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2075669026508853393)
+
+</details>
+
+<a id="x-2089496531845980272"></a>
+### 1998 VHS high school four-location montage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089496531845980272&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2089496531845980272.jpg" width="260" alt="1998 VHS high school four-location montage" title="1998 VHS high school four-location montage"></a>
+
+[@viperstudios4](https://x.com/viperstudios4/status/2089496531845980272) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2089496531845980272&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+[Generation goal] Reference-to-video. One continuous 20-second handheld camcorder montage following a High school student named Kim through four locations, shot to look like 1998 consumer VHS home video.
+
+[Reference roles]…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2089496531845980272)
+
+</details>
+
+<a id="x-2081078057386021026"></a>
+### Tom Sawyer tricks Ben into whitewashing the fence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081078057386021026&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081078057386021026.jpg" width="260" alt="Tom Sawyer tricks Ben into whitewashing the fence" title="Tom Sawyer tricks Ben into whitewashing the fence"></a>
+
+[@airina_xyz](https://x.com/airina_xyz/status/2081078057386021026) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081078057386021026&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+The Adventures of Tom Sawyer — Whitewashing the Fence
+
+Characters:…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2081078057386021026)
+
+</details>
+
+<a id="x-2081427105435255093"></a>
+### Golden-hour one-take FPV drone flight across New York
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081427105435255093&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2081427105435255093.jpg" width="260" alt="Golden-hour one-take FPV drone flight across New York" title="Golden-hour one-take FPV drone flight across New York"></a>
+
+[@KrevixAi](https://x.com/KrevixAi/status/2081427105435255093) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2081427105435255093&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Ultra-cinematic FPV drone flight through New York City during golden hour, hyper-realistic, seamless continuous camera movement, one uninterrupted shot, no cuts, no teleportation, aggressive speed ramp transitions, realistic inertia, dynamic accelera…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2081427105435255093)
+
+</details>
+
+<a id="x-2079428121133240602"></a>
+### Continuous freefall through five portals and visual worlds
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079428121133240602&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079428121133240602.jpg" width="260" alt="Continuous freefall through five portals and visual worlds" title="Continuous freefall through five portals and visual worlds"></a>
+
+[@NababUddin2](https://x.com/NababUddin2/status/2079428121133240602) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079428121133240602&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+"STYLE
+Ultra-realistic cinematic adventure, live-action quality, blockbuster filmmaking, photorealistic, seamless visual transitions, grounded physics, natural daylight, HDR, immersive storytelling.
+…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2079428121133240602)
+
+</details>
+
+<a id="x-2118803488159518901"></a>
+### Troweling a blue-and-gold plaster wall
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118803488159518901&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118803488159518901.jpg" width="260" alt="Troweling a blue-and-gold plaster wall" title="Troweling a blue-and-gold plaster wall"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2118803488159518901) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118803488159518901&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical smartphone-style video, close-up shot: a hand grips a wide stainless steel plastering trowel with a black handle and scoops thick glossy navy blue paint marbled with shimmering metallic gold veins from a white plastic bucket standing against…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2118803488159518901)
+
+</details>
+
+<a id="x-2116426434025504817"></a>
+### A sunflower epoxy floor
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116426434025504817&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2116426434025504817.jpg" width="260" alt="A sunflower epoxy floor" title="A sunflower epoxy floor"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2116426434025504817) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116426434025504817&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical video in a bright empty room with white walls, a large window and a raw wooden subfloor. A man in blue overalls and work gloves rakes a big pile of fresh sunflowers, spreading them evenly across the entire floor with smooth sweeping motions …
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2116426434025504817)
+
+</details>
+
+<a id="bytedance-steampunk-clockwork"></a>
+### Steampunk brass clockwork miniature world one-take
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-steampunk-clockwork&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/bytedance-steampunk-clockwork.jpg" width="260" alt="Steampunk brass clockwork miniature world one-take" title="Steampunk brass clockwork miniature world one-take"></a>
+
+[@ByteDance Seed](https://seed.bytedance.com/en/seedance2_5) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=bytedance-steampunk-clockwork&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+一段高级、极具电影感的30秒3D动态图形序列，采用精致的蒸汽朋克与复古微缩景观风格，配合连续流畅的环绕与穿透运镜。
+[0-10秒]： 古董黄铜钟面微距特写，奇迹般层层展开为相互啮合的旋转齿轮环与体积雾。镜头向下穿透齿轮，一架机械扑翼机（Ornithopter），正从由做旧古籍堆叠而成的微缩峡谷中盘旋升空。
+[10-20秒]： 镜头跟随扑翼机的轨迹向前滑行，无缝穿透入一个高速旋转的华丽黄铜幻影箱（Zoetrope），内部投射出飞驰的机械骏马动态光影。光影跃出箱体，场景瞬间化为一辆黄铜质感悬浮缆车，…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#bytedance-steampunk-clockwork)
+
+</details>
+
+<a id="x-2115506584159969679"></a>
+### A red fractal epoxy floor
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2115506584159969679&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2115506584159969679.jpg" width="260" alt="A red fractal epoxy floor" title="A red fractal epoxy floor"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2115506584159969679) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2115506584159969679&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Static camera framed through a doorway looking into an empty bedroom with white paneled walls, crown molding and a bright window. A man in a black t-shirt, black cap and work gloves enters carrying a red bucket, pours glossy red epoxy onto the gray c…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2115506584159969679)
+
+</details>
+
+<a id="x-2116161380516601859"></a>
+### A vinyl-record epoxy floor
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116161380516601859&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2116161380516601859.jpg" width="260" alt="A vinyl-record epoxy floor" title="A vinyl-record epoxy floor"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2116161380516601859) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116161380516601859&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical video, static wide shot of an empty white room with a large window showing green trees. A man in blue overalls and work gloves rakes a huge mound of black vinyl records on the bare concrete floor, spreading the records flat and evenly across…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2116161380516601859)
+
+</details>
+
+<a id="x-2116533263543984512"></a>
+### Painting a door with liquid chrome
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116533263543984512&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2116533263543984512.jpg" width="260" alt="Painting a door with liquid chrome" title="Painting a door with liquid chrome"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2116533263543984512) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116533263543984512&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical photorealistic video in a bright modern home interior. A man in a fitted gray t-shirt, blue jeans and a smartwatch kneels on a plastic drop cloth bordered with yellow tape, dipping a large yellow-and-black paintbrush into an open can of thic…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2116533263543984512)
+
+</details>
+
+<a id="x-2116908365364256821"></a>
+### Casting a terrazzo sink by hand
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116908365364256821&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2116908365364256821.jpg" width="260" alt="Casting a terrazzo sink by hand" title="Casting a terrazzo sink by hand"></a>
+
+[@Rajrana12476547](https://x.com/Rajrana12476547/status/2116908365364256821) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116908365364256821&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A realistic DIY craft video filmed on a covered patio with a concrete wall and wooden door in the background. A man in a gray t-shirt and black cap stands at a rustic wooden table where an open yellow umbrella lies upside down like a mold. He scoops …
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2116908365364256821)
+
+</details>
+
+<a id="x-2117571161642893460"></a>
+### Rose Quartz Pebble Epoxy Floor Makeover (9:16)
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117571161642893460&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117571161642893460.jpg" width="260" alt="Rose Quartz Pebble Epoxy Floor Makeover (9:16)" title="Rose Quartz Pebble Epoxy Floor Makeover (9:16)"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2117571161642893460) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117571161642893460&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical 9:16 photorealistic renovation timelapse. In a bright empty white bedroom with a large sunlit window and blue painter tape along the floor edges, a bearded man in blue overalls rakes a huge mound of polished rose quartz pebbles, spreading th…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2117571161642893460)
+
+</details>
+
+<a id="x-2118023608815571361"></a>
+### An old tire becomes an infinity-mirror table
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118023608815571361&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118023608815571361.jpg" width="260" alt="An old tire becomes an infinity-mirror table" title="An old tire becomes an infinity-mirror table"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2118023608815571361) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118023608815571361&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical DIY video, photorealistic style. A man in a black baseball cap, gray t-shirt and black cargo pants kneels on a concrete patio beside a red brick wall with potted plants. He sprays foaming cleaner onto a filthy mud-caked car tire, scrubs it w…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2118023608815571361)
+
+</details>
+
+<a id="x-2118804474567205302"></a>
+### Terracotta Hexagon Honeycomb Tile Epoxy Timelapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118804474567205302&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118804474567205302.jpg" width="260" alt="Terracotta Hexagon Honeycomb Tile Epoxy Timelapse" title="Terracotta Hexagon Honeycomb Tile Epoxy Timelapse"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2118804474567205302) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118804474567205302&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Vertical hyperrealistic timelapse video of a floor renovation in a bright empty room with white walls, white ceiling and a large black-framed window. It opens on a bare concrete floor with a tall pile of terracotta hexagonal tiles in the center. A ma…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2118804474567205302)
+
+</details>
+
+<a id="x-2118975574861336982"></a>
+### A heart-pattern epoxy floor
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118975574861336982&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118975574861336982.jpg" width="260" alt="A heart-pattern epoxy floor" title="A heart-pattern epoxy floor"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2118975574861336982) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118975574861336982&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A satisfying DIY renovation video inside a bright empty room with white walls and a window. A man in blue overalls rakes a huge mound of thousands of small orange and green heart-shaped pieces covering the floor, then spreads them evenly across the e…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2118975574861336982)
+
+</details>
+
+<a id="x-2119023496684618046"></a>
+### Turquoise Glass Marbles Epoxy Floor in Black-Wall Room
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119023496684618046&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119023496684618046.jpg" width="260" alt="Turquoise Glass Marbles Epoxy Floor in Black-Wall Room" title="Turquoise Glass Marbles Epoxy Floor in Black-Wall Room"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2119023496684618046) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119023496684618046&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A fixed wide shot of a modern room with black walls, a large window showing greenery, and a concrete floor. A worker in orange overalls rakes a huge mountain of shiny turquoise glass marbles, spreading the pile evenly across the floor. Another worker…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2119023496684618046)
+
+</details>
+
+<a id="x-2119093181585179086"></a>
+### A rose-petal epoxy floor
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119093181585179086&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119093181585179086.jpg" width="260" alt="A rose-petal epoxy floor" title="A rose-petal epoxy floor"></a>
+
+[@Ruslanchain](https://x.com/Ruslanchain/status/2119093181585179086) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119093181585179086&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+A fast-motion timelapse inside an empty modern room with white walls, polished concrete floor, recessed ceiling lights and a large glass sliding door overlooking greenery. Two workers in blue shirts carry huge buckets of red roses, dump them in the c…
+```
+
+[전체 프롬프트 보기](prompts/camera-effects.md#x-2119093181585179086)
+
+</details>
+
+<a id="more"></a>
+## 기타
+
+<a id="x-2084969852171939875"></a>
+### Indonesian Coconut Hunt Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084969852171939875&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084969852171939875.jpg" width="260" alt="Indonesian Coconut Hunt Vlog" title="Indonesian Coconut Hunt Vlog"></a>
+
+[@saniaspeaks_](https://x.com/saniaspeaks_/status/2084969852171939875) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084969852171939875&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Preserve the exact face, hairstyle, identity, skin tone, and body proportions from @ image1 throughout. Outfit: oversized terracotta linen shirt, dusty burgundy wide-leg trousers, brown leather sandals, small gold hoop earrings, loose natural wavy ha…
+```
+
+[전체 프롬프트 보기](prompts/more.md#x-2084969852171939875)
+
+</details>
+
+<a id="x-2083905705300664481"></a>
+### CHASE Recovery MiniDV Diary
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083905705300664481&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083905705300664481.jpg" width="260" alt="CHASE Recovery MiniDV Diary" title="CHASE Recovery MiniDV Diary"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2083905705300664481) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083905705300664481&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+CAMERA:
+DV 16mm tape camcorder handheld feel. POV of CHASE holding the camera herself throughout each location, occasionally propped briefly for hands-free moments. Hand shake, misaligned framing, delayed focus pulls, clumsy zooms, occasional face cu…
+```
+
+[전체 프롬프트 보기](prompts/more.md#x-2083905705300664481)
+
+</details>
+
+<a id="x-2085033492870488195"></a>
+### The Umbrella Escape
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085033492870488195&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2085033492870488195.jpg" width="260" alt="The Umbrella Escape" title="The Umbrella Escape"></a>
+
+[@Dheepanratnam](https://x.com/Dheepanratnam/status/2085033492870488195) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2085033492870488195&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+{ "title": "The Umbrella Escape", "style": "3D Pixar family animation. Rainy city afternoon, vibrant reflections on wet pavement, action-comedy chase, warm and cool contrast, dynamic camera.", "shots": [ {"time":"00:00-00:03","type":"CLOSE-UP","actio…
+```
+
+[전체 프롬프트 보기](prompts/more.md#x-2085033492870488195)
+
+</details>
+
+<a id="x-2084997839059583450"></a>
+### Beach Day Phone Memory Montage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084997839059583450&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084997839059583450.jpg" width="260" alt="Beach Day Phone Memory Montage" title="Beach Day Phone Memory Montage"></a>
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2084997839059583450) · **[Freebeat에서 사용해 보기 →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084997839059583450&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>프롬프트</summary>
+
+```text
+Super casual real smartphone home video footage of a sunny beach day outing with friends. Natural mobile phone camera recording with slight authentic handheld shake, normal frame rate with smooth natural motion, rapid-fire montage with constant quick…
+```
+
+[전체 프롬프트 보기](prompts/more.md#x-2084997839059583450)
+
+</details>
+
+<a id="install-as-a-skill"></a>
+## 스킬 설치
+
+Claude Code나 Codex에서 이 프롬프트를 사용하세요. [SKILL.md](SKILL.md)
+
+<a id="add-a-prompt"></a>
+## 프롬프트 추가
+
+[이슈 등록](https://github.com/freebeatfit/awesome-seedance-2-prompts/issues/new?template=add-a-prompt.yml) · [풀 리퀘스트 열기](https://github.com/freebeatfit/awesome-seedance-2-prompts/compare)
+
+★ **다시 찾을 수 있도록 저장소에 별을 남겨 주세요.**
+
+## 크레딧
+
+프롬프트와 미리보기는 각 항목에 링크된 크리에이터의 것입니다. 원본 게시물을 찾게 해 준 공개 목록에 감사드립니다. [ByteDance Seed](https://seed.bytedance.com/en/seedance2_5) · [ZeroLu](https://github.com/ZeroLu/awesome-seedance-2.5) · [APIKO 2.5](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts) · [APIKO 2.0](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts) · [LearnPrompt](https://github.com/LearnPrompt/awesome-seedance)
+
+[MIT](LICENSE)

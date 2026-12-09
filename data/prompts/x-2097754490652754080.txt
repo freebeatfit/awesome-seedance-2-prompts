@@ -1,0 +1,155 @@
+Create a 30-second cinematic realistic action video with serious dramatic tone, not comedy.
+
+Core visual tone
+
+A stormy beach at late evening before nightfall.
+It is dark and cloudy, with rain and thunder in the distance, but the scene must still be clearly visible.
+Do not make it night.
+Faces, characters, and action must remain readable the whole time.
+The style is intense, emotional, realistic, and cinematic.
+
+Main characters
+
+Main heroine: a very attractive athletic adult woman in her 20s, wearing an outfit clearly inspired by classic Tomb Raider adventurer clothing: fitted dark tank top, short shorts, belt, boots, practical adventure look, wet from rain, strong and heroic.
+
+Pregnant woman: visibly pregnant, adult, scared but mobile.
+
+Grandmother: elderly woman, frightened and slower.
+
+Dog: medium-sized loyal dog.
+
+Zombies: a large aggressive crowd appears later, not at the beginning.
+
+VERY IMPORTANT STORY RULES
+
+Do NOT show any zombies in the first shot.
+
+The first shot must clearly show all four main characters: the heroine, the pregnant woman, the grandmother, and the dog.
+
+Also show the large inflatable flying rubber airplane they are trying to escape in.
+
+The plane should be large enough to carry the pregnant woman, grandmother, and dog.
+
+The heroine must use a pump and inflate the aircraft urgently.
+
+The tether rope must be cut manually with a knife in a visible, believable way.
+
+The cliff at the end must be a huge steep coastal cliff, not a small rock.
+
+Structure / timing
+
+0:00–0:05
+
+Wide cinematic establishing shot on the rainy beach.
+Show the heroine pumping air rapidly into a large inflatable flying rubber airplane, while the pregnant woman, grandmother, and dog stand nearby, waiting in panic.
+No zombies are visible yet.
+The sky is stormy, wind blows, rain falls, waves crash.
+The heroine is urgent and focused.
+
+Use dynamic cuts:
+
+wide shot showing all characters and the inflatable aircraft
+
+medium shot of the heroine pumping quickly
+
+close-up of the pregnant woman and grandmother looking worried
+
+quick shot of the dog
+
+close-up of the inflatable plane expanding and becoming ready
+
+0:05–0:10
+
+The inflatable aircraft is now fully inflated and ready.
+The heroine urgently shouts: “Hurry! Get inside, now!”
+The pregnant woman, grandmother, and dog quickly climb into the inflatable flying plane.
+The heroine helps them in.
+The pregnant woman asks: “What about you?”
+The heroine replies: “I’ll hold them off. Go!”
+She closes the inflatable door firmly.
+
+0:10–0:16
+
+Now, for the first time, a large horde of zombies appears in the distance and runs toward the plane across the beach.
+The heroine grabs a thick tether rope that is holding the inflatable plane down.
+She pulls out a knife and visibly cuts through the rope by force.
+
+Show the effort clearly:
+
+she grabs the rope tightly
+
+she hacks / saws through it with the knife
+
+rope fibers tear gradually
+
+the rope finally snaps
+
+the plane jerks upward and starts lifting into the air
+
+This must feel physical and urgent, not magical or automatic.
+
+0:16–0:23
+
+As soon as the rope snaps, the inflatable plane rises into the stormy sky carrying the pregnant woman, grandmother, and dog safely away.
+The heroine turns and runs fast along the beach toward a massive steep coastal cliff.
+Zombies chase her closely.
+She begins climbing the wet rock face in a desperate, athletic way.
+It should feel like a real vertical scramble up a large cliff.
+
+0:23–0:28
+
+The zombies reach her as she climbs, but she gets high enough and kicks several zombies off the cliff with her legs, sending them falling back down.
+This moment should be intense and triumphant.
+The cliff must feel tall and dangerous.
+
+0:28–0:30
+
+At the top or near the top of the cliff, the heroine turns and looks out.
+She sees the inflatable plane flying away safely in the stormy sky.
+She smiles with relief, emotional and proud that she saved them.
+
+End on a strong cinematic final shot.
+
+Style / camera guidance
+
+realistic cinematic action
+
+serious tone
+
+dramatic weather
+
+readable lighting
+
+no comedy
+
+fast pacing
+
+frequent cuts
+
+strong visual storytelling
+
+no confusing extra side actions
+
+no extra characters beyond those described
+
+no zombies in the opening shot
+
+keep continuity clear and logical
+
+Negative instructions
+
+Do not make it night
+
+Do not hide the other characters in the first shot
+
+Do not show zombies in the first shot
+
+Do not make the rope snap by itself
+
+Do not make the cliff small
+
+Do not turn this into parody or slapstick
+
+Do not lose visibility because of darkness
+
+#AIVideo
