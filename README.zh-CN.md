@@ -12,7 +12,7 @@
 
 字节跳动的 Seedance 2.0 与 **Seedance 2.5**（另有更快的 **Seedance 2.5 Flash**）能生成**最长 30 秒、自带声音、对白与口型同步的 480p–1080p 视频**，支持最多 **50 份参考素材**（30 张图片、10 段视频、10 段音频），覆盖文生视频、图生视频、多模态参考以及视频编辑与续写。
 
-姐妹仓库：[Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
+姐妹仓库：[Awesome Seedance 2.5 Flash Prompts](https://github.com/freebeatfit/awesome-seedance-2-5-flash-prompts)・[Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
 
 ## 复制提示词，还是一键打开 Freebeat
 

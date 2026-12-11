@@ -12,7 +12,7 @@
 
 Seedance 2.0 and **Seedance 2.5** by ByteDance (with faster **Seedance 2.5 Flash**) make **480p–1080p videos up to 30 seconds with native sound, dialogue, and lip-sync**, taking up to **50 references** (30 images, 10 videos, 10 audio) across text-to-video, image-to-video, multi-reference, and video edit/extend modes.
 
-Sister list: [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts).
+Sister list: [Awesome Seedance 2.5 Flash Prompts](https://github.com/freebeatfit/awesome-seedance-2-5-flash-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts).
 
 ## Copy a prompt vs. one click on Freebeat
 

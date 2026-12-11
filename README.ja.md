@@ -12,7 +12,7 @@
 
 ByteDance の Seedance 2.0 および **Seedance 2.5**（高速版 **Seedance 2.5 Flash** あり）は、**音声・セリフ・リップシンク付きの 480p〜1080p 動画を最長 30 秒**まで生成でき、最大 **50 件の参照素材**（画像 30・動画 10・音声 10）とテキスト・画像・マルチ参照・動画編集/延長モードに対応します。
 
-姉妹リスト：[Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
+姉妹リスト：[Awesome Seedance 2.5 Flash Prompts](https://github.com/freebeatfit/awesome-seedance-2-5-flash-prompts)・[Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
 
 ## プロンプトをコピーするか、Freebeat でワンクリック
 

@@ -12,7 +12,7 @@
 
 ByteDance의 Seedance 2.0 및 **Seedance 2.5**(고속 버전 **Seedance 2.5 Flash** 포함)는 **최대 30초의 480p–1080p 영상과 네이티브 사운드·대사·립싱크**를 함께 생성하며, 최대 **50개의 참조 자료**(이미지 30, 영상 10, 오디오 10)와 텍스트·이미지·멀티 참조·영상 편집/연장 모드를 지원합니다.
 
-자매 목록: [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
+자매 목록: [Awesome Seedance 2.5 Flash Prompts](https://github.com/freebeatfit/awesome-seedance-2-5-flash-prompts) · [Awesome HappyWan Prompts](https://github.com/freebeatfit/awesome-happywan-prompts)
 
 ## 프롬프트 복사 또는 Freebeat에서 원클릭
 

@@ -14,6 +14,7 @@ except ImportError:
 TOOL = "https://freebeat.ai/seedance-ai-video-generator"
 REPO = "https://github.com/freebeatfit/awesome-seedance-2-prompts"
 SISTER_REPO = "https://github.com/freebeatfit/awesome-happywan-prompts"
+FLASH_REPO = "https://github.com/freebeatfit/awesome-seedance-2-5-flash-prompts"
 README_LIMIT = 512_000
 PUBLIC_LISTS = {
     "ByteDance Seed": "https://seed.bytedance.com/en/seedance2_5",
@@ -58,7 +59,7 @@ LABELS = {
         "**480p–1080p videos up to 30 seconds with native sound, dialogue, and lip-sync**, taking up to "
         "**50 references** (30 images, 10 videos, 10 audio) across text-to-video, image-to-video, "
         "multi-reference, and video edit/extend modes.",
-        f"Sister list: [Awesome HappyWan Prompts]({SISTER_REPO}).",
+        f"Sister list: [Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO}) · [Awesome HappyWan Prompts]({SISTER_REPO}).",
         "Copy a prompt vs. one click on Freebeat",
         ("Copy a prompt", "Open it in Freebeat"),
         (
@@ -85,7 +86,7 @@ LABELS = {
         "**vídeos em 480p–1080p de até 30 segundos com som, diálogo e sincronia labial nativos**, aceitando até "
         "**50 referências** (30 imagens, 10 vídeos e 10 áudios) em texto para vídeo, imagem para vídeo, "
         "múltiplas referências e edição/extensão de vídeo.",
-        f"Lista irmã: [Awesome HappyWan Prompts]({SISTER_REPO}).",
+        f"Lista irmã: [Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO}) · [Awesome HappyWan Prompts]({SISTER_REPO}).",
         "Copiar um prompt ou abrir com um clique no Freebeat",
         ("Copie um prompt", "Abra no Freebeat"),
         (
@@ -112,7 +113,7 @@ LABELS = {
         "**vídeos en 480p–1080p de hasta 30 segundos con sonido, diálogo y sincronización labial nativos**, "
         "con hasta **50 referencias** (30 imágenes, 10 vídeos y 10 audios) en texto a vídeo, imagen a vídeo, "
         "multirreferencia y edición/extensión de vídeo.",
-        f"Lista hermana: [Awesome HappyWan Prompts]({SISTER_REPO}).",
+        f"Lista hermana: [Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO}) · [Awesome HappyWan Prompts]({SISTER_REPO}).",
         "Copiar un prompt o abrirlo en Freebeat con un clic",
         ("Copia un prompt", "Ábrelo en Freebeat"),
         (
@@ -138,7 +139,7 @@ LABELS = {
         "ByteDance の Seedance 2.0 および **Seedance 2.5**（高速版 **Seedance 2.5 Flash** あり）は、"
         "**音声・セリフ・リップシンク付きの 480p〜1080p 動画を最長 30 秒**まで生成でき、最大 **50 件の参照素材**"
         "（画像 30・動画 10・音声 10）とテキスト・画像・マルチ参照・動画編集/延長モードに対応します。",
-        f"姉妹リスト：[Awesome HappyWan Prompts]({SISTER_REPO})",
+        f"姉妹リスト：[Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO})・[Awesome HappyWan Prompts]({SISTER_REPO})",
         "プロンプトをコピーするか、Freebeat でワンクリック",
         ("プロンプトをコピー", "Freebeat で開く"),
         (
@@ -164,7 +165,7 @@ LABELS = {
         "ByteDance의 Seedance 2.0 및 **Seedance 2.5**(고속 버전 **Seedance 2.5 Flash** 포함)는 "
         "**최대 30초의 480p–1080p 영상과 네이티브 사운드·대사·립싱크**를 함께 생성하며, 최대 **50개의 참조 자료**"
         "(이미지 30, 영상 10, 오디오 10)와 텍스트·이미지·멀티 참조·영상 편집/연장 모드를 지원합니다.",
-        f"자매 목록: [Awesome HappyWan Prompts]({SISTER_REPO})",
+        f"자매 목록: [Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO}) · [Awesome HappyWan Prompts]({SISTER_REPO})",
         "프롬프트 복사 또는 Freebeat에서 원클릭",
         ("프롬프트 복사", "Freebeat에서 열기"),
         (
@@ -191,7 +192,7 @@ LABELS = {
         "**bis zu 30 Sekunden lange 480p–1080p-Videos mit nativem Ton, Dialog und Lippensynchronisation** sowie bis zu "
         "**50 Referenzen** (30 Bilder, 10 Videos, 10 Audios) für Text-zu-Video, Bild-zu-Video, "
         "Multi-Referenz sowie Video-Bearbeitung und -Verlängerung.",
-        f"Schwesterliste: [Awesome HappyWan Prompts]({SISTER_REPO}).",
+        f"Schwesterliste: [Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO}) · [Awesome HappyWan Prompts]({SISTER_REPO}).",
         "Prompt kopieren oder mit einem Klick in Freebeat öffnen",
         ("Prompt kopieren", "In Freebeat öffnen"),
         (
@@ -218,7 +219,7 @@ LABELS = {
         "**vidéos 480p–1080p jusqu’à 30 secondes avec son, dialogues et synchronisation labiale natifs**, jusqu’à "
         "**50 références** (30 images, 10 vidéos, 10 audios) en texte-vers-vidéo, image-vers-vidéo, "
         "multi-référence ainsi qu’en édition et extension vidéo.",
-        f"Liste sœur : [Awesome HappyWan Prompts]({SISTER_REPO}).",
+        f"Liste sœur : [Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO}) · [Awesome HappyWan Prompts]({SISTER_REPO}).",
         "Copier un prompt ou l’ouvrir en un clic dans Freebeat",
         ("Copiez un prompt", "Ouvrez-le dans Freebeat"),
         (
@@ -244,7 +245,7 @@ LABELS = {
         "字节跳动的 Seedance 2.0 与 **Seedance 2.5**（另有更快的 **Seedance 2.5 Flash**）能生成"
         "**最长 30 秒、自带声音、对白与口型同步的 480p–1080p 视频**，支持最多 **50 份参考素材**"
         "（30 张图片、10 段视频、10 段音频），覆盖文生视频、图生视频、多模态参考以及视频编辑与续写。",
-        f"姐妹仓库：[Awesome HappyWan Prompts]({SISTER_REPO})",
+        f"姐妹仓库：[Awesome Seedance 2.5 Flash Prompts]({FLASH_REPO})・[Awesome HappyWan Prompts]({SISTER_REPO})",
         "复制提示词，还是一键打开 Freebeat",
         ("复制提示词", "在 Freebeat 打开"),
         (
