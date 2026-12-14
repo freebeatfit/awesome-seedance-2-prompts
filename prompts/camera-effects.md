@@ -112,6 +112,128 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 </details>
 
+<a id="x-2105860239375638663"></a>
+### 2000s Seoul Neighborhood DV Home Video
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105860239375638663&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2105860239375638663.jpg" width="260" alt="2000s Seoul Neighborhood DV Home Video" title="2000s Seoul Neighborhood DV Home Video"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2105860239375638663) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105860239375638663&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a ultra-realistic early-2000s consumer DV camcorder home video of a young Korean woman enjoying a simple day in an older Seoul residential neighborhood. Use the attached image as the character reference and keep her face and appearance consistent. She wears a pink fitted crop top, white casual shorts, simple slippers, and a small bracelet, carrying a clear water bottle.
+
+She steps out of her home, closes the door and walks through the quiet neighborhood with the bottle in hand. Along the way, she greets a few friendly neighbors with natural smiles and small waves.
+
+She reaches a neighborhood park and sits on a bench, casually watching children playing football. Suddenly, the football rolls toward her. She picks it up, smiles, kicks it gently back to the children and says, “Enjoy!” The children laugh and continue playing.
+
+She leaves the park and walks down the street, still carrying her water bottle. She stops at a small street vendor selling sweet corn, buys one and happily takes her first bite while walking.
+
+While eating, her water bottle accidentally slips from her hand and falls onto the sidewalk. She pauses, looks down, laughs softly, picks it up, takes another bite of the sweet corn and continues walking home.
+
+Near the end, she walks slowly down the residential lane with the water bottle in one hand and sweet corn in the other, enjoying her snack. She looks toward the camera, smiles naturally and says “Bye bye!”, then walks away.
+
+Use raw early-2000s consumer DV-camera footage: handheld shake, imperfect framing, autofocus hunting, slight exposure shifts, soft digital detail, mild digital noise, natural motion blur and occasional awkward zooms. Authentic home-video feeling, realistic skin, natural expressions and believable movement.
+
+Natural neighborhood audio only: footsteps, birds, distant traffic, children playing football, neighbors talking, bicycle sounds, vendor ambience, water bottle movement and light wind. No music, narration, subtitles, beauty filters, CGI, cinematic commercial look or polished camera movement.
+```
+
+</details>
+
+<a id="x-2131142850716762126"></a>
+### Playful Pizza Pinch and Frying Pan Bonk
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131142850716762126&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2131142850716762126.jpg" width="260" alt="Playful Pizza Pinch and Frying Pan Bonk" title="Playful Pizza Pinch and Frying Pan Bonk"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2131142850716762126) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131142850716762126&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+15 seconds. Nine shots with clean cuts. Photorealistic live-action domestic comedy with two adult actors. No reference images needed. No dialogue, music, captions or logos.
+
+CAMERA AND LOOK
+
+Handheld DV 16mm tape camcorder feel. Film the scene as if a friend standing near the television caught a private joke between a couple. Tiny natural hand tremors, slightly imperfect framing, soft tape texture, restrained highlights. The first frame already shows both faces and both pizza slices. It starts just a touch soft; focus settles on his eyes as he glances sideways. Keep the pinch, her reaction and the final gag clearly in focus.
+
+Late-afternoon light comes through one window beside the sofa. Soft shadows under their chins, fine facial hair visible in the sidelight, natural skin texture, a few loose hairs, real fabric creases. The same light and skin tones carry across every cut. Their expressions are small enough to feel private. The close-ups let us catch them.
+
+THE COUPLE
+
+MILA is a striking 20-year-old American brunette. Long dark-brown hair in a high, slightly messy ponytail, expressive brown eyes, softly defined lashes, natural matte skin and tiny stud earrings. She has a slim athletic figure with a very large, full bust, very full rounded buttocks, a narrow waist, a flat stomach and lean arms and legs. Preserve these proportions in every shot, seated and standing.
+
+She wears a fitted pale-pink cropped camisole with thin lavender straps, a low scoop neckline and tiny purple hearts. Matching short pajama shorts with lavender piping, a small bow at the waistband and cream fluffy slippers. A strip of bare waist is visible between her top and shorts. When she sits leaning slightly toward him, her skin makes a small natural crease on the side where her waist bends.
+
+Her husband is in his twenties, with wavy dark-brown hair, thick eyebrows, brown eyes, light stubble and an athletic build. Black ribbed tank top, navy lounge shorts with white piping and a white drawstring, gray slippers. His sense of humor is written all over his face. He thinks this is going to be funny.
+
+ROOM AND POSITIONS
+
+A beige sofa faces an offscreen television. From the television side, he sits on screen left and Mila sits close beside him on screen right. His RIGHT hand holds his pizza. His free LEFT hand rests between them, beside Mila’s RIGHT hip. Mila holds her own pizza in her LEFT hand. A small oval coffee table and one empty white plate sit in front of her. The kitchen doorway is just beyond her end of the sofa on screen right. Keep this geography consistent.
+
+THE 15 SECONDS
+
+0.0–0.8 — THE GLANCE. Frontal medium two-shot at seated eye level. They are already eating pepperoni pizza and watching television. Mila chews, absorbed in the show. He looks sideways at her, then drops his gaze to the little crease above her waistband. Only his eyes move. Cut on that downward glance.
+
+0.8–2.8 — THE PINCH. Close-up of Mila’s bare right side, with the lavender waistband at the bottom of frame. His left hand enters from screen left. Thumb and fingertips gently catch a small fold of skin, give it one short sideways tug toward him, then release it. Show the whole gesture in one take. Her side flinches at the touch. His fingers open and withdraw. The little crease settles immediately. Her clothes stay where they are.
+
+2.8–4.0 — THE INSULT LANDS. Tight two-shot. Mila turns toward him, still holding her slice. He deliberately looks at the pizza in HER hand, then straight into her eyes. One eyebrow lifts. The corner of his mouth curls into a smug little grin. His own piece is still plainly visible in his right hand. Let that pointed look carry the entire joke.
+
+4.0–5.4 — MILA GETS IT. Close on her face with the tip of her pizza low in frame. She follows his glance down to her slice. Her chewing stops halfway through. She looks back up at him from under her brows, lips pressed together. Hold on her genuinely offended stare for half a beat. She stays silent.
+
+5.4–7.9 — SHE LEAVES. Back to the frontal two-shot. Without taking another bite, Mila leans forward, sets her slice on the white plate, lets go, then stands. Two brisk steps take her out through the kitchen doorway on screen right. Her ponytail swings with the turn. He watches her leave. His grin lingers.
+
+7.9–10.2 — HIS BITE. Stay with him alone. He settles deeper into the cushion, closes his eyes and takes a particularly generous bite of HIS OWN pizza. He pulls the slice away, leaving a clear bite mark. A blissful little smile as he chews. Give him one full, unhurried beat to enjoy it. A faint metallic clink comes from the kitchen. He keeps chewing.
+
+10.2–12.0 — SHE’S BACK. Wider frontal shot. Mila steps back in from screen right holding a black frying pan low beside her right thigh. She stops next to his left knee. He opens his eyes. First he sees her face, then his gaze drops to the pan. His chewing slows to a stop. One audible gulp. His bitten slice hangs halfway to his mouth.
+
+12.0–13.0 — HIS VIEW. From his seated eye level, look up at Mila. The edge of his bitten pizza is visible in the lower-right foreground. She looks him straight in the eye with the same offended expression, puts her other hand on the handle and lifts the pan overhead. Cut at the top of the lift.
+
+13.0–15.0 — THE BONK. Three-quarter two-shot from the television side. He is seated left, Mila stands right, the pan already raised. One quick, playful stage bonk with a lightweight foam prop that looks like a black frying pan. From this angle the base briefly overlaps his curls. One hollow metallic CLONK lands exactly as he flinches and his shoulders jump. The pan immediately bounces clear. Mila lowers it to her side.
+
+He sits perfectly still, eyes open, suddenly very serious. He still has the pizza in his hand. As the metallic ring dies away, the soft tip of his slice slowly droops. Mila watches him, still annoyed. Hold both faces and the drooping pizza in the final frame.
+
+SOUND AND CONTINUITY
+
+Quiet room tone, faint indistinct television ambience, chewing, the little tap of her plate, slippers on the floor, kitchen clink, gulp, then the single comic bonk. Exactly two pizza slices throughout. Hers stays on the plate after she leaves. His stays in his right hand and keeps its bite mark. Mila’s expression stays offended through the ending. The only smile after the pinch belongs to him, right up until he sees the pan.
+
+#AIVideo
+```
+
+</details>
+
+<a id="x-2107824210899055039"></a>
+### Cozy Seoul Apartment Handheld Daily Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107824210899055039&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2107824210899055039.jpg" width="260" alt="Cozy Seoul Apartment Handheld Daily Vlog" title="Cozy Seoul Apartment Handheld Daily Vlog"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2107824210899055039) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107824210899055039&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+image = Main Subject. Preserve her exact identity, face, hairstyle, skin tone, proportions, and reference outfit throughout.
+
+Authentic Korean woman in a cozy, modern Korean apartment. RAW handheld vlog realism, natural afternoon light, subtle camera shake, imperfect framing, realistic autofocus, and natural colors.
+
+00:00–00:07: In front of a mirror, she makes exaggerated face yoga expressions, notices her reflection, and laughs shyly.
+
+00:07–00:13: She mists windowsill plants, gently inspecting a leaf with a satisfied smile.
+
+00:13–00:20: Sitting cross-legged on the living room floor, she folds laundry beside a basket, briefly reacting to a TV show.
+
+00:20–00:27: At a desk by the window, she carefully paints her nails, then blows on them to dry.
+
+00:27–00:30: She admires her freshly painted nails in sunlight, turns her hand, and smiles softly at the camera.
+
+Natural movements and ambient sounds only: spray bottle, distant TV, fabric, nail polish, and breathing. No music. 16:9.
+```
+
+</details>
+
 <a id="x-2124793660151603212"></a>
 ### Late-night Korean ATM lobby disarm and beatdown
 
@@ -314,6 +436,44 @@ Negative prompt: cartoon, anime, low quality, blurry, face change, different per
 
 </details>
 
+<a id="x-2112049724396310833"></a>
+### 2003 Korean MiniDV Blind-Date Prep Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112049724396310833&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2112049724396310833.jpg" width="260" alt="2003 Korean MiniDV Blind-Date Prep Vlog" title="2003 Korean MiniDV Blind-Date Prep Vlog"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2112049724396310833) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112049724396310833&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+GETTING READY FOR A BLIND DATE  SOUTH KOREA, 2003
+
+Ultra-realistic early-2000s home-video footage of the same young Korean woman (reference image) preparing nervously for her first blind date in a modest Korean bedroom.
+
+Scene 1 (0–5s): She compares outfits on her bed, reads a handwritten meeting note, checks the clock, and smiles nervously at the camera.
+
+Scene 2 (5–10s): She brushes her shoulder-length hair, struggles with stubborn bangs while using a curling iron, then smiles with relief.
+
+Scene 3 (10–15s): She applies subtle makeup and rosy lipstick, accidentally smudges the corner, giggles, and fixes it with a tissue.
+
+Scene 4 (15–20s): She chooses a pastel cardigan, changes naturally, adjusts her knee-length skirt, puts on small earrings, and grabs her shoulder bag.
+
+Scene 5 (20–26s): She checks herself in a full-length mirror, fixes her hair and bag strap, attempts a confident smile, then laughs awkwardly at herself.
+
+Scene 6 (26–30s): She heads out, remembers her forgotten purse, rushes back, grabs it, and hurries through the apartment hallway toward daylight. End with a shaky, abrupt camcorder cut.
+
+Visual style: Genuine 2003 South Korean consumer MiniDV footage, standard-definition softness, mild video noise, imperfect autofocus, shaky handheld framing, natural exposure shifts, and unpolished colors. Modest period-authentic bedroom with wooden furniture, printed photos, magazines, a CD player, and a corded landline. Natural daylight, realistic ambient sounds, minimal spontaneous laughter.
+
+Continuity: Preserve the exact reference face, age, proportions, room layout, and realistic movements. Maintain identical final outfit, hairstyle, makeup, and accessories from Scene 4 onward. Every change must occur physically and naturally.
+
+Avoid: Modern electronics, cinematic grading, 4K sharpness, beauty filters, glamorous posing, VHS overlays, face morphing, duplicated fingers, teleportation, and unexplained outfit changes.
+
+Mood: Charming, intimate, slightly clumsy, and genuinely human—like a real memory recorded by a friend in 2003.
+```
+
+</details>
+
 <a id="x-2120395099473322132"></a>
 ### Reindeer-mounted rifleman fighting mutants in a foggy ruined city
 
@@ -436,6 +596,42 @@ VISUAL DIRECTION: Photorealistic live-action cinematography, 4K, 24fps, 16:9 wid
 
 </details>
 
+<a id="x-2127976693298352393"></a>
+### White Infinity Studio Chair &amp; Lollipop Editorial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127976693298352393&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2127976693298352393.jpg" width="260" alt="White Infinity Studio Chair &amp; Lollipop Editorial" title="White Infinity Studio Chair &amp; Lollipop Editorial"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2127976693298352393) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127976693298352393&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Alexa 35 look, Kodak Vision3 500T, teal-orange grading, premium lighting.
+
+CHARACTER: Use uploaded reference. Preserve exact facial identity, hairstyle, skin tone and body proportions.
+
+ENVIRONMENT: Endless white infinity studio with glossy reflective floor and soft shadows. One wooden chair with black padded seat and backrest.
+
+CINEMATIC SEQUENCE:
+
+0–1.5s: Extreme close-up. Character lies face-down, head on bent arm, slides a finger across the floor. Red lollipop between lips. Playful eye contact with camera.
+
+1.5–3.3s: Low-angle runway tracking shot. Character walks confidently with elegant model-like steps, dragging the same chair upside down with one hand while holding the lollipop in the other.
+
+3.3–5s: Wide editorial shot. Character sits backward on the chair, one hand holding the lollipop, the other resting over the backrest. Confident direct gaze.
+
+5–6.4s: Medium close-up. Character stands beside the chair, leans against it, grips the backrest, playfully bites the red necktie and winks.
+
+6.4–8s: Low-angle shot. Character leans backward against the chair, arms resting on its backrest, legs crossed, lollipop between lips. Camera performs a cinematic orbit and push-in.
+
+8–10s: Extreme beauty close-up. Character pulls the lollipop away, winks, then gives an intense gaze and mischievous smirk. Finish with a dramatic push-in toward the eyes.
+
+CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic tracking, cinematic orbits and rapid push-ins. Use 35mm, 50mm and 85mm lens aesthetics.
+```
+
+</details>
+
 <a id="x-2107096810783461509"></a>
 ### Burgundy heels climbing a cloud-piercing spire house with groceries
 
@@ -508,6 +704,122 @@ Important: Keep the woman's identity perfectly consistent across every shot. No 
 
 </details>
 
+<a id="x-2122893591681085545"></a>
+### Luxury Garage Editorial With Modified BMW M40
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122893591681085545&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2122893591681085545.jpg" width="260" alt="Luxury Garage Editorial With Modified BMW M40" title="Luxury Garage Editorial With Modified BMW M40"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2122893591681085545) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122893591681085545&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 10-second, 16:9 widescreen cinematic luxury automotive fashion video in Full HD. Use the uploaded character sheet as the exact identity reference. Maintain identical face, hairstyle, body, outfit, and accessories throughout.
+
+Feature the same glossy black modified BMW 318i M40 in every shot. No vehicle changes or extra people.
+
+7 fast cinematic shots: Rearview mirror close-up, driver-seat pose, backseat fashion pose, sitting on hood, overhead roof pose, leaning against open door, and final portrait beside the front wheel.
+
+Style: Luxury fashion editorial, ARRI Alexa look, dramatic industrial parking garage, glossy reflections, cinematic lighting, shallow depth of field.
+
+Camera: Fast push-ins, tracking shots, low-angle orbits, overhead movements, whip pans, speed ramps, and seamless match cuts.
+```
+
+</details>
+
+<a id="x-2125121857737388449"></a>
+### Korean Cinema Multiplex Zombie Outbreak Horror
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125121857737388449&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2125121857737388449.jpg" width="260" alt="Korean Cinema Multiplex Zombie Outbreak Horror" title="Korean Cinema Multiplex Zombie Outbreak Horror"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125121857737388449) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125121857737388449&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE LAST SHOWING | KOREAN ZOMBIE HORROR
+
+Create an exactly 30-second ultra-photorealistic live-action Korean zombie-horror sequence set inside a fictional modern cinema complex during a busy evening screening. The environment, architecture, characters and events must be entirely original. No references to existing films, franchises, celebrities, public personalities or recognizable real-world entertainment properties.
+
+FORMAT: 16:9 widescreen, cinematic live-action, photorealistic, realistic human performances, high-end practical horror effects.
+
+MAIN CHARACTER:
+A beautiful adult Korean woman in her early twenties with long naturally flowing black hair, wearing a fitted dark burgundy knit top, a charcoal-grey pleated mini skirt, black tights and casual black sneakers. Maintain her exact facial identity, hairstyle, outfit and body proportions throughout the entire sequence.
+
+SCENE 1 — SOMETHING IN THE DARK (0–6 SECONDS)
+
+Inside a large modern cinema auditorium, a movie screening is underway. Rows of people sit facing a huge illuminated screen. Soft screen light moves across their faces as they quietly eat snacks and whisper.
+
+The Korean girl sits beside her female friend, holding a paper popcorn container. She leans over to whisper something and laughs quietly.
+
+A few seats behind them, a young male audience member begins coughing violently. His popcorn spills onto the floor. He grips the armrest as his body begins trembling.
+
+The girl notices him from the corner of her eye.
+
+SCENE 2 — THE FIRST ATTACK (6–12 SECONDS)
+
+The coughing man suddenly stands up, knocking his drink onto the seats. His face looks unnaturally pale, with dark veins spreading from his neck toward his jaw. His eyes gradually turn completely black.
+
+A nearby audience member tries to help him.
+
+Without warning, the infected man violently lunges forward and knocks the person into the row of seats.
+
+People scream and jump out of their chairs. Popcorn flies through the air. Someone drops a phone. The cinema erupts into chaos.
+
+The girl grabs her friend's hand and rushes toward the side exit.
+
+SCENE 3 — THE LOBBY OUTBREAK (12–20 SECONDS)
+
+The camera follows the girl as she pushes through the auditorium exit into a dimly illuminated cinema lobby.
+
+Emergency lights begin flashing red.
+
+People are running in every direction. A cinema employee stands frozen near the concession counter as another infected person slowly approaches him.
+
+The girl turns toward the main entrance, but a group of panicked people suddenly rushes past her.
+
+An infected woman crawls over the counter and crashes onto the floor.
+
+The girl stumbles backward. Her friend disappears into the crowd.
+
+She runs toward a narrow emergency staircase while hearing aggressive growls and footsteps behind her.
+
+SCENE 4 — THE INFECTION (20–27 SECONDS)
+
+She reaches the staircase and pulls the heavy fire door shut.
+
+Breathing heavily, she looks down and notices bloodless dark scratch marks on her forearm. Thin black veins slowly spread outward beneath her skin.
+
+Her fingers begin twitching.
+
+She looks at the small rectangular safety mirror mounted beside the staircase.
+
+Her reflection appears normal for a moment.
+
+Then her pupils disappear into complete darkness.
+
+She slowly raises her face toward the mirror. Her frightened expression changes into a strange, unnatural smile.
+
+SCENE 5 — FINAL HORROR REVEAL (27–30 SECONDS)
+
+A distant banging sound echoes from the other side of the door.
+
+The girl slowly turns toward it.
+
+Her head tilts unnaturally. Her smile widens.
+
+Suddenly, she rushes directly toward the camera with a terrifying infected expression.
+
+CUT TO BLACK.
+
+AUDIO DESIGN:
+Use immersive, realistic environmental audio only: muffled cinema screening ambience, audience whispers.
+```
+
+</details>
+
 <a id="x-2106251329085874184"></a>
 ### Seoul&#x27;s first snow on a 2000s DV camcorder
 
@@ -532,6 +844,46 @@ Authentic early-2000s consumer DV look: shaky handheld framing, autofocus huntin
 Natural diegetic audio only: wind, footsteps crunching snow, breathing, doors, fabric movement, distant traffic, birds and neighborhood ambience. No music, narration, subtitles, CGI, beauty filters, cinematic grading, slow motion or polished camera movement.
 
 Negative prompt: inconsistent face, changing clothes, morphing, distorted hands, extra fingers, unnatural physics, floating snow, instant snowballs, impossible trajectories, teleportation, clipping, plastic skin, cinematic camera, excessive stabilization, commercial look, logos, watermark.
+```
+
+</details>
+
+<a id="x-2123258038459273373"></a>
+### 129 BPM Night Street Dance Choreography
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123258038459273373&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2123258038459273373.jpg" width="260" alt="129 BPM Night Street Dance Choreography" title="129 BPM Night Street Dance Choreography"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2123258038459273373) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123258038459273373&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Duration: 19 seconds
+Aspect Ratio: 16:9
+Style: Photorealistic, cinematic nighttime street photography.
+
+Use IMAGE 1 as the only character reference. Preserve her exact face, identity, dark brown eyes, two long black braids, gray cropped hoodie, striped sleeves, beige baggy trousers, navy waist wrap, black wrist accessories, and black-and-white sneakers. No appearance or outfit changes.
+
+ENVIRONMENT: Realistic nighttime city street with illuminated buildings, storefronts, traffic lights, vehicles, and concrete pavement. One dancer only.
+
+DANCE CHOREOGRAPHY:
+
+- 00:00–00:02: Start facing camera, rhythmic steps, alternating legs and body bounce.
+- 00:02–00:04: Knee lift, wide stance, low side lunge.
+- 00:04–00:06: Hand beside head, other near waist, hip and shoulder movements.
+- 00:06–00:08: Quick arm gestures, knee bends and rhythmic bouncing.
+- 00:08–00:10: Hand across chest, weight shifts, sharp shoulder and hip accents.
+- 00:10–00:12: Slight body lowering, downward arm swing and rhythmic step.
+- 00:12–00:14: One arm diagonally upward, opposite arm downward, controlled bounce.
+- 00:14–00:16: Both arms at chest level, elbows outward, quick shoulder movements.
+- 00:16–00:19: Synchronized arm movements, knee bends, slight turn, finish with crossed arms and a confident final pose.
+
+MUSIC: Energetic upbeat street dance music, approximately 129 BPM. Synchronize every movement naturally with the beat.
+
+CAMERA: Vertical full-body shot, slight low angle, front-facing, entire body and shoes visible, stable framing, no cuts or excessive zoom.
+
+REALISM: Natural anatomy, realistic foot contact, balanced movements, natural braid and clothing motion, cinematic nighttime lighting.
 ```
 
 </details>

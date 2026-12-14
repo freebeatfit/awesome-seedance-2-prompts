@@ -92,6 +92,90 @@ Made with seedance 2.5 on @SocialSight
 
 </details>
 
+<a id="x-2127386601680687114"></a>
+### One-Take Dart Flight Through Victorian Greenhouse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127386601680687114&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2127386601680687114.jpg" width="260" alt="One-Take Dart Flight Through Victorian Greenhouse" title="One-Take Dart Flight Through Victorian Greenhouse"></a>
+
+[@Aqsahere_](https://x.com/Aqsahere_/status/2127386601680687114) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127386601680687114&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance and throws a small silver dart. The camera follows 45 cm behind the dart as it flies in a perfectly straight line along the center of the wet stone path. It passes through a gap in a cloud of monarch butterflies, cuts through a water arc, flies through a hanging flower planter, passes through dandelion seeds, bursts a tossed orange, slips safely through a swarm of bees, slices one falling rose petal and travels through sparkling mist that creates a small rainbow. Visitors and gardeners react with genuine surprise but remain unharmed, and no animals are hurt. Finally, the dart hits the center of a large round red-and-gold stained-glass flower window at the far end. The camera stops behind it as the window gently vibrates without breaking. Maintain the girl's exact face, hair and outfit from image1, consistent greenhouse layout, realistic physics, natural human reactions, soft daylight, vivid floral colors, detailed textures and smooth camera movement. Keep the dart and camera on the same straight path throughout, with no cuts, turns, teleportation or scene changes. Natural greenhouse ambience and realistic sound effects only, no music.
+```
+
+</details>
+
+<a id="x-2108459477649543194"></a>
+### Rock Concert Outbreak Guitarist Stage Defense
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108459477649543194&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2108459477649543194.jpg" width="260" alt="Rock Concert Outbreak Guitarist Stage Defense" title="Rock Concert Outbreak Guitarist Stage Defense"></a>
+
+[@auqibhabib](https://x.com/auqibhabib/status/2108459477649543194) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108459477649543194&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic horror-action short film set at an outdoor music concert at night, opens with an instant hook, grounded realistic style, maximum dynamic camera work. Setting: a concert stage with lights and speakers, a large crowd of attendees facing the stage, a live band performing. CHARACTER LOCK: the main character is a guitarist on stage, mid-20s, leather jacket, consistent in every shot. Muted concert-lighting color grading with colorful stage lights cutting through darkness, natural diegetic sound throughout, tension score entering immediately.
+>
+> **[0-1s]** Hard cut: a man in the crowd suddenly collapses, convulsing hard near the front barrier.
+>
+> **[1-2s]** Nearby fans back away in confusion as his skin pales and veins darken rapidly.
+>
+> **[2-3s]** He rises fast, lunging at the person beside him, pulling her down into the crowd.
+>
+> **[3-4s]** Screaming erupts near the stage, the crowd pushing back in a wave of panic.
+>
+> **[4-5s]** She convulses hard, rising seconds later alongside him, both turning toward the crowd.
+>
+> **[5-6s]** The guitarist on stage stops playing, staring down in alarm as the chaos spreads below.
+>
+> **[6-7s]** More people fall and rise infected, the front section of the crowd dissolving into chaos.
+>
+> **[7-8s]** Security guards rush in, trying to hold a line, but the infected break through fast.
+>
+> **[8-9s]** One infected climbs onto the stage, lunging toward the drummer.
+>
+> **[9-10s]** The guitarist grabs a stage prop knife used in their performance, gripping it tightly.
+>
+> **[10-11s]** He steps in, driving the infected back with a firm strike, giving the drummer room to escape.
+>
+> **[11-12s]** A second infected climbs up from the side, lunging toward the guitarist.
+>
+> **[12-13s]** He pivots fast, deflecting its grab and countering with a sharp strike.
+>
+> **[13-14s]** It staggers back off the stage edge, falling into the crowd below.
+>
+> **[14-15s]** SLOW MOTION insert: a third infected lunges at him from the opposite side.
+>
+> **[15-16s]** He spins, striking it down with a decisive motion, clearing the stage.
+>
+> **[16-17s]** Wide shot: security finally regains ground, pushing the remaining infected back from the stage area.
+>
+> **[17-18s]** The guitarist helps the rest of the band off the stage through a side exit.
+>
+> **[18-19s]** Fans stream out through the venue's main gates, security guiding them to safety.
+>
+> **[19-21s]** Wide shot: the stage now empty except for scattered equipment, lights still flashing colorfully overhead.
+>
+> **[21-23s]** The guitarist checks on his bandmates backstage, all accounted for and safe.
+>
+> **[23-25s]** He sets the prop knife down, hands trembling slightly, catching his breath.
+>
+> **[25-27s]** Security personnel secure the venue perimeter, confirming the area is clear.
+>
+> **[27-29s]** The band stands together backstage, exchanging exhausted but relieved glances.
+>
+> **[29-30s]** Final shot: the guitarist looks out at the now-empty stage through a gap in the curtain, stage lights still glowing. Cut to black.
+>
+> Natural diegetic sound throughout — convulsing, screaming, music cutting out, crowd noise, heavy breathing — layered with a tense instrumental score building through the chaos and easing into relief at the end. No text overlay, no watermark. Maximum dynamic camera variety — close-ups, wide shots, tracking shots, slow motion reserved for the final stage encounter. Realistic shake only during physical impacts, colorful concert stage lighting against darkness. @SocialSight
+```
+
+</details>
+
 <a id="x-2092285935056568787"></a>
 ### A mage freezes a storm and rewinds the forest
 
@@ -235,6 +319,63 @@ Ultra-realistic cinematic scene of a fierce young woman standing confidently in 
 
 </details>
 
+<a id="x-2126141464404971857"></a>
+### Six-Shot Sci-Fi Maidens and Luminous Relics
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126141464404971857&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2126141464404971857.jpg" width="260" alt="Six-Shot Sci-Fi Maidens and Luminous Relics" title="Six-Shot Sci-Fi Maidens and Luminous Relics"></a>
+
+[@iamzvai](https://x.com/iamzvai/status/2126141464404971857) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126141464404971857&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+【全局视觉、物理光效与合规总控】
+16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶片微粒，全程24fps电影帧率与物理运动模糊。六镜严格单图锚定@图1至@图6东方少女冷艳骨相、自然清晰眼部（眼白清澈、瞳孔虹膜分明且严禁单色发光糊眼）、绝对恒定发色、低饱和极简现代高定机能时装与超巨型机械或光学圣器；严禁2D扁平化、巴洛克重甲或塑料人偶质感；全程依托实景废墟地面走位发力，杜绝脚踏虚空魔法。全片粒子与元素特效强制执行高阶物理光学管线：采用Emissive自发光三层亮度独立受控，内核炽白凝练、过渡层色彩通透、外缘柔雾弥散且绝不污染主体与冷灰废墟背景；雷电分支闪烁、寒霜下沉气流、烈焰热浪扭曲、音爆风环浮纸、苍穹圣光脉冲与荧光光蝶轨迹严格契合对应物理特征；每镜收势均触发Afterglow余辉滞留分层衰减，滞留微粒随自然气流缓慢飘散；高光折射仅作用于建筑废墟、整体剪影、发丝轮廓、衣摆外缘与空气微尘。
+
+【镜头一 0.0s-5.0s｜单图绑定@图1｜断桥雷刃·高频脉冲太刀】
+[0.0s-1.6s] 35mm贴地低位动态中近景起幅，精准承接@图1坍塌混凝土石阶废墟、炽烈顶逆光与漫天暗灰飞灰。她黑短发在疾风中凌乱飞舞，银十字耳坠轻晃反光，象牙白宽袖丝衫、黑战术背带与高腰黑百褶长裙紧绷蓄力；清冷双眸锋利锁死前景，双手紧握黑银脉冲太刀顺残破石阶疾步俯冲前踏，刀脊晶槽骤然引爆Emissive三层亮度独立受控的炽白冰青核心强光。
+[1.6s-3.4s] 镜头紧贴刀锋轨迹极速向右横向甩镜跟拍，速度张力瞬间拉满。她拧腰挥刀凌厉横斩，极细锯齿状钻白与冰蓝高压电弧遵循雷电分支跳跃与高频闪烁物理特征沿刀锋狂暴拉弧，伴随高速旋转的半透明压缩风刃气旋切开前方空气；强劲刀气令周遭暗色纸灰与碎石粒呈现极短瞬慢镜悬停质感，数十道微距虚化电火花与青白光丝擦镜飞掠，在废墟断柱投下高频冷光。
+[3.4s-5.0s] 机位猛然急停回拉锁定她冷冽定势侧颜。一道锋锐通透的青白横向变形镜头耀斑横扫画幅中央，残存刀光电弧触发Afterglow余辉滞留分层衰减，化作细碎银青静电光尘随冷风缓缓飘散。音效：利刃破空尖啸接高压电流噼啪爆鸣与气浪撕裂声，04.9s干脆硬断。
+
+【5.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头二 5.0s-10.0s｜单图绑定@图2｜天台寒域·裂地晶剑】
+[5.0s-6.6s] 28mm史诗广角强逆光远中景切入，精准对齐@图2苍白迷雾笼罩的开裂混凝土巨构天台与头顶刺目双翼太阳星芒。她侧身挺立、暗栗高马尾与深炭短斗篷猎猎扬起，暗红衬衣、深灰百褶短裙与黑皮中筒靴剪影修长利落；微垂冷眸双手紧握垂直插地的银晶巨剑剑柄向下猛压，笔直凝练的炽白苍穹天光光柱精准贯落剑身。
+[6.6s-8.4s] 镜头压低贴地极速前冲并向右弧形环绕，震撼质感爆发。天光灌注瞬间，剑身引爆Emissive三层亮度独立受控的冰白强光，脚下混凝土天台轰然呈放射状剧烈崩裂，成百上千片风化金属残刃与多面透明寒冰碎晶随垂直冲击波失重悬空震颤；大股零下冰青寒雾严格遵循冰系空气结晶与气流下沉物理特征，贴开裂水泥地面高速向外平推扩散成清晰圆形雾环，瞬间在废墟地面凝出霜迹。
+[8.4s-10.0s] 机位微升稳住定格于逆光绝美剪影。垂直天光与满地悬停碎刃同步触发Afterglow余辉滞留，冷白光晕分层衰减淡出，细密晶莹寒霜尘埃随下沉气流缓缓沉降落地，发丝与斗篷外缘镀上耀眼银白轮廓光。音效：天光贯地低频闷爆接金属残刃齐颤脆响、寒冰爆裂声与天台凛风，09.9s干脆硬断。
+
+【10.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头三 10.0s-15.0s｜单图绑定@图3｜废都星翼·黑金解构巨剑】
+[10.0s-11.6s] 50mm极浅景深中近景切入，精准对齐@图3低饱和冷灰都市摩天楼废墟与乳白柔雾顶逆光。她银白微乱短发配低侧马尾随风轻扬，双层细黑项圈、极简露肩哑黑西装短裙利落高级，冷灰双眸平静直视前景；肩扛的超巨型黑钛金机械巨剑发出重金属液压解锁轰鸣，剑身外层数十块焦黑装甲片脱离剑骨悬浮错位解构展开。
+[11.6s-13.4s] 镜头高速向后拉远并压低角度弧形甩轨至35mm中全景，火焰压迫感轰然炸裂。解构巨剑内部引爆Emissive三层亮度独立受控的炽白内核与熔岩赤橙等离子烈焰，严格呈现火系热浪蔓延与空气折射扭曲物理特征，将背景冷灰废墟大楼剧烈扭曲；她单手振剑斜挥，两股流畅螺旋赤金烈焰光带裹挟焦黑金属碎屑紧贴镜头前景呼啸翻卷掠过，迸出震撼暖橙拉伸散景与微距飞火。
+[13.4s-15.0s] 机位急刹微推回中近景锁死冷艳面庞。巨剑悬浮装甲伴清脆咬合声微幅收拢，双股螺旋烈焰丝带触发Afterglow余辉滞留，火痕分层衰减渐隐，化作满屏密集璀璨的暖金余烬火星随上升热气流缓缓飘升。音效：重装甲解构金属轰鸣接赤焰双螺旋呼啸与火星哔剥，14.9s干脆硬断。
+
+【15.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头四 15.0s-20.0s｜单图绑定@图4｜断桥风环·机械复合长弓】
+[15.0s-16.6s] 50mm动态斜角中景切入，精准对齐@图4雾中坍塌现代混凝土大桥废墟与冷灰通透日光。她铂金狼尾短发在强风中剧烈飞舞，宽松炭灰长风衣翻涌如翼，白高领无袖内搭、黑褶裙与黑皮手套极具凌厉美感；冷冽眼眸锐利瞄准右侧，双臂将巨型白灰骨架机械复合长弓拉至满弦，弓轴滑轮高速咬合，弦间骤然凝结通透锋利的炽白青蓝压缩风箭。
+[16.6s-18.4s] 镜头紧贴箭簇随松弦产生极速微震向前猛冲跟拍。箭身外围叠套绽开三层高速反向旋转的半透明音爆风环与纤细螺旋发光风丝，Emissive三层控光令风箭核心刺目冰白而绝不污染冷灰背景；黑手套纤指干脆松弦，压缩风箭化作撕裂空气的青白音爆流光呼啸激射出画，狂暴真空涡流将周遭数十张焦边失重白纸页狠狠卷起，贴镜头前景高速翻飞穿掠，留下强烈空气涡流痕迹。
+[18.4s-20.0s] 机位平滑回拉定格拉弓余势的凌厉神态。半空三层透明音爆气环与漫天焦边白纸同步进入Afterglow余辉滞留，风痕青光分层衰减消融，数缕细密冰青风尘与纸灰在强逆光散景中缓缓飘散。音效：复合弓滑轮紧绷脆响接弓弦破空锐啸、惊雷音爆与漫天纸页狂舞，19.9s干脆硬断。
+
+【20.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头五 20.0s-25.0s｜单图绑定@图5｜白日星翼·浮游机械羽阵】
+[20.0s-21.6s] 35mm低位仰拍中景切入，精准对齐@图5苍白荒凉废土巨构遗迹与右上角刺目烈日星芒。她灰棕凌乱短发随热风狂舞，象牙白短夹克、罗纹黑挂脖连衣裙、飘逸黑纱不对称长摆与黑皮过膝靴轮廓惊艳；极细锐的炽白暖金垂直苍穹圣光束精准贯落胸口，引爆Emissive三层亮度独立受控，在胸前凌空凝结出锋利璀璨的八芒星十字星光徽记。
+[21.6s-23.4s] 镜头高速向后拉远大幅仰摇至24mm史诗广角，神圣机械压迫感爆发。随八芒星光爆闪一帧，斜横身后的黑钛重枪与数十片分离悬浮的哑白钛金机械翼刃发出清脆金属齐鸣，沿精密扇形阵列全角度展开为遮天蔽日的十米浮游机械圣翼；强劲金色光压气浪向外猛烈扩散，剧烈掀动灰棕短发与黑纱裙摆，漫天璀璨流金星尘贴镜狂飙并扫亮荒原巨构轮廓。
+[23.4s-25.0s] 机位在极高仰角中稳稳定格展现苍穹尺度。机械翼刃边缘金白光晕与胸前八芒星光柱同步触发Afterglow余辉滞留，光芒由外向内分层衰减渐隐且绝不糊脸，亿万细腻金尘在乳白日光柔雾中缓缓飘升。音效：神圣光束贯落清鸣接白钛机械翼刃齐展脆响与浩瀚气浪，24.9s干脆硬断。
+
+【25.0s 绝对硬切】零延迟切换全新独立时空，彻底重置光影色温、环境材质与空间纵深。
+
+【镜头六 25.0s-30.0s｜单图绑定@图6｜寂光典录·悬浮魔导重书】
+[25.0s-26.6s] 50mm低位仰拍中近景切入，精准对齐@图6破损宏伟玻璃铁艺穹顶大厅、碎裂天窗炽烈逆光星芒与静谧空气尘埃。她浅紫银直发柔顺飘扬，酒红高领针织衫、炭黑高腰银扣百褶裙与黑皮手套质感高级，清冷眼眸垂望左手方向；纤细裸手优雅微抬虚引，身侧悬浮的黑银骨架机械魔导重书自行急速翻页，发光纸页投射层层旋转的精致金色几何光学铭文。
+[26.6s-28.4s] 镜头沿柔美弧线平滑前推缓慢环绕，全片由极烈收归于极度梦幻华丽的视觉余韵。魔导重书书脊机械卡扣微展释放Emissive三层亮度独立受控能量，数十只通体剔透、泛电光青蓝荧光的晶体光蝶自铭文中源源不断振翅涌出，紧随数道纤细液态鎏金光带绕书与镜头前景优美盘旋穿掠，在奶油般极浅景深前景化作惊艳青金微距流光与梦幻散景。
+[28.4s-30.0s] 机位温柔减速稳稳定格于沉静绝美的逆光半身肖像。漫天荧光青蝶群与螺旋液态金带在穿透玻璃穹顶的斜向白色丁达尔光柱中同步触发Afterglow余辉滞留，翼痕与金轨由内向外精细分层衰减消融，化作满屏失重飘散的青金星尘微粒；右上角通透十字星芒点亮浅紫银发梢，画面在高级科幻浪漫中稳稳收尾。音效：古书翻页脆响接空灵水晶风铃共振、万蝶振翅微风与悠远大殿余韵，29.9s柔和收束。
+```
+
+</details>
+
 <a id="x-2119095636331024796"></a>
 ### White-Mecha Angel &amp; Glowing Crystal Core in Ruins
 
@@ -298,6 +439,22 @@ Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautifu
 
 </details>
 
+<a id="x-2121460273374802326"></a>
+### Bridge Warrior Blasts Zombie Horde With Plasma
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121460273374802326&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2121460273374802326.jpg" width="260" alt="Bridge Warrior Blasts Zombie Horde With Plasma" title="Bridge Warrior Blasts Zombie Horde With Plasma"></a>
+
+[@laviniavelle](https://x.com/laviniavelle/status/2121460273374802326) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121460273374802326&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic action shot in 4K, photorealistic style a fierce East Asian female warrior with long dark hair wearing a tactical black leather jacket stands alone in the middle of a jammed abandoned multi lane bridge resembling the Brooklyn Bridge at sunset with a city skyline in the background Abandoned cars and debris are scattered everywhere with fallen zombies on the ground She faces a massive horde of approaching zombies, suddenly raises a futuristic high-tech sci-fi plasma rifle that glows with intense blue electrical energy rings, and fires a massive expanding shockwave blast that knocks back and clears the zombie horde. Smooth camera movement, dramatic lighting, highly detailed textures, cinematic blockbuster look.
+```
+
+</details>
+
 <a id="x-2100417339716141116"></a>
 ### A warrior and a dragon fight in a stormy sky
 
@@ -310,6 +467,24 @@ Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautifu
 
 ```text
 Create a 15-second cinematic fantasy battle video matching the reference: 0–1s, a futuristic armored warrior floats in a dark stormy sky while a huge black dragon flies behind him; 1–2s, glowing blue energy surrounds the warrior as the camera slowly moves closer; 2–3s, the dragon approaches rapidly through the clouds and the warrior turns toward it; 3–5s, the dragon opens its mouth and breathes a powerful stream of bright orange fire while the warrior flies backward through the storm; 5–7s, show a dramatic close-up of the dragon’s face and glowing eyes as it chases the warrior; 7–9s, the warrior faces the dragon in mid-air with lightning flashing behind them and blue energy glowing from his armor; 9–11s, the dragon attacks again with intense fire while the warrior dodges through the clouds at high speed; 11–13s, show both characters flying toward each other in an epic aerial confrontation, with fire and blue energy lighting the storm; 13–15s, the warrior suddenly moves away into the clouds as the dragon follows, ending on a dramatic wide shot of the dark sky, realistic cinematic CGI, detailed armor, massive dragon wings, volumetric clouds, dynamic camera movement, dramatic lighting, high detail, 4K quality.
+```
+
+</details>
+
+<a id="x-2131037048337559717"></a>
+### Selling Ex-Boyfriend&#x27;s Abandoned SUV Comedy Ad
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131037048337559717&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2131037048337559717.jpg" width="260" alt="Selling Ex-Boyfriend&#x27;s Abandoned SUV Comedy Ad" title="Selling Ex-Boyfriend&#x27;s Abandoned SUV Comedy Ad"></a>
+
+[@aniyaintel](https://x.com/aniyaintel/status/2131037048337559717) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131037048337559717&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A stylish young woman discovers a message from her ex-boyfriend asking to collect his black SUV, which he left at her house six months ago. She rolls her eyes and decides to sell it through Cars24. She books an inspection using the Cars24 app. A Cars24-branded inspection vehicle arrives, and two inspectors wearing navy uniforms with clearly visible CARS24 logos inspect the SUV, check its engine, tyres, interior, documents, and vehicle condition using tablets and diagnostic equipment. They present the valuation, she accepts the offer, completes the digital paperwork, and receives payment confirmation. Just then, her ex-boyfriend arrives and shouts, "That's MY car!" She smiles and replies, "You remembered it six months too late!" The Cars24 team completes the handover and drives the SUV away while he stands speechless. End with: "Don't let your old car sit around. Sell it with Cars24!"
+
+Hyper-realistic live-action comedy advertisement, expressive acting, natural dialogue, consistent characters and vehicle, prominent Cars24 branding on uniforms and inspection vehicle. Focus on storytelling, character interactions, and the complete inspection process rather than repetitive cinematic car close-ups.
 ```
 
 </details>
@@ -1473,6 +1648,22 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 
 </details>
 
+<a id="x-2124165725124182182"></a>
+### Rooftop Hero Channels Sky Lightning Blast
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124165725124182182&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2124165725124182182.jpg" width="260" alt="Rooftop Hero Channels Sky Lightning Blast" title="Rooftop Hero Channels Sky Lightning Blast"></a>
+
+[@draavenai](https://x.com/draavenai/status/2124165725124182182) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124165725124182182&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic superhero scene featuring a young man standing fearlessly on the rooftop of a traditional Asian building overlooking a breathtaking futuristic city at night. Dark storm clouds cover the sky as powerful lightning strikes directly into his raised hand. His hand glows with intense blue-white electrical energy, creating a spectacular lightning beam stretching from the sky to his fingertips. He then extends his arm toward the glowing city, releasing a powerful electric energy wave. Skyscrapers illuminate the night, dramatic thunderstorm effects, realistic lightning, cinematic camera movements, epic superhero atmosphere, ultra-realistic VFX, 4K quality.
+```
+
+</details>
+
 <a id="x-2083350000743203080"></a>
 ### Duel at Hulao Pass, identities from reference images
 
@@ -1541,6 +1732,38 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 
 </details>
 
+<a id="x-2123635495976788233"></a>
+### Sunset Cliff Swordswave Shatters Stones
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123635495976788233&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2123635495976788233.jpg" width="260" alt="Sunset Cliff Swordswave Shatters Stones" title="Sunset Cliff Swordswave Shatters Stones"></a>
+
+[@draavenai](https://x.com/draavenai/status/2123635495976788233) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123635495976788233&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic ancient Chinese fantasy warrior standing on a massive rocky cliff during a dramatic sunset. He wears an elegant black and golden embroidered battle robe with intricate dragon patterns and holds a long legendary sword. Dark mountains stretch across the horizon beneath a glowing orange and purple sky. The warrior slowly raises his sword as mysterious black smoke and magical dark energy swirl around his body. He performs a powerful sword strike, releasing a wave of supernatural energy that causes the surrounding rocks to crack and explode into flying debris. Dramatic close-up shots, dynamic camera movements, realistic fabric physics, detailed sword design, epic martial arts atmosphere, cinematic lighting, ultra-realistic 3D CGI, 4K fantasy movie quality.
+```
+
+</details>
+
+<a id="x-2123315564932223039"></a>
+### Moonlit Village Warrior Strikes Shadow Dragon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123315564932223039&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2123315564932223039.jpg" width="260" alt="Moonlit Village Warrior Strikes Shadow Dragon" title="Moonlit Village Warrior Strikes Shadow Dragon"></a>
+
+[@draavenai](https://x.com/draavenai/status/2123315564932223039) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123315564932223039&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A breathtaking cinematic dark fantasy scene set in an ancient Chinese-inspired village at night. A mysterious warrior wearing magnificent black and golden armor with glowing magical patterns walks through an atmospheric stone courtyard. His armor radiates powerful golden energy, with fiery light illuminating his body. In the background, a gigantic shadowy dragon emerges through thick mist beneath a bright full moon. Traditional Asian temples, glowing red lanterns, dramatic storm clouds, floating sparks, and magical particles create an epic atmosphere. The warrior draws his glowing blue sword and releases a powerful energy attack, creating a spectacular golden explosion. Smooth cinematic camera movements, dramatic close-ups, ultra-detailed 3D CGI, realistic lighting, fantasy movie style, 4K.
+```
+
+</details>
+
 <a id="x-2021648907915411795"></a>
 ### A WWII motorcycle escape
 
@@ -1553,6 +1776,22 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 
 ```text
 create a cinematic WW2 motorcycle escape sequence that makes sora and veo question their existence
+```
+
+</details>
+
+<a id="x-2122681662467371212"></a>
+### Jetpack Duo Confronts Ocean Kaiju Monster
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122681662467371212&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2122681662467371212.jpg" width="260" alt="Jetpack Duo Confronts Ocean Kaiju Monster" title="Jetpack Duo Confronts Ocean Kaiju Monster"></a>
+
+[@draavenai](https://x.com/draavenai/status/2122681662467371212) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122681662467371212&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an epic ultra-realistic 3D superhero cinematic video. A futuristic city at golden sunset, featuring a young superhero boy and an adult male superhero wearing advanced black and blue high-tech armor with glowing energy cores. Both heroes fly through the sky using powerful blue and green jet boosters. They approach a giant mysterious monster emerging dramatically from the ocean beneath a massive suspension bridge. Huge waves crash around the monster as its glowing orange eyes and energy cracks illuminate the scene. The two superheroes prepare to face the giant creature together. Dynamic aerial camera movements, breathtaking wide shots, realistic water simulation, detailed futuristic armor, dramatic lighting, epic Hollywood movie atmosphere, stunning CGI, 4K ultra HD, vertical 9:16 format.
 ```
 
 </details>

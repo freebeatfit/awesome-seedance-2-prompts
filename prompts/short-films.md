@@ -118,6 +118,40 @@ Photorealistic cinematic comedy, realistic water behavior, natural human movemen
 
 </details>
 
+<a id="x-2109495654607446267"></a>
+### Liquid-Metal Blob Assembles Matte Black BMW
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109495654607446267&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2109495654607446267.jpg" width="260" alt="Liquid-Metal Blob Assembles Matte Black BMW" title="Liquid-Metal Blob Assembles Matte Black BMW"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2109495654607446267) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109495654607446267&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A hyper-realistic cinematic shot in a dimly lit underground concrete parking garage. A glossy, black liquid-metal blob pools on the ground, suddenly shooting out tendrils that rapidly assemble to build a high-performance matte black BMW sports car from the chassis and engine up. Body panels fold seamlessly into place, the LED headlights flash on, and the camera pans around the finished vehicle revealing blue brake calipers and custom black wheels. 4k resolution, photorealistic, smooth fluid motion.
+```
+
+</details>
+
+<a id="x-2121100826894590435"></a>
+### Thorny Wood Creature Meets Iridescent Glass Being
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121100826894590435&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2121100826894590435.jpg" width="260" alt="Thorny Wood Creature Meets Iridescent Glass Being" title="Thorny Wood Creature Meets Iridescent Glass Being"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2121100826894590435) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121100826894590435&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature made entirely of twisted branches, roots, and sharp thorns, encountering a beautiful translucent glass-like humanoid figure with an iridescent rainbow sheen inside an abandoned vintage room. The two figures slowly approach and interact with each other, creating an emotional and mysterious atmosphere. A glowing pink energy begins to emerge as the wooden creature reaches toward the transparent figure. Dreamlike movements, intricate organic textures, soft volumetric light, dramatic shadows, shallow depth of field, atmospheric cinematic lighting, photorealistic details, haunting visual storytelling, slow fluid camera movements, ultra-realistic fantasy filmmaking, 4K.
+
+#AIart #AI #Visualart
+```
+
+</details>
+
 <a id="x-2020794007291404726"></a>
 ### Epic desert storm in a 70mm film look
 
@@ -146,6 +180,24 @@ Style: IMAX 70mm Film, Denis Villeneuve Style, Gritty Realism, Epic Scale, Desat
 
 ```text
 A highly realistic cinematic shot filmed from inside a moving car looking out the side window, capturing two cats riding a small red mini motorcycle on a suburban road. An orange tabby cat is driving, gripping the handlebars with both front paws, mouth open in a surprised or determined expression, ears slightly back from the wind. Behind it, a fluffy pure white cat is perched as a passenger, holding up a shiny empty metal food bowl with one paw while the other rests for balance, mouth wide open as if meowing or yelling. The motorcycle is a compact red mini bike with a visible headlight, black tires, and a small license plate area. Background shows a typical American suburban street with houses, trees, power lines, a concrete barrier, other cars passing, and a partly cloudy sky. Dynamic motion blur on the background to convey speed, natural daylight, humorous and absurd vibe.
+```
+
+</details>
+
+<a id="x-2106989829108207864"></a>
+### Monumental Stone Hourglasses in Cracked Wasteland
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106989829108207864&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2106989829108207864.jpg" width="260" alt="Monumental Stone Hourglasses in Cracked Wasteland" title="Monumental Stone Hourglasses in Cracked Wasteland"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2106989829108207864) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106989829108207864&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-grey high-collar tunic with white embroidery, a two-tone grey and cream skirt, tall boots, and wide silver cuff bracelets walks toward the nearest hourglass. She stops, looks up at the falling sand, then checks a thick silver wrist device with growing alarm. Her appearance morphs mid-shot: long brown hair with bangs becomes windblown blonde, then a darker brown, while the outfit stays the same. Close-ups show wide eyes and hands pressed to her temples as small dark particles drift in the air. She turns away, then looks back over her shoulder with a faint, knowing smile. Desaturated earth tones, soft diffused light, shallow depth of field on close-ups, photorealistic, filmic, slow deliberate camera moves.
+
+#AIArt #AIContent #CinematicAI
 ```
 
 </details>

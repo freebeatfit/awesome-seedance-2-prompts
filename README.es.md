@@ -3,10 +3,10 @@
 # Awesome Seedance 2.0 / 2.5 Prompts
 
 <p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087386090315616601&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087386090315616601.jpg" width="240" alt="Cyberpunk holographic dance performance through hand-framed portals" title="Cyberpunk holographic dance performance through hand-framed portals"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083422886686031982&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083422886686031982.jpg" width="240" alt="Two-idol K-pop music video, shot by shot" title="Two-idol K-pop music video, shot by shot"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084992037313507340&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084992037313507340.jpg" width="240" alt="Luxury pop duo editorial music video" title="Luxury pop duo editorial music video"></a></p>
-<p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107685928647160275&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107685928647160275.jpg" width="240" alt="Tree guardian summoned against a dark-fantasy demon horde" title="Tree guardian summoned against a dark-fantasy demon horde"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020687040853975223&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020687040853975223.jpg" width="240" alt="Rainy Street Breakup &amp; Ring Reveal Mini-Drama" title="Rainy Street Breakup &amp; Ring Reveal Mini-Drama"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118187360525414673&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118187360525414673.jpg" width="240" alt="Thirty-second tsunami motorboat rescue in a coastal village" title="Thirty-second tsunami motorboat rescue in a coastal village"></a></p>
+<p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107685928647160275&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107685928647160275.jpg" width="240" alt="Tree guardian summoned against a dark-fantasy demon horde" title="Tree guardian summoned against a dark-fantasy demon horde"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020687040853975223&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020687040853975223.jpg" width="240" alt="Rainy Street Breakup &amp; Ring Reveal Mini-Drama" title="Rainy Street Breakup &amp; Ring Reveal Mini-Drama"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110654938472952253&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110654938472952253.jpg" width="240" alt="Husky Meets Tiny Bunnies in Sunset Snow" title="Husky Meets Tiny Bunnies in Sunset Snow"></a></p>
 <p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108760866422415701&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108760866422415701.jpg" width="240" alt="Subway train-door shatter and dustbin payback" title="Subway train-door shatter and dustbin payback"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113841913065615450&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113841913065615450.jpg" width="240" alt="Seoul subway platform coffee-splash and bin-slam comedy" title="Seoul subway platform coffee-splash and bin-slam comedy"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079189509586260101&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079189509586260101.jpg" width="240" alt="A beach day filmed on a phone" title="A beach day filmed on a phone"></a></p>
 
-**330 prompts de 133 creadores, con actualizaciones diarias**
+**394 prompts de 140 creadores, con actualizaciones diarias**
 
 **[▶ Crea un vídeo ahora →](https://freebeat.ai/seedance-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
 
@@ -27,13 +27,13 @@ Lista hermana: [Awesome Seedance 2.5 Flash Prompts](https://github.com/freebeatf
 ## Índice
 
 - [Videoclips y actuaciones](#music-videos) (9)
-- [Acción y aventura](#action) (61)
-- [Cortometrajes](#short-films) (45)
-- [Animación y fantasía](#animation) (53)
-- [Publicidad y moda](#ads-fashion) (70)
+- [Acción y aventura](#action) (70)
+- [Cortometrajes](#short-films) (48)
+- [Animación y fantasía](#animation) (75)
+- [Publicidad y moda](#ads-fashion) (92)
 - [Diálogo y comedia](#dialogue-comedy) (13)
 - [Vida cotidiana](#everyday-life) (38)
-- [Movimientos de cámara y efectos](#camera-effects) (37)
+- [Movimientos de cámara y efectos](#camera-effects) (45)
 - [Más](#more) (4)
 - [Instala la skill](#install-as-a-skill)
 - [Añade un prompt](#add-a-prompt)
@@ -250,6 +250,42 @@ Cinematic horror-action short film, opens with an instant attack, no slow build,
 
 </details>
 
+<a id="x-2127386601680687114"></a>
+### One-Take Dart Flight Through Victorian Greenhouse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127386601680687114&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2127386601680687114.jpg" width="260" alt="One-Take Dart Flight Through Victorian Greenhouse" title="One-Take Dart Flight Through Victorian Greenhouse"></a>
+
+[@Aqsahere_](https://x.com/Aqsahere_/status/2127386601680687114) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127386601680687114&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance a…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2127386601680687114)
+
+</details>
+
+<a id="x-2108459477649543194"></a>
+### Rock Concert Outbreak Guitarist Stage Defense
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108459477649543194&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108459477649543194.jpg" width="260" alt="Rock Concert Outbreak Guitarist Stage Defense" title="Rock Concert Outbreak Guitarist Stage Defense"></a>
+
+[@auqibhabib](https://x.com/auqibhabib/status/2108459477649543194) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108459477649543194&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic horror-action short film set at an outdoor music concert at night, opens with an instant hook, grounded realistic style, maximum dynamic camera work. Setting: a concert stage with lights and speakers, a large crowd of attendees facing the s…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2108459477649543194)
+
+</details>
+
 <a id="x-2092285935056568787"></a>
 ### A mage freezes a storm and rewinds the forest
 
@@ -361,6 +397,25 @@ Ultra-realistic cinematic scene of a fierce young woman standing confidently in 
 
 </details>
 
+<a id="x-2126141464404971857"></a>
+### Six-Shot Sci-Fi Maidens and Luminous Relics
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126141464404971857&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2126141464404971857.jpg" width="260" alt="Six-Shot Sci-Fi Maidens and Luminous Relics" title="Six-Shot Sci-Fi Maidens and Luminous Relics"></a>
+
+[@iamzvai](https://x.com/iamzvai/status/2126141464404971857) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126141464404971857&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+【全局视觉、物理光效与合规总控】
+16:9院线级电影宽银幕，Cinema 4D与虚幻5真人半CG 3D物理光追实时渲染质感，融合顶级科幻动作映画实拍镜头语言。全片保持奶油浅景深、1/4黑柔柔光溢出、通透十字星芒耀斑、微弱光学色散与自然胶片微粒，全程24fps电影帧率与物理运动模糊。六镜严格单图锚定@图1至@图6东方少女冷艳骨相、自然清晰眼部（眼白清澈、瞳孔虹膜分明且严禁单色发光糊眼）、绝对恒定发色、低饱和极简现代高定机能时装与超巨型机械或光学圣器；严禁2D扁平化、巴洛克重甲或塑料人偶质感；全程依…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2126141464404971857)
+
+</details>
+
 <a id="x-2119095636331024796"></a>
 ### White-Mecha Angel &amp; Glowing Crystal Core in Ruins
 
@@ -417,6 +472,24 @@ Create a 25-second cinematic, ultra-realistic fantasy video featuring a beautifu
 
 </details>
 
+<a id="x-2121460273374802326"></a>
+### Bridge Warrior Blasts Zombie Horde With Plasma
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121460273374802326&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121460273374802326.jpg" width="260" alt="Bridge Warrior Blasts Zombie Horde With Plasma" title="Bridge Warrior Blasts Zombie Horde With Plasma"></a>
+
+[@laviniavelle](https://x.com/laviniavelle/status/2121460273374802326) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121460273374802326&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic action shot in 4K, photorealistic style a fierce East Asian female warrior with long dark hair wearing a tactical black leather jacket stands alone in the middle of a jammed abandoned multi lane bridge resembling the Brooklyn Bridge at suns…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2121460273374802326)
+
+</details>
+
 <a id="x-2100417339716141116"></a>
 ### A warrior and a dragon fight in a stormy sky
 
@@ -432,6 +505,24 @@ Create a 15-second cinematic fantasy battle video matching the reference: 0–1s
 ```
 
 [Lee el prompt completo](prompts/action.md#x-2100417339716141116)
+
+</details>
+
+<a id="x-2131037048337559717"></a>
+### Selling Ex-Boyfriend&#x27;s Abandoned SUV Comedy Ad
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131037048337559717&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2131037048337559717.jpg" width="260" alt="Selling Ex-Boyfriend&#x27;s Abandoned SUV Comedy Ad" title="Selling Ex-Boyfriend&#x27;s Abandoned SUV Comedy Ad"></a>
+
+[@aniyaintel](https://x.com/aniyaintel/status/2131037048337559717) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131037048337559717&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A stylish young woman discovers a message from her ex-boyfriend asking to collect his black SUV, which he left at her house six months ago. She rolls her eyes and decides to sell it through Cars24. She books an inspection using the Cars24 app. A Cars…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2131037048337559717)
 
 </details>
 
@@ -1210,6 +1301,24 @@ A breathtaking cinematic fantasy battle between a fearless young warrior and a g
 
 </details>
 
+<a id="x-2124165725124182182"></a>
+### Rooftop Hero Channels Sky Lightning Blast
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124165725124182182&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124165725124182182.jpg" width="260" alt="Rooftop Hero Channels Sky Lightning Blast" title="Rooftop Hero Channels Sky Lightning Blast"></a>
+
+[@draavenai](https://x.com/draavenai/status/2124165725124182182) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124165725124182182&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic superhero scene featuring a young man standing fearlessly on the rooftop of a traditional Asian building overlooking a breathtaking futuristic city at night. Dark storm clouds cover the sky as powerful lightning strikes directly into his …
+```
+
+[Lee el prompt completo](prompts/action.md#x-2124165725124182182)
+
+</details>
+
 <a id="x-2083350000743203080"></a>
 ### Duel at Hulao Pass, identities from reference images
 
@@ -1268,6 +1377,42 @@ Referee raises hand and starts counting down: eng::**"3... 2... 1..."**.
 
 </details>
 
+<a id="x-2123635495976788233"></a>
+### Sunset Cliff Swordswave Shatters Stones
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123635495976788233&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123635495976788233.jpg" width="260" alt="Sunset Cliff Swordswave Shatters Stones" title="Sunset Cliff Swordswave Shatters Stones"></a>
+
+[@draavenai](https://x.com/draavenai/status/2123635495976788233) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123635495976788233&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic ancient Chinese fantasy warrior standing on a massive rocky cliff during a dramatic sunset. He wears an elegant black and golden embroidered battle robe with intricate dragon patterns and holds a long legendary sword. Dark mountains stret…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2123635495976788233)
+
+</details>
+
+<a id="x-2123315564932223039"></a>
+### Moonlit Village Warrior Strikes Shadow Dragon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123315564932223039&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123315564932223039.jpg" width="260" alt="Moonlit Village Warrior Strikes Shadow Dragon" title="Moonlit Village Warrior Strikes Shadow Dragon"></a>
+
+[@draavenai](https://x.com/draavenai/status/2123315564932223039) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123315564932223039&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A breathtaking cinematic dark fantasy scene set in an ancient Chinese-inspired village at night. A mysterious warrior wearing magnificent black and golden armor with glowing magical patterns walks through an atmospheric stone courtyard. His armor rad…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2123315564932223039)
+
+</details>
+
 <a id="x-2021648907915411795"></a>
 ### A WWII motorcycle escape
 
@@ -1283,6 +1428,24 @@ create a cinematic WW2 motorcycle escape sequence that makes sora and veo questi
 ```
 
 [Lee el prompt completo](prompts/action.md#x-2021648907915411795)
+
+</details>
+
+<a id="x-2122681662467371212"></a>
+### Jetpack Duo Confronts Ocean Kaiju Monster
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122681662467371212&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122681662467371212.jpg" width="260" alt="Jetpack Duo Confronts Ocean Kaiju Monster" title="Jetpack Duo Confronts Ocean Kaiju Monster"></a>
+
+[@draavenai](https://x.com/draavenai/status/2122681662467371212) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122681662467371212&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an epic ultra-realistic 3D superhero cinematic video. A futuristic city at golden sunset, featuring a young superhero boy and an adult male superhero wearing advanced black and blue high-tech armor with glowing energy cores. Both heroes fly th…
+```
+
+[Lee el prompt completo](prompts/action.md#x-2122681662467371212)
 
 </details>
 
@@ -1419,6 +1582,42 @@ He hears the doorbell and quickly turns off the shower, grabs a towel, and rushe
 
 </details>
 
+<a id="x-2109495654607446267"></a>
+### Liquid-Metal Blob Assembles Matte Black BMW
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109495654607446267&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109495654607446267.jpg" width="260" alt="Liquid-Metal Blob Assembles Matte Black BMW" title="Liquid-Metal Blob Assembles Matte Black BMW"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2109495654607446267) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109495654607446267&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A hyper-realistic cinematic shot in a dimly lit underground concrete parking garage. A glossy, black liquid-metal blob pools on the ground, suddenly shooting out tendrils that rapidly assemble to build a high-performance matte black BMW sports car fr…
+```
+
+[Lee el prompt completo](prompts/short-films.md#x-2109495654607446267)
+
+</details>
+
+<a id="x-2121100826894590435"></a>
+### Thorny Wood Creature Meets Iridescent Glass Being
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121100826894590435&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121100826894590435.jpg" width="260" alt="Thorny Wood Creature Meets Iridescent Glass Being" title="Thorny Wood Creature Meets Iridescent Glass Being"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2121100826894590435) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121100826894590435&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature made entirely of twisted branches, roots, and sharp thorns, encountering a beautiful translucent glass-like humanoid figure with an iridescent rainbow sheen inside an aba…
+```
+
+[Lee el prompt completo](prompts/short-films.md#x-2121100826894590435)
+
+</details>
+
 <a id="x-2020794007291404726"></a>
 ### Epic desert storm in a 70mm film look
 
@@ -1452,6 +1651,24 @@ A highly realistic cinematic shot filmed from inside a moving car looking out th
 ```
 
 [Lee el prompt completo](prompts/short-films.md#x-2084901309988425731)
+
+</details>
+
+<a id="x-2106989829108207864"></a>
+### Monumental Stone Hourglasses in Cracked Wasteland
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106989829108207864&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106989829108207864.jpg" width="260" alt="Monumental Stone Hourglasses in Cracked Wasteland" title="Monumental Stone Hourglasses in Cracked Wasteland"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2106989829108207864) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106989829108207864&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic wide shot of a cracked, dry wasteland under a flat grey overcast sky. Monumental weathered stone hourglasses, some as tall as buildings, stand across the plain; sand pours steadily inside their glass bulbs. A young woman in a muted blue-gre…
+```
+
+[Lee el prompt completo](prompts/short-films.md#x-2106989829108207864)
 
 </details>
 
@@ -2186,6 +2403,24 @@ In a bright empty room with white walls and a sunlit window, a bearded man in bl
 <a id="animation"></a>
 ## Animación y fantasía
 
+<a id="x-2110654938472952253"></a>
+### Husky Meets Tiny Bunnies in Sunset Snow
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110654938472952253&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110654938472952253.jpg" width="260" alt="Husky Meets Tiny Bunnies in Sunset Snow" title="Husky Meets Tiny Bunnies in Sunset Snow"></a>
+
+[@RizwanAly07](https://x.com/RizwanAly07/status/2110654938472952253) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110654938472952253&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an ultra-realistic cinematic video of a beautiful black-and-white Siberian Husky with striking blue eyes exploring a snowy mountain landscape at sunset. The environment features pristine white snow, snow-covered pine trees, enormous snow-cover…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2110654938472952253)
+
+</details>
+
 <a id="x-2118187360525414673"></a>
 ### Thirty-second tsunami motorboat rescue in a coastal village
 
@@ -2203,6 +2438,62 @@ Create a 30-second ultra-realistic live-action cinematic disaster video set in a
 ```
 
 [Lee el prompt completo](prompts/animation.md#x-2118187360525414673)
+
+</details>
+
+<a id="x-2127416878171562468"></a>
+### Giant Mermaid Lip Trampoline Pool Party
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127416878171562468&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2127416878171562468.jpg" width="260" alt="Giant Mermaid Lip Trampoline Pool Party" title="Giant Mermaid Lip Trampoline Pool Party"></a>
+
+[@devgetsit](https://x.com/devgetsit/status/2127416878171562468) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127416878171562468&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Amateur vertical iPhone video, 9:16, filmed at 2am at a Miami hotel pool party with the phone's harsh built-in flash, shaky handheld, grainy, slight motion blur, auto-exposure flicker, candid real home video look, not cinematic, no music. The person …
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2127416878171562468)
+
+</details>
+
+<a id="x-2107412153577935128"></a>
+### 30-Second Octagon MMA Championship Knockout
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107412153577935128&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107412153577935128.jpg" width="260" alt="30-Second Octagon MMA Championship Knockout" title="30-Second Octagon MMA Championship Knockout"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2107412153577935128) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107412153577935128&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Duration: 30 seconds | Aspect Ratio: 16:9 | Style: Ultra-photorealistic live-action Hollywood MMA action.
+
+HERO: Use image1 as the exact hero identity. Preserve his face, facial structure, hairstyle, physique and proportions consistently in every sho…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2107412153577935128)
+
+</details>
+
+<a id="x-2131404233379353037"></a>
+### Tiny Crew Pressure-Washes Giantess&#x27;s Face
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131404233379353037&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2131404233379353037.jpg" width="260" alt="Tiny Crew Pressure-Washes Giantess&#x27;s Face" title="Tiny Crew Pressure-Washes Giantess&#x27;s Face"></a>
+
+[@devgetsit](https://x.com/devgetsit/status/2131404233379353037) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131404233379353037&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Horizontal 16:9 video, 20 seconds, a series of handheld close-up shots with hard cuts, filmed on a bright sunny day in a city park. Real documentary phone footage: slight shake, natural sunlight, real shadows, slight video compression, everything sha…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2131404233379353037)
 
 </details>
 
@@ -2224,6 +2515,64 @@ STYLE: Photorealistic live-action miniature-person FX, cinematic macro photograp
 
 </details>
 
+<a id="x-2110699529041310046"></a>
+### Miniature Woman&#x27;s Extreme Bathroom Shower Survival
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110699529041310046&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110699529041310046.jpg" width="260" alt="Miniature Woman&#x27;s Extreme Bathroom Shower Survival" title="Miniature Woman&#x27;s Extreme Bathroom Shower Survival"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2110699529041310046) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110699529041310046&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second, photorealistic live-action miniature-person VFX comedy video showing an ordinary shower turning into an extreme survival adventure. Use cinematic macro photography, ultra-shallow depth of field, realistic water physics, dynamic ha…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2110699529041310046)
+
+</details>
+
+<a id="x-2125830511646081486"></a>
+### Armored Knight Rescues Girl in Foggy Castle
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125830511646081486&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125830511646081486.jpg" width="260" alt="Armored Knight Rescues Girl in Foggy Castle" title="Armored Knight Rescues Girl in Foggy Castle"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2125830511646081486) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125830511646081486&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a breathtaking, dark medieval fantasy cinematic animation featuring a mysterious armored knight who discovers a frightened little girl trapped inside an ancient kingdom.
+
+SCENE 1 (0–3 SECONDS):…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2125830511646081486)
+
+</details>
+
+<a id="x-2120052525374308840"></a>
+### Midnight Escape From Joker&#x27;s Abandoned Park
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2120052525374308840&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2120052525374308840.jpg" width="260" alt="Midnight Escape From Joker&#x27;s Abandoned Park" title="Midnight Escape From Joker&#x27;s Abandoned Park"></a>
+
+[@zachkry_](https://x.com/zachkry_/status/2120052525374308840) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2120052525374308840&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE LAST RIDE – ESCAPE FROM JOKER'S JOYLAND
+Duration: 30 Seconds | Genre: Cinematic Horror Thriller | Setting: Abandoned Joyland Amusement Park at Midnight
+Main Character:…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2120052525374308840)
+
+</details>
+
 <a id="x-2111672000200724504"></a>
 ### Golden sun-shield knight defending a ruined Gothic cathedral
 
@@ -2241,6 +2590,24 @@ EXACT VIDEO RECREATION PROMPT — 31 SECONDS
 ```
 
 [Lee el prompt completo](prompts/animation.md#x-2111672000200724504)
+
+</details>
+
+<a id="x-2108765927194198397"></a>
+### Cathedral Nun Transforms Into Angelic Warrior
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108765927194198397&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108765927194198397.jpg" width="260" alt="Cathedral Nun Transforms Into Angelic Warrior" title="Cathedral Nun Transforms Into Angelic Warrior"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2108765927194198397) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108765927194198397&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic 30-second sequence starting in a dark, ruined gothic cathedral at night with a full moon. A woman dressed as a nun is kneeling inside a glowing magical rune circle on a stone floor, holding a bloodied sword, surrounded by hordes of terrif…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2108765927194198397)
 
 </details>
 
@@ -2301,6 +2668,26 @@ Create an exactly 30-second ultra-realistic Korean action thriller film.…
 
 </details>
 
+<a id="x-2120162089880940636"></a>
+### Warm Korean Sibling Bond Drama Trailer
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2120162089880940636&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2120162089880940636.jpg" width="260" alt="Warm Korean Sibling Bond Drama Trailer" title="Warm Korean Sibling Bond Drama Trailer"></a>
+
+[@Hope_Ai01](https://x.com/Hope_Ai01/status/2120162089880940636) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2120162089880940636&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second ultra-realistic South Korean family drama movie scene. It must look like an actual professionally directed Korean theatrical film, not an AI-generated montage.
+
+CHARACTERS — KEEP IDENTICAL THROUGHOUT:…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2120162089880940636)
+
+</details>
+
 <a id="x-2087189194720657649"></a>
 ### Chest-mounted POV trout catch, fillet, grill, and taste
 
@@ -2320,6 +2707,24 @@ POV river-to-campfire sequence at a jade-green alpine river through birch/cedar 
 
 </details>
 
+<a id="x-2106596983565898079"></a>
+### Rainforest Woman Morphs Into Black Panther
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106596983565898079&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106596983565898079.jpg" width="260" alt="Rainforest Woman Morphs Into Black Panther" title="Rainforest Woman Morphs Into Black Panther"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2106596983565898079) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106596983565898079&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic realistic jungle scene, misty rainforest, soft natural light. A tall woman with long black hair in a glossy black bodysuit walks forward, then crouches low. Extreme close-up of her eyes turning from brown-green to glowing yellow-green with …
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2106596983565898079)
+
+</details>
+
 <a id="x-2087007818721423855"></a>
 ### First-person dragon rider plunging from cliff into the ocean
 
@@ -2335,6 +2740,26 @@ Create a 30-second vertical 9:16, 24fps, 8K-quality photorealistic live-action f
 ```
 
 [Lee el prompt completo](prompts/animation.md#x-2087007818721423855)
+
+</details>
+
+<a id="x-2121817354279510226"></a>
+### Coastal Biker Gently Touches Roadside Black Panther
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121817354279510226&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121817354279510226.jpg" width="260" alt="Coastal Biker Gently Touches Roadside Black Panther" title="Coastal Biker Gently Touches Roadside Black Panther"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2121817354279510226) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121817354279510226&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a hyper-realistic cinematic 4K video in 16:9 aspect ratio, 24 FPS, featuring a beautiful female motorcycle rider on a winding coastal mountain highway.
+
+Scene 1 (0–2 seconds): Begin with a wide cinematic rear tracking shot of a female rider we…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2121817354279510226)
 
 </details>
 
@@ -2468,6 +2893,98 @@ Create a 15-second high-quality cinematic 3D animated restaurant sequence with e
 
 </details>
 
+<a id="x-2129923000984015019"></a>
+### Lost Girl Flees Wolves Toward Empty Castle
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129923000984015019&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2129923000984015019.jpg" width="260" alt="Lost Girl Flees Wolves Toward Empty Castle" title="Lost Girl Flees Wolves Toward Empty Castle"></a>
+
+[@martinleblanc](https://x.com/martinleblanc/status/2129923000984015019) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129923000984015019&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+a lost girl runs through the forest. she hears wolves in the distance. she takes out a glowing jewel and says she will make sure she gets it back. extreme close up of jewel. then focus back to the girl's face as she notices the wolves. she puts the j…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2129923000984015019)
+
+</details>
+
+<a id="x-2110235870473461970"></a>
+### Rainy Bamboo Forest Wuxia Swordswoman Clash
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110235870473461970&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110235870473461970.jpg" width="260" alt="Rainy Bamboo Forest Wuxia Swordswoman Clash" title="Rainy Bamboo Forest Wuxia Swordswoman Clash"></a>
+
+[@Zoyavelle](https://x.com/Zoyavelle/status/2110235870473461970) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110235870473461970&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an ultra-realistic, cinematic Chinese Wuxia martial arts action scene set in a dark bamboo forest during heavy rain. A beautiful young East Asian woman with long black hair, delicate facial features, floral hair ornaments, and an elegant flowi…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2110235870473461970)
+
+</details>
+
+<a id="x-2114235357961306286"></a>
+### Boy Befriends Tiny Fox in Golden Meadow
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2114235357961306286&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2114235357961306286.jpg" width="260" alt="Boy Befriends Tiny Fox in Golden Meadow" title="Boy Befriends Tiny Fox in Golden Meadow"></a>
+
+[@Elvorya](https://x.com/Elvorya/status/2114235357961306286) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2114235357961306286&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second cinematic, ultra-detailed 3D animated fantasy adventure set in a beautiful mountain meadow during golden hour. Show a close-up of a young boy with dark hair and a tiny fox-like creature nestled beside his face → camera pulls back t…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2114235357961306286)
+
+</details>
+
+<a id="x-2111657888733442529"></a>
+### Miniature Woman&#x27;s Giant Supermarket Parkour
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111657888733442529&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2111657888733442529.jpg" width="260" alt="Miniature Woman&#x27;s Giant Supermarket Parkour" title="Miniature Woman&#x27;s Giant Supermarket Parkour"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2111657888733442529) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111657888733442529&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second photorealistic live-action miniature adventure featuring one athletic miniature woman at approximately 1- 5 scale inside a modern supermarket. She wears a fitted red athletic top, black cargo shorts and white sneakers. Maintain her…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2111657888733442529)
+
+</details>
+
+<a id="x-2113513297190511082"></a>
+### Four Cats and Tiger LED Room Viral Dance
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113513297190511082&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113513297190511082.jpg" width="260" alt="Four Cats and Tiger LED Room Viral Dance" title="Four Cats and Tiger LED Room Viral Dance"></a>
+
+[@RizwanAly07](https://x.com/RizwanAly07/status/2113513297190511082) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113513297190511082&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+DURATION: 30 seconds
+FORMAT: 4:3
+STYLE: Ultra-realistic animals, funny viral dance, cinematic lighting, smooth motion, 4K, 24fps.…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2113513297190511082)
+
+</details>
+
 <a id="x-2126543654114267208"></a>
 ### Green vs. black armored duel in ruined skyscraper
 
@@ -2485,6 +3002,24 @@ CHARACTER 1 – GREEN WARRIOR:…
 ```
 
 [Lee el prompt completo](prompts/animation.md#x-2126543654114267208)
+
+</details>
+
+<a id="x-2124859693214662830"></a>
+### Neon Tokyo One-Take Football Trick Chase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124859693214662830&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124859693214662830.jpg" width="260" alt="Neon Tokyo One-Take Football Trick Chase" title="Neon Tokyo One-Take Football Trick Chase"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2124859693214662830) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124859693214662830&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second photorealistic cinematic one-take chase through a crowded neon-lit Tokyo shopping street at night. A stylish young adult woman with long black hair, wearing a black leather jacket, white top, blue jeans, and white sneakers, kicks a…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2124859693214662830)
 
 </details>
 
@@ -2506,6 +3041,44 @@ Created a 30-second cinematic 3D animated video in a premium fantasy-adventure s
 
 </details>
 
+<a id="x-2110223635667439793"></a>
+### 2003 Seoul Morning MiniDV Home Video
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110223635667439793&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110223635667439793.jpg" width="260" alt="2003 Seoul Morning MiniDV Home Video" title="2003 Seoul Morning MiniDV Home Video"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2110223635667439793) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110223635667439793&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second,  ultra-realistic Korean home video from around 2003, recorded casually by a friend on an early-2000s consumer DV camcorder. It must feel like raw personal footage of an ordinary morning, never a professionally directed film.
+
+CHAR…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2110223635667439793)
+
+</details>
+
+<a id="x-2107426089652117759"></a>
+### Cute 3D Baby Birds Monday-to-Saturday Series
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107426089652117759&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107426089652117759.jpg" width="260" alt="Cute 3D Baby Birds Monday-to-Saturday Series" title="Cute 3D Baby Birds Monday-to-Saturday Series"></a>
+
+[@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai/status/2107426089652117759) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107426089652117759&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a cute 3D animated weekly video featuring adorable fluffy baby birds, one bird for each day from Monday to Saturday. Each scene has a different colorful bird standing in the center against a soft pastel background, with the day name displayed …
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2107426089652117759)
+
+</details>
+
 <a id="x-2107056982163402833"></a>
 ### Playing tennis on a skateboard across a pink night court
 
@@ -2522,6 +3095,26 @@ She wears the black-and-white tennis-inspired bodysuit, layered pearl n…
 ```
 
 [Lee el prompt completo](prompts/animation.md#x-2107056982163402833)
+
+</details>
+
+<a id="x-2105619247393321169"></a>
+### 2D Doodle Chef Makes Giant Popcorn Bowl
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105619247393321169&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2105619247393321169.jpg" width="260" alt="2D Doodle Chef Makes Giant Popcorn Bowl" title="2D Doodle Chef Makes Giant Popcorn Bowl"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2105619247393321169) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105619247393321169&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A miniature hand-drawn 2D animated girl with curly black hair, a pink apron, yellow sneakers, and a tiny wooden spatula, making a giant bowl of popcorn inside a realistic full-sized kitchen.
+
+Style…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2105619247393321169)
 
 </details>
 
@@ -3073,6 +3666,24 @@ Core Style: Fast, vivid, unstable. Fully hand-drawn with rich organic textures. 
 
 </details>
 
+<a id="x-2124003994762903950"></a>
+### Warrior Guards Child With Fire Circle
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124003994762903950&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124003994762903950.jpg" width="260" alt="Warrior Guards Child With Fire Circle" title="Warrior Guards Child With Fire Circle"></a>
+
+[@draavenai](https://x.com/draavenai/status/2124003994762903950) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124003994762903950&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic dark fantasy adventure in a mysterious ancient forest at night. A brave young female warrior with long brown hair, wearing a dark green medieval cloak, protects a frightened little child from a pack of terrifying grey wolves. She holds a …
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2124003994762903950)
+
+</details>
+
 <a id="x-2074744763505324502"></a>
 ### Stop-motion potato chips stack into a brand logo
 
@@ -3128,6 +3739,24 @@ Setting & EnvironmentSet in an infinite, minimalis…
 ```
 
 [Lee el prompt completo](prompts/animation.md#x-2097837462512951458)
+
+</details>
+
+<a id="x-2122907719191470174"></a>
+### Monkey Warrior Clashes With Purple Titan
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122907719191470174&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122907719191470174.jpg" width="260" alt="Monkey Warrior Clashes With Purple Titan" title="Monkey Warrior Clashes With Purple Titan"></a>
+
+[@draavenai](https://x.com/draavenai/status/2122907719191470174) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122907719191470174&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an epic ultra-realistic 3D fantasy action movie set in an ancient Chinese temple floating among dark stormy mountains. A giant muscular purple titan wearing golden armor and a powerful golden gauntlet faces a legendary monkey warrior dressed i…
+```
+
+[Lee el prompt completo](prompts/animation.md#x-2122907719191470174)
 
 </details>
 
@@ -3248,6 +3877,137 @@ A close-up vertical shot in 4K resolution depicting a magical transformation. A 
 
 </details>
 
+<a id="x-2129550089215672533"></a>
+### Late-Night Empty Gym Influencer Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129550089215672533&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2129550089215672533.jpg" width="260" alt="Late-Night Empty Gym Influencer Vlog" title="Late-Night Empty Gym Influencer Vlog"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2129550089215672533) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129550089215672533&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a highly realistic 30-second cinematic gym vlog featuring a gorgeous adult European brunette fitness influencer in her mid-20s. She has long glossy dark-brown hair in a high ponytail, beautiful expressive eyes, glowing natural skin, soft-glam …
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2129550089215672533)
+
+</details>
+
+<a id="x-2118405187211608328"></a>
+### 2am Poolside Mermaids Feasting on Caviar
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118405187211608328&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2118405187211608328.jpg" width="260" alt="2am Poolside Mermaids Feasting on Caviar" title="2am Poolside Mermaids Feasting on Caviar"></a>
+
+[@devgetsit](https://x.com/devgetsit/status/2118405187211608328) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2118405187211608328&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Amateur vertical iPhone video, 9:16, filmed at 2am at a Miami hotel pool with the phone's harsh built-in flash, shaky handheld, grainy, slight motion blur, auto-exposure flicker, candid real home video look, not cinematic, no music. The man filming i…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2118405187211608328)
+
+</details>
+
+<a id="x-2121715884666360217"></a>
+### Handheld 16mm Gym Jump-Rope Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121715884666360217&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121715884666360217.jpg" width="260" alt="Handheld 16mm Gym Jump-Rope Vlog" title="Handheld 16mm Gym Jump-Rope Vlog"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2121715884666360217) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121715884666360217&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+**CAMERA:**
+DV 16mm tape camcorder handheld feel. A self-filmed gym vlog: MILA holds the camera for the opening selfie, then props it securely on a low bench for the jump-rope shots. Slight hand shake, misaligned framing, delayed autofocus and a brie…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2121715884666360217)
+
+</details>
+
+<a id="x-2128022699192803586"></a>
+### Antarctica Expedition Film From Ice to Sunset
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128022699192803586&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2128022699192803586.jpg" width="260" alt="Antarctica Expedition Film From Ice to Sunset" title="Antarctica Expedition Film From Ice to Sunset"></a>
+
+[@ChillaiKalan__](https://x.com/ChillaiKalan__/status/2128022699192803586) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128022699192803586&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Photorealistic cinematic travel film, 20 seconds. Consistent female lead: young woman @74925c5d-6927-462e-b052-38eb8fb3a25a in her mid-to-late 20s with long voluminous dark brown wavy hair, soft oval face, defined arched eyebrows, warm brown eyes, fu…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2128022699192803586)
+
+</details>
+
+<a id="x-2130956583073165475"></a>
+### Grim Reaper Helps Grandma Make Homemade Pasta
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130956583073165475&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130956583073165475.jpg" width="260" alt="Grim Reaper Helps Grandma Make Homemade Pasta" title="Grim Reaper Helps Grandma Make Homemade Pasta"></a>
+
+[@SadiaMalik182](https://x.com/SadiaMalik182/status/2130956583073165475) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130956583073165475&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE GRIM REAPER'S HOMEMADE PASTA – 45 SECOND CINEMATIC VIDEO
+
+Duration: 45 seconds…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2130956583073165475)
+
+</details>
+
+<a id="x-2106439652278411435"></a>
+### Cyberpunk Meets Historic Turkey FPV Tour
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106439652278411435&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106439652278411435.jpg" width="260" alt="Cyberpunk Meets Historic Turkey FPV Tour" title="Cyberpunk Meets Historic Turkey FPV Tour"></a>
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2106439652278411435) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106439652278411435&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second ultra-realistic cinematic FPV travel film showcasing the futuristic energy, natural beauty, and cultural character of TURKEY. Blend cyberpunk technology with Istanbul’s historic architecture, vibrant streets, Mediterranean and Aege…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2106439652278411435)
+
+</details>
+
+<a id="x-2113244959990329635"></a>
+### Seoul K-Fashion Street Day-Out Editorial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113244959990329635&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113244959990329635.jpg" width="260" alt="Seoul K-Fashion Street Day-Out Editorial" title="Seoul K-Fashion Street Day-Out Editorial"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2113244959990329635) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113244959990329635&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+STYLE: Hyper-realistic cinematic K-fashion editorial, Seoul street aesthetic, confident baddie energy, dynamic camera transitions, natural skin texture, glossy highlights, premium music-video cinematography, 4K, 
+
+SHOT 1: ECU, 85mm push-in / Close-up…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2113244959990329635)
+
+</details>
+
 <a id="x-2108060187840180394"></a>
 ### Top-down ceiling-fan shot for seamless outfit transitions
 
@@ -3306,6 +4066,42 @@ Explosive sprint start on professional track stadium, close-up of spikes pushing
 
 </details>
 
+<a id="x-2128229134140575984"></a>
+### Tight Close-Up Mechanical Bull Ride Reveal
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128229134140575984&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2128229134140575984.jpg" width="260" alt="Tight Close-Up Mechanical Bull Ride Reveal" title="Tight Close-Up Mechanical Bull Ride Reveal"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2128229134140575984) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128229134140575984&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 15-second, landscape 16:9, 24 fps photorealistic live-action vlog. A friend films MILA on a handheld camcorder at a small country bar. American English dialogue, natural location sound. The video opens in the middle of a real physical mishap…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2128229134140575984)
+
+</details>
+
+<a id="x-2130202225259733403"></a>
+### Sunlit Old-Neighborhood Summer Memory Home Video
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130202225259733403&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130202225259733403.jpg" width="260" alt="Sunlit Old-Neighborhood Summer Memory Home Video" title="Sunlit Old-Neighborhood Summer Memory Home Video"></a>
+
+[@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2130202225259733403) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130202225259733403&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 30-second, 1080p ultra-realistic summer lifestyle home video featuring a beautiful young woman in her early 20s enjoying a peaceful afternoon in a charming old neighborhood. She has naturally beautiful features, expressive eyes, realistic sk…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2130202225259733403)
+
+</details>
+
 <a id="x-2100456445900710158"></a>
 ### A red-dress transformation on a Paris street
 
@@ -3321,6 +4117,100 @@ Created a cinematic fashion transformation video featuring a beautiful young wom
 ```
 
 [Lee el prompt completo](prompts/ads-fashion.md#x-2100456445900710158)
+
+</details>
+
+<a id="x-2117859525734674842"></a>
+### Seamless Looping Parisian Penthouse Fashion Reel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117859525734674842&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2117859525734674842.jpg" width="260" alt="Seamless Looping Parisian Penthouse Fashion Reel" title="Seamless Looping Parisian Penthouse Fashion Reel"></a>
+
+[@codewithhajra](https://x.com/codewithhajra/status/2117859525734674842) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2117859525734674842&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE MIDNIGHT FASHION EDIT
+
+15-second seamless looping fashion reel | Vertical 9:16 | 24 FPS | 5 scenes × 3 seconds…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2117859525734674842)
+
+</details>
+
+<a id="x-2126173280969331071"></a>
+### First-Person Dragon Flight Over Alpine Lake
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126173280969331071&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2126173280969331071.jpg" width="260" alt="First-Person Dragon Flight Over Alpine Lake" title="First-Person Dragon Flight Over Alpine Lake"></a>
+
+[@xnouraya](https://x.com/xnouraya/status/2126173280969331071) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2126173280969331071&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Ultra-realistic cinematic fantasy adventure, first-person POV of a fearless rider flying on the back of a massive, ancient dragon over a breathtaking alpine mountain landscape. The rider's hands firmly grip the worn leather saddle, with long brown ha…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2126173280969331071)
+
+</details>
+
+<a id="x-2119088751699763477"></a>
+### Sunset Harbor Helicopter Rope Action Escape
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119088751699763477&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2119088751699763477.jpg" width="260" alt="Sunset Harbor Helicopter Rope Action Escape" title="Sunset Harbor Helicopter Rope Action Escape"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2119088751699763477) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2119088751699763477&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE HELICOPTER CHASE (00:00–00:30)
+MASTER VIDEO PROMPT:
+…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2119088751699763477)
+
+</details>
+
+<a id="x-2125096392628560268"></a>
+### Daylight City Crosswalk Katana vs Horned Beast
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125096392628560268&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125096392628560268.jpg" width="260" alt="Daylight City Crosswalk Katana vs Horned Beast" title="Daylight City Crosswalk Katana vs Horned Beast"></a>
+
+[@laviniavelle](https://x.com/laviniavelle/status/2125096392628560268) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125096392628560268&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+High budget live-action urban fantasy action sequence set on a wide city intersection in front of a modern curved glass office building on a bright sunny day a young East Asian woman with hair tied up in a high ponytail with a traditional hairpin wea…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2125096392628560268)
+
+</details>
+
+<a id="x-2122541444124885193"></a>
+### Pastel Hoodie Korean Street-Fashion Lookbook
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122541444124885193&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122541444124885193.jpg" width="260" alt="Pastel Hoodie Korean Street-Fashion Lookbook" title="Pastel Hoodie Korean Street-Fashion Lookbook"></a>
+
+[@ZaidVex](https://x.com/ZaidVex/status/2122541444124885193) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122541444124885193&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an ultra-photorealistic, cinematic 30-second Korean street-fashion lifestyle video in vertical 9:16 format, featuring a beautiful young Korean woman with long, flowing black hair, soft natural bangs, delicate facial expressions, and silver hoo…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2122541444124885193)
 
 </details>
 
@@ -3344,6 +4234,42 @@ Scene 1 (0–5 seconds):…
 
 </details>
 
+<a id="x-2127273617645789496"></a>
+### Post-Apocalyptic Rainy Street Mech Suit-Up
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127273617645789496&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2127273617645789496.jpg" width="260" alt="Post-Apocalyptic Rainy Street Mech Suit-Up" title="Post-Apocalyptic Rainy Street Mech Suit-Up"></a>
+
+[@laviniavelle](https://x.com/laviniavelle/status/2127273617645789496) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127273617645789496&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic sci-fi action sequence set in a post apocalyptic rain-slicked city street surrounded by ruined buildings rubble abandoned buses, and distant mountains under an overcast sky a young East Asian woman with long dark hair wearing a white and bl…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2127273617645789496)
+
+</details>
+
+<a id="x-2109857577920344375"></a>
+### Seamless Beach Runner to Animal Morph
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109857577920344375&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2109857577920344375.jpg" width="260" alt="Seamless Beach Runner to Animal Morph" title="Seamless Beach Runner to Animal Morph"></a>
+
+[@itsSaira_1](https://x.com/itsSaira_1/status/2109857577920344375) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2109857577920344375&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic, seamless transformation sequence starting with a person running on a sandy beach at dusk, transforming into a sleek black panther sprinting along the shoreline, which then bursts into flames transforming into a glowing fiery phoenix soar…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2109857577920344375)
+
+</details>
+
 <a id="x-2101138386132386252"></a>
 ### A sunlit skincare ritual
 
@@ -3359,6 +4285,42 @@ Create a 15-second photorealistic skincare video featuring a young Korean woman 
 ```
 
 [Lee el prompt completo](prompts/ads-fashion.md#x-2101138386132386252)
+
+</details>
+
+<a id="x-2106951270380802264"></a>
+### Rainy Seoul Umbrella Walk Lifestyle Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106951270380802264&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106951270380802264.jpg" width="260" alt="Rainy Seoul Umbrella Walk Lifestyle Vlog" title="Rainy Seoul Umbrella Walk Lifestyle Vlog"></a>
+
+[@Lianaalane](https://x.com/Lianaalane/status/2106951270380802264) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106951270380802264&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A beautiful Korean girl in a realistic cinematic lifestyle vlog, starting inside a cozy modern apartment on a rainy day, sitting quietly on a sofa near a large window overlooking a dense Korean cityscape covered in mist and rain, then getting ready i…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2106951270380802264)
+
+</details>
+
+<a id="x-2110600258871013510"></a>
+### Coastal City Coffee Walk and Cruise Ship Horizon
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110600258871013510&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110600258871013510.jpg" width="260" alt="Coastal City Coffee Walk and Cruise Ship Horizon" title="Coastal City Coffee Walk and Cruise Ship Horizon"></a>
+
+[@aiwithaayat](https://x.com/aiwithaayat/status/2110600258871013510) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110600258871013510&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Created a 25 second video, beautiful Korean girls, cinematic lifestyle film set in a beautiful coastal city, capturing the peaceful and aesthetic moments of everyday life. Begin with a warm, cozy coffee shop scene featuring a barista serving a takeaw…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2110600258871013510)
 
 </details>
 
@@ -3379,6 +4341,44 @@ Overall visual style…
 ```
 
 [Lee el prompt completo](prompts/ads-fashion.md#x-2089569072526823464)
+
+</details>
+
+<a id="x-2113151262103621812"></a>
+### Playful Busan Coastal Street Date POV
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113151262103621812&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113151262103621812.jpg" width="260" alt="Playful Busan Coastal Street Date POV" title="Playful Busan Coastal Street Date POV"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2113151262103621812) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113151262103621812&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adult woman with long silky dark-brown hair, soft bangs, almond-shaped brown eyes, and natural skin texture. She wears a pastel pink cardigan, white top, ivory pleated mini s…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2113151262103621812)
+
+</details>
+
+<a id="x-2111296614904336739"></a>
+### Seoul Mall Iced Coffee Slapstick Revenge
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111296614904336739&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2111296614904336739.jpg" width="260" alt="Seoul Mall Iced Coffee Slapstick Revenge" title="Seoul Mall Iced Coffee Slapstick Revenge"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2111296614904336739) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2111296614904336739&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a live-action cinematic revenge-comedy video set inside a busy Seoul shopping mall. Use realistic handheld camera movement, bright mall lighting, reflective floors, dramatic reactions, and real-time action.
+
+A Korean woman in her 20s with a sh…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2111296614904336739)
 
 </details>
 
@@ -3433,6 +4433,25 @@ Image 1 SHARON'S REAL FACE — sole source of her features, 100% match, zero dri
 ```
 
 [Lee el prompt completo](prompts/ads-fashion.md#x-2093171913698988151)
+
+</details>
+
+<a id="x-2107081013583089797"></a>
+### AURA Wireless Headphones Lifestyle Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107081013583089797&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107081013583089797.jpg" width="260" alt="AURA Wireless Headphones Lifestyle Commercial" title="AURA Wireless Headphones Lifestyle Commercial"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2107081013583089797) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107081013583089797&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an ultra-realistic cinematic commercial for a fictional premium wireless headphone brand called AURA.
+Feature a stylish young woman with long dark hair, natural makeup, a fitted pastel-blue sleeveless top, white denim shorts, oversized cream s…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2107081013583089797)
 
 </details>
 
@@ -3507,6 +4526,26 @@ Keep the same woman, face, brunette hair, fur jacket, red crop top, distressed d
 ```
 
 [Lee el prompt completo](prompts/ads-fashion.md#x-2103788406392213575)
+
+</details>
+
+<a id="x-2108101531426083045"></a>
+### Douyin Palm-Swipe Glam Makeup Transformation
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108101531426083045&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108101531426083045.jpg" width="260" alt="Douyin Palm-Swipe Glam Makeup Transformation" title="Douyin Palm-Swipe Glam Makeup Transformation"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2108101531426083045) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108101531426083045&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Creare 10-second ultra-realistic Douyin-style makeup transformation of the same attractive young adult woman, cinematic 16:9, luxury beauty-commercial aesthetic.
+
+0–2.5s: Bare face, messy hair, oversized T-shirt, sleepy expression in a casual room. S…
+```
+
+[Lee el prompt completo](prompts/ads-fashion.md#x-2108101531426083045)
 
 </details>
 
@@ -5487,6 +6526,64 @@ MAIN SUBJECT…
 
 </details>
 
+<a id="x-2105860239375638663"></a>
+### 2000s Seoul Neighborhood DV Home Video
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105860239375638663&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2105860239375638663.jpg" width="260" alt="2000s Seoul Neighborhood DV Home Video" title="2000s Seoul Neighborhood DV Home Video"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2105860239375638663) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2105860239375638663&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a ultra-realistic early-2000s consumer DV camcorder home video of a young Korean woman enjoying a simple day in an older Seoul residential neighborhood. Use the attached image as the character reference and keep her face and appearance consist…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2105860239375638663)
+
+</details>
+
+<a id="x-2131142850716762126"></a>
+### Playful Pizza Pinch and Frying Pan Bonk
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131142850716762126&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2131142850716762126.jpg" width="260" alt="Playful Pizza Pinch and Frying Pan Bonk" title="Playful Pizza Pinch and Frying Pan Bonk"></a>
+
+[@YourAlphaMom](https://x.com/YourAlphaMom/status/2131142850716762126) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131142850716762126&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+15 seconds. Nine shots with clean cuts. Photorealistic live-action domestic comedy with two adult actors. No reference images needed. No dialogue, music, captions or logos.
+
+CAMERA AND LOOK…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2131142850716762126)
+
+</details>
+
+<a id="x-2107824210899055039"></a>
+### Cozy Seoul Apartment Handheld Daily Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107824210899055039&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107824210899055039.jpg" width="260" alt="Cozy Seoul Apartment Handheld Daily Vlog" title="Cozy Seoul Apartment Handheld Daily Vlog"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2107824210899055039) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107824210899055039&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+image = Main Subject. Preserve her exact identity, face, hairstyle, skin tone, proportions, and reference outfit throughout.
+
+Authentic Korean woman in a cozy, modern Korean apartment. RAW handheld vlog realism, natural afternoon light, subtle camera…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2107824210899055039)
+
+</details>
+
 <a id="x-2124793660151603212"></a>
 ### Late-night Korean ATM lobby disarm and beatdown
 
@@ -5524,6 +6621,26 @@ PART 1…
 ```
 
 [Lee el prompt completo](prompts/camera-effects.md#x-2108049177259462719)
+
+</details>
+
+<a id="x-2112049724396310833"></a>
+### 2003 Korean MiniDV Blind-Date Prep Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112049724396310833&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2112049724396310833.jpg" width="260" alt="2003 Korean MiniDV Blind-Date Prep Vlog" title="2003 Korean MiniDV Blind-Date Prep Vlog"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2112049724396310833) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2112049724396310833&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+GETTING READY FOR A BLIND DATE  SOUTH KOREA, 2003
+
+Ultra-realistic early-2000s home-video footage of the same young Korean woman (reference image) preparing nervously for her first blind date in a modest Korean bedroom.…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2112049724396310833)
 
 </details>
 
@@ -5585,6 +6702,26 @@ Create a 26-second ultra-realistic Hollywood action sequence featuring @image1 a
 
 </details>
 
+<a id="x-2127976693298352393"></a>
+### White Infinity Studio Chair &amp; Lollipop Editorial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127976693298352393&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2127976693298352393.jpg" width="260" alt="White Infinity Studio Chair &amp; Lollipop Editorial" title="White Infinity Studio Chair &amp; Lollipop Editorial"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2127976693298352393) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2127976693298352393&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Alexa 35 look, Kodak Vision3 500T, teal-orange grading, premium lighting.
+
+CHARACTER: Use uploaded reference. Preserve exact facial identity, hairstyle,…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2127976693298352393)
+
+</details>
+
 <a id="x-2107096810783461509"></a>
 ### Burgundy heels climbing a cloud-piercing spire house with groceries
 
@@ -5605,6 +6742,46 @@ Preserve her exact facial identity, facial structure, skin tone, hairstyle, age,
 
 </details>
 
+<a id="x-2122893591681085545"></a>
+### Luxury Garage Editorial With Modified BMW M40
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122893591681085545&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122893591681085545.jpg" width="260" alt="Luxury Garage Editorial With Modified BMW M40" title="Luxury Garage Editorial With Modified BMW M40"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2122893591681085545) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122893591681085545&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 10-second, 16:9 widescreen cinematic luxury automotive fashion video in Full HD. Use the uploaded character sheet as the exact identity reference. Maintain identical face, hairstyle, body, outfit, and accessories throughout.
+
+Feature the sam…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2122893591681085545)
+
+</details>
+
+<a id="x-2125121857737388449"></a>
+### Korean Cinema Multiplex Zombie Outbreak Horror
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125121857737388449&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125121857737388449.jpg" width="260" alt="Korean Cinema Multiplex Zombie Outbreak Horror" title="Korean Cinema Multiplex Zombie Outbreak Horror"></a>
+
+[@john_my07](https://x.com/john_my07/status/2125121857737388449) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125121857737388449&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE LAST SHOWING | KOREAN ZOMBIE HORROR
+
+Create an exactly 30-second ultra-photorealistic live-action Korean zombie-horror sequence set inside a fictional modern cinema complex during a busy evening screening. The environment, architecture, character…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2125121857737388449)
+
+</details>
+
 <a id="x-2106251329085874184"></a>
 ### Seoul&#x27;s first snow on a 2000s DV camcorder
 
@@ -5620,6 +6797,26 @@ Create a 30-second ultra-photorealistic early-2000s Korean DV-camcorder home vid
 ```
 
 [Lee el prompt completo](prompts/camera-effects.md#x-2106251329085874184)
+
+</details>
+
+<a id="x-2123258038459273373"></a>
+### 129 BPM Night Street Dance Choreography
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123258038459273373&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123258038459273373.jpg" width="260" alt="129 BPM Night Street Dance Choreography" title="129 BPM Night Street Dance Choreography"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2123258038459273373) · **[Pruébalo en Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123258038459273373&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Duration: 19 seconds
+Aspect Ratio: 16:9
+Style: Photorealistic, cinematic nighttime street photography.…
+```
+
+[Lee el prompt completo](prompts/camera-effects.md#x-2123258038459273373)
 
 </details>
 
