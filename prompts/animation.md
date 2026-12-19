@@ -53,6 +53,36 @@ Maintain consistent animal appearances throughout the entire video.
 
 </details>
 
+<a id="x-2061102860004098310"></a>
+### 90s Retro Animated Anubis Flower Gift Scene
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061102860004098310&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2061102860004098310.jpg" width="260" alt="90s Retro Animated Anubis Flower Gift Scene" title="90s Retro Animated Anubis Flower Gift Scene"></a>
+
+[@migrok293703](https://x.com/migrok293703/status/2061102860004098310) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061102860004098310&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+经典的90年代迪士尼动画风格。
+
+场景一：在埃及的一座宫殿里，镜头切换到王座厅内部，我们看到：威严的胡狼神阿努比斯端坐在王座上，一群下属（士兵、顾问和一些卑微的仆人，都是人类）跪在他面前。他漫不经心地挥了挥手，轻蔑地对他们说：“现在离开。”然后便懒洋洋地靠回王座，一副百无聊赖的样子。
+
+场景二：下属们毫不犹豫地遵从他的命令，缓缓离去，阿努比斯注视着他们。但最后一个，一个卑微的人类仆人，阿努比斯却特意吩咐道：“你，仆人，等等。”仆人转过身来，一脸困惑和惊讶，不明白威严的阿努比斯究竟想要什么。
+
+场景三：其他下属都已离开，阿努比斯说：“过来。”仆人有些紧张，仍然一头雾水，走向阿努比斯。
+
+场景4：阿努比斯从王座后取出一束鲜花，神情漫不经心地将花束递到一脸惊讶的仆人面前。他微微侧过头，略显尴尬，不愿直视仆人的眼睛，说道：“拿着吧。”
+
+场景5：仆人接过花束，脸上依然带着困惑。阿努比斯仍然没有看向他，挥了挥手，说道：“你可以走了。”仆人点点头，拿着花束，一脸茫然地离开了。
+
+场景6：阿努比斯目送仆人离去，脸上依旧是漫不经心的表情，但嘴角却浮现出一丝微笑。他手托着下巴，目送仆人离去，似乎对这位仆人颇有好感。
+
+阿努比斯肌肉发达，手臂、脖子和脖子上都戴着环和耳环。他赤裸着上身。他的声音低沉而富有磁性。语音为英文。
+```
+
+</details>
+
 <a id="x-2118187360525414673"></a>
 ### Thirty-second tsunami motorboat rescue in a coastal village
 
@@ -355,6 +385,55 @@ NEGATIVE PROMPT
 Low quality, blurry visuals, distorted faces, extra fingers, extra limbs, inconsistent characters, changing armor, unrealistic movements, flickering, poor lighting, cartoonish appearance, glitches, text, watermarks, logos, static images.
 
 #AI #AiArt #Visualart
+```
+
+</details>
+
+<a id="x-2058146351326593219"></a>
+### Korean High School Classroom Action Fight Scene
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2058146351326593219&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2058146351326593219.jpg" width="260" alt="Korean High School Classroom Action Fight Scene" title="Korean High School Classroom Action Fight Scene"></a>
+
+[@iam_mian7](https://x.com/iam_mian7/status/2058146351326593219) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2058146351326593219&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Main Character:
+A beautiful Korean high school girl wearing a realistic Korean summer school uniform (하복). Natural skin texture with no beauty retouching. Hair becomes messy during combat, with expressive emotional acting. Facial proportions remain fully consistent throughout all shots. She begins timid and shocked, then gradually becomes determined and defiant.
+
+0–1.5 seconds:
+The female lead quietly studies at her desk. Four delinquent schoolgirls surround her and begin bullying her. They mock her for studying, aggressively sweep her books off the desk, and shove her shoulders. Wide-angle handheld camera movement. Books fly in slow motion. Tense classroom atmosphere. Realistic school bullying energy, shaky camera motion, cinematic realism.
+
+1.5–3 seconds:
+Close-up of the protagonist’s face. She slowly stands up. Her expression shifts from fear to cold determination. The bullies remain blurred in shallow depth of field behind her. A 0.5-second moment of silence. Slow cinematic push-in shot. Silence except for ambient classroom sound and tense breathing.
+
+3–5 seconds:
+First confrontation. One bully throws a punch; the protagonist blocks and counters with a strike to the stomach. Another attacker rushes from the side; she dodges and retaliates with a spinning elbow strike. Handheld tracking shots follow the motion closely. Dynamic motion blur, impact camera shake, realistic fight choreography. No supernatural effects.
+
+5–8 seconds:
+The remaining two bullies attack simultaneously with punches and kicks. The protagonist uses quick footwork and evasive movement to avoid hits. Dynamic 360-degree rotating camera movement. Rapid chained kicks and elbow attacks knock the attackers down. Classroom desks and objects shift from the impacts. Intense cinematic action pacing.
+
+8–10 seconds:
+The final attacker charges toward the protagonist. The female lead leaps high into the air. Low-angle shot from the ground. 30% slow motion. Hair and skirt flow naturally. Dramatic cinematic lighting. Floating dust and airborne particles drift slowly through the air.
+
+10–12 seconds:
+Midair 360-degree spinning kick. Slow-motion impact directly hits the final bully’s chest. Extreme close-up of the collision. The bully is launched backward into the classroom wall. Debris and dust explode outward. All bullies collapse onto the floor. Immediately after landing, the camera speed snaps back to normal for dramatic impact.
+
+12–14 seconds:
+Victory moment. The protagonist stands alone in the center of the classroom, breathing heavily. The four bullies lie defeated around the room. The camera slowly and dramatically pushes toward her face. Soft cinematic bokeh background. Her expression is determined yet emotional.
+
+14–15 seconds:
+Freeze-frame close-up. The protagonist stares directly into the camera and calmly says in Korean:
+(“I need to get into college.”)
+Delivery is realistic and emotionally restrained. After the line ends, she returns to looking like an ordinary student. Calm, emotional ending. The film emphasizes the intense academic pressure faced by Korean students.
+
+Style References:
+Korean action cinema, ultra-realistic cinematography, cinematic handheld action, emotional realism, grounded fight choreography, realistic Korean classroom atmosphere, high-budget Netflix K-drama aesthetics, cinematic lighting, dramatic silence beats, powerful female protagonist, grounded emotional tone.
+
+Negative Prompt:
+Cartoon, anime, CGI-looking textures, fake skin, extra limbs, distorted faces, exaggerated fantasy armor, unrealistic physics, low quality, blurry faces, overexposed lighting, comedic tone, childish style, fantasy classroom, male protagonist, bad anatomy, unrealistic body proportions, supernatural effects, glowing eyes, energy auras, magic.
 ```
 
 </details>
@@ -930,6 +1009,48 @@ Negative prompt: cartoon, plastic-looking stones, exaggerated facial features, s
 
 </details>
 
+<a id="x-2132132872106414101"></a>
+### Shipwrecked Giantess Island Rescue Film
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132132872106414101&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2132132872106414101.jpg" width="260" alt="Shipwrecked Giantess Island Rescue Film" title="Shipwrecked Giantess Island Rescue Film"></a>
+
+[@devgetsit](https://x.com/devgetsit/status/2132132872106414101) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132132872106414101&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Horizontal 16:9 video, 26 seconds, eight shots with hard cuts, a scene from a live-action adventure feature film shot on location on a remote tropical island. Shot on 35mm film with real lenses by a professional cinematographer: subtle film grain, natural muted colors, rich contrast, soft natural highlights, slow careful handheld camera with the small movements of a real operator. Natural sunlight filtered through palm leaves, warm dappled light and real shadows on skin, a dark green dense jungle softly out of focus in the background. Photorealistic, everything looks physically built and filmed for real, not CGI, not a 3D render, not a video game, not cartoon, no tilt-shift miniature effect. No music, only real sound: waves, wind in the palms, insects, wet sand, water, breathing, quiet voices.
+
+The scene: after a shipwreck the sea has washed a giant woman ashore. She is a real living giantess, her head alone is as big as a house, a gorgeous adult woman, 27 years old, with full, plump natural rosy lips, long lashes, green eyes and long wet dark auburn hair. She wears a simple torn dark navy linen dress. She is peacefully asleep and unharmed on wet sand at the edge of the jungle. At the start she lies on her side, facing the sea and the camera, her head on the left, her body stretching to the right, the jungle behind her back. One arm is under her body and hidden from view, the other arm is on top. She never sits up and never stands up. Her mouth stays closed the entire video: her lips rest together with no gap, never puckered, her teeth are never visible.
+
+Her skin is real human skin in extreme close-up, not rubber, not plastic, not airbrushed: visible pores, fine vertical lip creases, soft peach fuzz on her cheeks, light freckles, slightly uneven natural skin tone, grains of wet sand and real water drops on it. It is the healthy skin of a beautiful young woman, without wrinkles or blemishes. The soft skin dents under hands and tools and springs back. Her skin tone stays the same natural fair tone in every shot.
+
+Her face is alive like a great film actress: she breathes, her eyelids, eyebrows, nostrils and cheeks move in small natural reactions.
+
+The people: three members of a fictional island tribe, played like real film characters, all adults over 35, normal human proportions, real people, not toy figurines, the same three in every shot. The elder: a thin man around 70 with a gray beard, a long woven bark cloak and a carved wooden staff. The hunter: a strong man around 40 with short dark hair, a sleeveless tunic of woven plant fiber. The healer: a woman around 45 with a long dark braid, a wrapped woven dress and a shell necklace. Their clothes are handmade, worn, sun-faded and dirty from real use. No feathers, no face paint, no weapons. They behave seriously and carefully, with dignity. In shot 5 about twenty more adult villagers in similar clothes join them.
+
+Shot 1 (0-4.5s), low camera just above the wet sand, right behind the three running people, thin sea foam sliding across the sand from the right: from the very first frame her giant sleeping face rises in front of them like a hill and fills most of the frame, the dark jungle behind it. The three run up to her cheek and stop dead. The elder slowly reaches out with his staff and gently touches her cheek, the skin dents. Her eye opens and looks down at them, and all three step back in fright.
+
+Shot 2 (4.5-7s), close-up of her cheek and eye, her cheek covered with wet sand: the healer, seen from behind at the edge of the frame, slowly pours water from half a coconut shell onto the cheek. The water runs down and carries the sand away, leaving clean wet skin. She flinches softly, and her eye slowly closes again.
+
+Shot 3 (7-10s), close shot along the sand: her long wet dark hair is spread over the sand like heavy fishing nets. The healer and two villagers slowly pull wooden rakes and an oar through a thick strand, and long green seaweed slides out of it. Right behind them her giant sleeping face fills the background, her eyes closed. Her eyebrows relax with pleasure.
+
+Shot 4 (10-13.5s), over the elder's shoulder, close-up of her forehead and eyebrows: the elder points his staff confidently at her forehead, and the hunter slowly draws a wide brush of coconut fiber across it, leaving a smooth layer of translucent golden balm. She frowns, and her skin gathers into soft folds under the brush.
+
+Shot 5 (13.5-17s), camera on the sea side, close to her face and shoulder: thick ropes are tied softly around the wrist of her upper arm and run over her shoulder to the jungle side behind her back. There, behind her, the twenty villagers lean back with their feet digging into the sand and pull the ropes toward the jungle, away from the camera, the elder raises his staff and gives the command. Her upper arm goes back, her shoulder slowly rises, and she rolls heavily away from the camera onto her back, her face turning from the camera up to the sky. Wet sand and shallow water ripple under her real weight.
+
+Shot 6 (17-20.5s), close-up on the sand: the hand that was hidden under her body is now visible, lying on the wet sand palm up, the giant fingers clenched tightly into a fist. The elder gently touches the fist with his staff. The hunter and the healer put their arms around one giant finger and slowly bend it open, and then the other fingers relax and open by themselves.
+
+Shot 7 (20.5-24s), close-up of the open giant palm, real skin lines and wet sand on it: in the middle of the palm sits a small soaking wet scruffy brown ship's dog, a real normal-sized dog, alive and well. It looks up at the people, blinks in the sun and shakes itself, water drops fly onto the elder. The elder slowly lowers his staff, his stern face softens.
+
+Shot 8 (24-26s), extreme close-up of her face lying on its back, seen from the side: the wet dog stands on her cheek next to her nose and licks the side of her nose, wagging its tail. Her nose wrinkles, her eyes slowly open and turn to the dog, they become wet with relief, and a warm closed-lip smile spreads across her face, lifting the cheek with the dog on it.
+
+Realistic physics: real weight, real water, real ropes, real fur, real fabric. Nobody gets hurt. Her mouth never opens, nobody touches her lips.
+```
+
+</details>
+
 <a id="x-2113908264387981758"></a>
 ### Secret cottage bond with a pink-skinned baby dragon
 
@@ -950,6 +1071,50 @@ The woman gently offers it a small piece of food. The dragon eagerly opens its m
 End with an intimate close-up of the dragon playfully taking the food while the woman watches with a tender smile, their secret bond growing stronger.
 
 Photorealistic creature textures, realistic anatomy, natural human expressions, cinematic camera movement, shallow depth of field, warm amber firelight contrasted with cool grey daylight, muted earthy colors, subtle film grain, prestige television quality, 16:9 widescreen, 24fps, no cartoon appearance, consistent character design, believable creature movement, emotional storytelling.
+```
+
+</details>
+
+<a id="x-2130312395847238038"></a>
+### Magical Santa Perfume Christmas Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130312395847238038&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2130312395847238038.jpg" width="260" alt="Magical Santa Perfume Christmas Commercial" title="Magical Santa Perfume Christmas Commercial"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2130312395847238038) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130312395847238038&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a spectacular 30-second Hollywood-quality Christmas commercial titled "SANTA'S MAGICAL CHRISTMAS SURPRISE" for AURORA ETERNAL CHRISTMAS luxury perfume.
+
+IMPORTANT: Follow the uploaded 3×4 storyboard exactly. Recreate all 12 panels in their original order, preserving their scenes, actions, compositions and transitions. Do not skip or rearrange any scene.
+
+SANTA: A charming elderly Santa with a long white beard, expressive face, luxurious red velvet suit with golden embroidery and white fur. Maintain identical appearance throughout.
+
+PRODUCT: A premium transparent crystal perfume bottle containing golden liquid, elegant gold cap and black-and-gold label reading AURORA ETERNAL CHRISTMAS. Keep its design identical in every shot.
+
+SCENE 1 (0–5s): Show Santa's magnificent snowy mountain workshop filled with Christmas lights, presents and busy elves. One elf drops presents while another hilariously slides across the floor. Santa watches with a surprised expression.
+
+SCENE 2 (5–10s): Santa discovers a mysterious golden gift box containing the AURORA perfume. Capture beautiful macro product shots as he opens it and sprays the fragrance.
+
+SCENE 3 (10–17s): Golden magical particles surround Santa. His white beard begins glowing with sparkling lights, making him hilariously surprised. The workshop transforms into a magical Christmas wonderland. Presents float, Christmas trees illuminate and gingerbread characters come alive and dance with the elves. Santa joins their funny dance.
+
+SCENE 4 (17–24s): Santa jumps onto his magnificent red-and-gold flying sleigh with eight reindeer. They race through a magical portal and fly above a spectacular snow-covered city. Golden particles spread everywhere, illuminating thousands of Christmas lights.
+
+SCENE 5 (24–30s): Santa lands beside an enormous illuminated Christmas tree and proudly presents the AURORA perfume to the camera with a playful smile and wink. Finish with a premium cinematic product close-up on a black marble pedestal.
+
+END CARD:
+AURORA ETERNAL CHRISTMAS
+ONE SPRAY. A THOUSAND CHRISTMAS DREAMS.
+
+VISUAL STYLE: Photorealistic Hollywood cinematography, ARRI Alexa 65 aesthetic, anamorphic lenses, dynamic camera movements, macro product photography, beautiful golden lighting, realistic snowfall, magical VFX, premium reflections and cinematic color grading.
+
+AUDIO: Playful Christmas orchestral music, funny workshop sounds, magical bells, fragrance spray effects and an epic Christmas finale.
+
+STRICT RULES: Follow all 12 storyboard panels faithfully. Maintain Santa's face, costume and beard, consistent perfume packaging, natural movements and seamless transitions. No cartoon visuals, distorted faces, flickering or random text.
+
+Create an entertaining, luxurious, magical and unforgettable Christmas TV commercial with premium Hollywood production quality.
 ```
 
 </details>
@@ -1091,6 +1256,118 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 
 </details>
 
+<a id="x-2125206906918838398"></a>
+### Pocket Watch Miniature Civilization Time-Lapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125206906918838398&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2125206906918838398.jpg" width="260" alt="Pocket Watch Miniature Civilization Time-Lapse" title="Pocket Watch Miniature Civilization Time-Lapse"></a>
+
+[@itxabdullaa](https://x.com/itxabdullaa/status/2125206906918838398) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125206906918838398&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+{
+  "type": "video_prompt",
+  "title": "THE CLOCKMAKER OF TIME",
+  "duration": "10 seconds",
+  "aspect_ratio": "16:9",
+  "resolution": "4K",
+  "style": "Ultra-photorealistic cinematic miniature diorama, intricate mechanical craftsmanship",
+  "camera": {
+    "style": "Macro tilt-shift photography",
+    "depth_of_field": "Very shallow",
+    "focus": "Sharp miniature details, realistic bokeh",
+    "movement": "Smooth continuous motion"
+  },
+  "environment": {
+    "surface": "Dark walnut workbench with brass gears and precision tools",
+    "world": "Living miniature civilization inside an antique brass pocket watch",
+    "materials": "Aged brass, copper, glass and realistic miniature textures"
+  },
+  "main_subject": "A giant realistic human hand controlling time inside a miniature civilization",
+  "timeline": [
+    {
+      "time": "0-2s",
+      "scene": "An open pocket watch contains a frozen medieval city with castles and tiny villagers.",
+      "action": "A giant hand rotates a brass winding key. An electric-blue pulse activates the golden gears, bringing the city to life.",
+      "camera": "Extreme macro tracking shot."
+    },
+    {
+      "time": "2-4s",
+      "scene": "The medieval civilization accelerates through centuries.",
+      "action": "Castles unfold into Renaissance buildings. Wooden bridges become iron structures. Steam trains emerge along assembling tracks.",
+      "camera": "Smooth clockwise orbit."
+    },
+    {
+      "time": "4-6s",
+      "scene": "The civilization evolves into a futuristic metropolis.",
+      "action": "Buildings telescope into glass skyscrapers. Blue transportation tracks assemble. Magnetic trains glide between towers. A glowing crystalline tower rises.",
+      "camera": "Continuous macro push-in."
+    },
+    {
+      "time": "6-8s",
+      "scene": "The giant fingertip touches the brass rim, reversing time.",
+      "action": "Skyscrapers retract, tracks coil backward and buildings dissolve into golden sand, forming a glowing blue seed above the central gear.",
+      "camera": "Smooth cinematic pull-back."
+    },
+    {
+      "time": "8-10s",
+      "scene": "The hand closes the transparent watch cover.",
+      "action": "The camera pulls backward, revealing the entire workbench inside a much larger antique clock. An enormous second hand sweeps across the foreground.",
+      "camera": "Continuous macro-to-wide hero shot."
+    }
+  ],
+  "lighting": {
+    "style": "Cinematic volumetric lighting",
+    "effects": [
+      "Warm amber reflections",
+      "Electric-blue energy",
+      "Realistic glass refraction",
+      "Illuminated windows",
+      "Atmospheric dust"
+    ]
+  },
+  "hand_details": {
+    "appearance": "Photorealistic human hand",
+    "skin": "Natural pores and wrinkles",
+    "interaction": "Physically believable contact",
+    "continuity": "Identical hand throughout"
+  },
+  "motion": {
+    "style": "Satisfying mechanical transformations",
+    "physics": "Realistic gravity and gear rotation",
+    "feel": "Cinematic ASMR",
+    "transitions": "Seamless transformations without cuts"
+  },
+  "final_frame": {
+    "subject": "Colossal antique clock containing the miniature workbench and glowing pocket watch",
+    "composition": "Symmetrical nested-scale illusion",
+    "hold": "Brief cinematic hold"
+  },
+  "audio": {
+    "style": "Mechanical ASMR",
+    "sound_effects": "Winding clicks, ticking gears, electrical resonance and deep final clock tick",
+    "music": "Mysterious orchestral ambience",
+    "dialogue": "None"
+  },
+  "negative_prompt": [
+    "Cartoon visuals",
+    "Plastic textures",
+    "Extra fingers",
+    "Broken anatomy",
+    "Inconsistent watch design",
+    "Random cuts",
+    "Camera shaking",
+    "Blurry subjects",
+    "Text overlays",
+    "Watermarks"
+  ]
+}
+```
+
+</details>
+
 <a id="x-2088848553863233935"></a>
 ### Hand-drawn comfort cooking: grilled chicken
 
@@ -1103,6 +1380,43 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 
 ```text
 A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious grilled chicken shawarma wrap and refreshing mint-lime soda being prepared step by step. Begin with slicing juicy shawarma meat on a vertical rotisserie, cutting fresh limes, adding ice, mint, and sparkling soda to a chilled glass, then assembling a warm tortilla with grilled chicken, lettuce, tomatoes, onions, purple cabbage, and creamy garlic sauce before rolling it into a perfect wrap. Finish with garnishing the drink with mint and lime, showcasing fizzy bubbles and the final plated meal on a rustic wooden counter in warm golden lighting, with highly detailed food, smooth camera movements, soft depth of field, and a magical hand-painted Ghibli aesthetic.
+```
+
+</details>
+
+<a id="x-2061371826320933043"></a>
+### Cyberpunk Post-Apocalyptic 15s Action Sequence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061371826320933043&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2061371826320933043.jpg" width="260" alt="Cyberpunk Post-Apocalyptic 15s Action Sequence" title="Cyberpunk Post-Apocalyptic 15s Action Sequence"></a>
+
+[@iam_mian7](https://x.com/iam_mian7/status/2061371826320933043) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061371826320933043&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A high-octane 15-second cinematic action sequence featuring a stylish young Asian man with long, flowing silver-blue hair and sharp facial features, in a dark cyberpunk post-apocalyptic world.
+
+He is wearing a black leather jacket, tactical pants, and heavy combat boots. Dynamic, fluid, and extremely detailed animation.
+
+Scene sequence:
+
+0-3s: 
+He runs powerfully through a dark abandoned industrial hallway filled with smoke and sparks, back view showing "LRG" text on his jacket, then turns and sprints forward as explosions and muzzle flashes light up the corridor.
+
+3-6s: 
+Intense close-ups of his face and hair flowing dramatically, followed by a powerful boot kick that shatters debris, then he dives and rolls while firing dual pistols with bright muzzle flashes.
+
+6-9s: 
+Epic slow-motion jumps — he leaps through a large glass window, shattering it into thousands of pieces, then performs a mid-air acrobatic flip while surrounded by flying glass and fire.
+
+9-12s: 
+He jumps out of a burning building through flames, lands in a destroyed city street at night with burning cars and explosions in the background, then crouches low in a dramatic hero pose.
+
+12-15s: 
+Final intense close-up of his determined face with hair dramatically blowing, then he charges forward directly toward camera with intense expression as the entire city burns behind him.
+
+Cinematic lighting, dramatic rim lighting, heavy smoke and sparks, realistic physics on hair and clothing, highly detailed, photorealistic, epic action movie style like John Wick meets Cyberpunk 2077, dark moody color grading, 8K quality, smooth 60fps motion.
 ```
 
 </details>
@@ -1441,6 +1755,53 @@ Shot sequence:
 Visual style: luxury fashion campaign meets futuristic tennis commercial, nighttime stadium lighting, glossy pink court, realistic shadows and reflections, cinematic depth of field, subtle slow motion during racket impacts, smooth stabilized camera movement, realistic human anatomy, realistic skateboard physics, natural facial expression, detailed skin and hair, high-end editorial photography, photorealistic.  
 Format: 15 seconds, 24 fps, high resolution.  
 Negative prompt: distorted face, changing identity, extra fingers, extra limbs, duplicated tennis rackets, warped skateboard, floating wheels, impossible body positions, broken anatomy, jittery motion, unnatural hair, flickering clothing, changing outfit, cartoon appearance, CGI-looking skin, blurry face, camera shake.
+```
+
+</details>
+
+<a id="x-2080973878705434901"></a>
+### Amalfi Coast Luxury Diamond Necklace Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080973878705434901&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2080973878705434901.jpg" width="260" alt="Amalfi Coast Luxury Diamond Necklace Commercial" title="Amalfi Coast Luxury Diamond Necklace Commercial"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2080973878705434901) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080973878705434901&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 15-second hyper-realistic cinematic luxury jewelry commercial in 16:9, featuring an elegant East Asian woman with long, glossy platinum-blonde wavy hair styled in a classic 1950s pin-up look, flawless porcelain skin, soft glamorous makeup, red lipstick, matching red nail polish, wearing a fitted red-and-white gingham halter mini dress with white piping and a heart-shaped bodice, white ankle-strap high heels, and a breathtaking luxury diamond necklace as the hero product. The necklace is the visual centerpiece throughout the commercial, sparkling naturally in warm golden sunlight with realistic diamond dispersion, premium craftsmanship, and elegant reflections.
+
+The setting is a spectacular Amalfi Coast-inspired cliffside road overlooking the turquoise Mediterranean Sea, colorful Positano hillside houses, stone walls, flowering bougainvillea, and a vintage black BMW 507 convertible with rich red leather interior and license plate DEMCDESIGN.
+
+Shot Breakdown
+
+0–3s
+Extreme macro close-up of elegant white heels walking slowly across warm sunlit asphalt. The camera tilts upward just enough to reveal the diamond necklace shimmering against her neckline with every graceful step. Golden-hour sunlight creates brilliant sparkle across each gemstone.
+3–6s
+She walks toward the vintage BMW 507 from behind. Smooth cinematic tracking shot. As she reaches for the chrome door handle, the camera briefly pushes in on the necklace as it catches the sunlight. She smiles softly and says:
+
+"Some jewels shine... this one tells my story."
+6–9s
+She gracefully sits inside the convertible. Close-up through the side mirror as she gently adjusts her platinum-blonde waves while her necklace remains perfectly framed, glittering naturally. Elegant reflections dance across the polished gemstones.
+
+9–12s
+Close-up of her hand inserting the key and pressing the classic start button. The engine starts with a refined vintage sound. She lightly touches the necklace with her fingertips and looks toward the sea.
+
+She softly says:
+"Rivelazione... elegance you'll always remember."
+
+12–15s
+She slowly puts on luxurious white cat-eye sunglasses with subtle gold accents. Close-up beauty shot emphasizing the necklace resting elegantly on her collarbone. Soft wind moves her blonde hair while cinematic sunlight enhances every diamond sparkle.
+15–17s
+Wide aerial tracking shot from behind as the black BMW 507 drives along the winding Amalfi Coast road overlooking the colorful seaside town, cliffs, beach, and turquoise sea. The necklace remains visible as she turns slightly toward the sunlight.
+
+Elegant cream-colored cursive typography fades into the landscape:
+
+Rivelazione
+
+"Reveal Your Brilliance."
+Premium luxury logo animation. Fade to black.
 ```
 
 </details>
@@ -1857,6 +2218,67 @@ IMPORTANT REQUIREMENTS
 Maintain perfect character consistency throughout the video. The nun's face and outfit must never change. The demon must maintain the same design and appearance in every scene. No cartoon appearance, no random characters, no distorted faces, no duplicate bodies, no text, no subtitles, and no logos.
 
 #Ai #AIArtwork  #Visualart
+```
+
+</details>
+
+<a id="x-2129802151841177818"></a>
+### Watercolor Sketchbook Fox Comes Alive
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129802151841177818&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2129802151841177818.jpg" width="260" alt="Watercolor Sketchbook Fox Comes Alive" title="Watercolor Sketchbook Fox Comes Alive"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2129802151841177818) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129802151841177818&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+One continuous magical shot, no cuts. A tiny adorable 2D ink-and-watercolor orange fox wearing a red scarf comes alive on a cream sketchbook page. A real hand with a watercolor brush paints everything, and every brushstroke instantly transforms into living animation. The fox explores a blooming meadow, plays with a giant butterfly, sails in a tiny hot-air balloon, discovers a magical floating castle, and chases glowing fireflies. Finally, he climbs out of the sketchbook onto a real wooden desk, transforms into a tiny 3D paper-crafted character, and curls up beside a real coffee cup.
+
+Beautiful watercolor textures, visible paper grain, magical transitions, expressive character animation, consistent fox appearance, cinematic camera movement.
+
+Sound: Gentle orchestral music, soft brush strokes, birds chirping, magical chimes. No dialogue, no text.
+```
+
+</details>
+
+<a id="x-2106000754922184872"></a>
+### Y2K Pink Vanity Glam Editorial Magazine Reel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106000754922184872&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2106000754922184872.jpg" width="260" alt="Y2K Pink Vanity Glam Editorial Magazine Reel" title="Y2K Pink Vanity Glam Editorial Magazine Reel"></a>
+
+[@Caden_Flux](https://x.com/Caden_Flux/status/2106000754922184872) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106000754922184872&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use the provided character image as the strict identity and styling reference. Keep the exact same woman, face, hair, body proportions, makeup, outfit, and accessories throughout the entire video. Photorealistic live-action, not animation or 3D.
+
+0–3 sec
+Extreme close-up at a vintage vanity. She slowly applies glossy pink lipstick while looking into a small mirror. Warm, dim bedroom lighting, soft film grain, subtle camera movement. Her rhinestone pink flip phone sits beside the makeup.
+On-screen typography appears briefly: “I was trying to be subtle…”
+
+3–6 sec
+Fast editorial cuts synced to the beat:
+— her glossy pink nails tapping the flip phone
+— pearl earrings being put on
+— sunglasses picked up from the vanity
+— a quick close-up of her lipstick and eyes
+— she snaps the flip phone shut.
+
+Text flashes: “oops.”
+6–10 sec
+Camera pulls back as she stands from the vanity, revealing her full outfit. She puts on the oversized pink sunglasses, grabs her small handbag, checks herself in the mirror, then gives the tiniest confident smile.
+Smooth camera movement, like a real fashion commercial.
+10–13 sec
+She walks past the camera through the bedroom with effortless confidence. Slight slow motion, vintage flash photography effect, soft motion blur, realistic fabric movement and natural body movement. Camera subtly tracks her.
+13–15 sec
+She suddenly stops and turns back toward the camera. Close-up. She lowers her sunglasses slightly, gives a tiny knowing smirk, then the frame freezes like a 1990s fashion magazine cover.
+Large pink editorial typography:
+“ICONIC, ACTUALLY.”
+
+Visual style: late-90s/early-2000s fashion editorial, vintage Hollywood glamour, pink and black palette, glossy beauty campaign, film grain, subtle imperfections, flash photography, realistic skin and hair, cinematic depth of field, playful but sophisticated, fast-paced editorial cuts. No exaggerated acting, no cheesy posing, no cartoon look, no random outfit/face changes.
 ```
 
 </details>
@@ -2310,6 +2732,22 @@ capcutcpp & capcutseedance25
 
 </details>
 
+<a id="x-2129809291804819585"></a>
+### Seoul Street Ice Cream Prank Revenge
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129809291804819585&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2129809291804819585.jpg" width="260" alt="Seoul Street Ice Cream Prank Revenge" title="Seoul Street Ice Cream Prank Revenge"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2129809291804819585) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129809291804819585&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A photorealistic Korean revenge-comedy scene on a busy Seoul street. A stylish young Korean woman in a white crop top and denim shorts walks happily, eating a soft-serve ice cream. A mischievous young man approaches from behind and suddenly pours water from a bottle over her head and back. Laughing, he snatches her ice cream and takes a big bite. The woman turns around, gives him a furious look, then suddenly grabs a nearby cup of water and pours it over his head. He stands shocked, completely soaked, while pedestrians burst into laughter. She takes back her ice cream, smiles confidently and walks away. Cinematic handheld camera, hilarious facial expressions, realistic water physics, natural movements, authentic Korean street atmosphere, 4K live-action quality. Exactly 15 seconds, no animation, no subtitles, no watermark.
+```
+
+</details>
+
 <a id="x-2076415711375970372"></a>
 ### Making a pressed-flower bookmark, anime ASMR
 
@@ -2381,6 +2819,26 @@ COYOTE crashes flat onto the road in a huge dust cloud, leaving a shallow crater
 SOUND: Premium crisp cartoon sound design throughout: sneaky footsteps, metallic clicks, spring boings, explosive whooshes, falling whistles, heavy impact thuds, dust effects and playful western comedy music. No muffled audio.
 
 Maintain consistent character appearance, realistic animal movement, clear physical action and perfectly timed slapstick comedy. Continuous coherent storytelling with no unnecessary transitions.
+```
+
+</details>
+
+<a id="x-2130190595054608751"></a>
+### Watercolor Sketchbook Baby Penguin Adventure
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130190595054608751&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2130190595054608751.jpg" width="260" alt="Watercolor Sketchbook Baby Penguin Adventure" title="Watercolor Sketchbook Baby Penguin Adventure"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2130190595054608751) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130190595054608751&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a magical watercolor storybook animation in one continuous shot, with no cuts. A tiny adorable baby penguin with fluffy black-and-white feathers, sparkling blue eyes, orange feet, and a red knitted scarf magically comes alive on a cream sketchbook page. A real artist's hand paints the snowy world, and every brushstroke transforms into living animation. The penguin slides down sparkling ice hills, plays with baby seals, glides across a frozen lake, discovers a glowing ice castle, and dances beneath colorful northern lights. Finally, the camera pulls back to reveal a real wooden desk, where the penguin steps out of the illustration and transforms into a tiny 3D paper-crafted figure beside a warm cup of cocoa.
+
+Beautiful hand-painted watercolor textures, delicate ink outlines, visible paper grain, dreamy pastel colors, expressive movements, magical transformations, consistent character design, and smooth cinematic camera movement.
+
+Sound: Gentle orchestral music, winter wind, tiny footsteps, playful animal sounds, and magical chimes. No dialogue, no text.
 ```
 
 </details>
@@ -2945,6 +3403,32 @@ Create an epic ultra-realistic 3D fantasy action movie set in an ancient Chinese
 
 </details>
 
+<a id="x-2131207404570509423"></a>
+### Baby Pink Dragon Countryside Baking Fantasy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131207404570509423&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2131207404570509423.jpg" width="260" alt="Baby Pink Dragon Countryside Baking Fantasy" title="Baby Pink Dragon Countryside Baking Fantasy"></a>
+
+[@AizaAi12](https://x.com/AizaAi12/status/2131207404570509423) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131207404570509423&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a magical, ultra-realistic 3D animated fantasy video featuring a cute baby pink dragon and a beautiful young woman baking together outdoors in a peaceful countryside setting.
+
+A beautiful young woman wearing a white blouse sits at a rustic wooden table with a basket full of freshly baked treats. Beside her is an adorable baby pink dragon with soft detailed scales, big expressive golden eyes, tiny horns, and beautiful pink wings.
+
+The little dragon playfully helps the woman prepare food on the wooden table. Suddenly, a magical cloud of pink flour and sparkling dust bursts into the air, surprising the woman. She laughs joyfully while the baby dragon looks curious and playful.
+
+The dragon then rests its tiny head on the table before proudly standing up, spreading its beautiful wings and celebrating its little cooking adventure.
+
+Visual Style: Cinematic 3D animation, ultra-detailed textures, adorable fantasy characters, realistic facial expressions, smooth natural movements, soft daylight, magical pink particles, beautiful green countryside, shallow depth of field, and professional cinematic camera movements.
+
+Quality: 4K Ultra HD, highly detailed, realistic lighting, smooth animation, expressive characters, magical atmosphere, 24 FPS.
+```
+
+</details>
+
 <a id="x-2088043186677542968"></a>
 ### 21:9 anamorphic desert-planet sci-fi trailer
 
@@ -2978,6 +3462,61 @@ A 15-second cinematic sci-fi epic movie-trailer montage on a vast desert planet,
 6-9秒：手部特写，展示男孩子熟练地拼接乐高积木的细节，手指灵活地操作积木块，镜头跟随手部动作移动
 9-12秒：延时摄影效果继续展示组装过程，积木作品逐渐变得完整，男孩子的表情从专注到满意
 12-15秒：男孩子抬起头，露出满意的笑容，镜头拉远展示他已经完成的乐高作品。
+```
+
+</details>
+
+<a id="x-2121229090678313268"></a>
+### Golden-Hour Paris Streetwear Five-Scene Campaign
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121229090678313268&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2121229090678313268.jpg" width="260" alt="Golden-Hour Paris Streetwear Five-Scene Campaign" title="Golden-Hour Paris Streetwear Five-Scene Campaign"></a>
+
+[@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi/status/2121229090678313268) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121229090678313268&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A 15-second hyper-realistic cinematic fashion campaign video. European woman, fair glowing skin, sharp features, wavy blonde hair in sleek high ponytail, small dark rectangular sunglasses, pearl drop earring, oversized light blue black-red graphic streetwear jersey, sage green wide-leg trousers, black pointed-toe heels, babypink smooth leather hobo shoulder bag with gold dome studs hanging naturally on arm throughout all scenes.
+Scene 1 · 3 sec Full body wide shot. She stands alone on Paris cobblestone street corner, adjusting sunglasses with one hand, babypink bag hanging naturally on arm, warm golden hour light, real people and city
+chaos blurring around her, classic Haussmann buildings background.
+Scene 2 · 3 sec Full body shot. She strides boldly across Paris zebra crossing on Champs-Elysees, iced coffee cup in one hand, babypink bag with gold studs swinging on other arm, mouth slightly open as if singing,
+bold confident walk, cars and city blurring behind her.
+Scene 3 · 3 sec Full cinematic wide establishing shot. She is tiny in center of frame walking down grand Paris
+boulevard, Arc de Triomphe massive in background, real crowd of people around her, babypink bag clearly visible as burgundy detail on her arm.
+Scene 4 · 3 sec Medium shot. She stops on a sunlit Paris cobblestone street, spontaneous small carefree dance move, arms slightly out, babypink bag swinging naturally, street musician blurred in background, joyful open expression, warm golden light on face.
+Scene 5 · 3 sec Medium close-up. She stands inside Paris Metro carriage holding pole, slowly pushes sunglasses up with one finger, slight smirk, babypink bag with gold dome studs clearly visible on arm, moody
+warm metro overhead lighting, other passengers naturally blurred in background.
+Smooth seamless transitions between all 5 scenes. Overall mood: Candid chaotic Parisian city energy, luxury streetwear editorial, golden hour warmth, shot on Canon EOS R5 35mm f/1.4, Kodak Portra 400 film tone, natural film grain, handheld
+camera movement, real people in background every scene, hyper-realistic photography feel, no plastic skin, no robotic movement, no stiff poses, no AI artifacts.
+AVOID: cartoon, CGI, plastic skin, robotic movement, stiff poses, blurry face, overexposed, watermark, text overlay, logo, AI generated look, jerky motion, empty streets, studio background, fake crowd, extra fingers, deformed
+
+#aivideo #seedance2 #StreetStyle ☀️
+```
+
+</details>
+
+<a id="x-2130820388313571433"></a>
+### Wild Nature Three-Scene Landscape Timelapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130820388313571433&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2130820388313571433.jpg" width="260" alt="Wild Nature Three-Scene Landscape Timelapse" title="Wild Nature Three-Scene Landscape Timelapse"></a>
+
+[@Alyssa4aicreate](https://x.com/Alyssa4aicreate/status/2130820388313571433) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130820388313571433&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+16:9, 8 seconds. Nature-documentary-grade, photoreal landscape timelapse: real camera, natural light, no CG game look, no oversaturated dreamy rendering, no subtitles, no readable text. Wild Western landscapes, fast-motion timelapse, three scenes in hard cuts.
+
+0–3 s | Granite spires at dawn: jagged granite towers rise over a glacial valley, low cloud streams between the peaks, and pink light turns to gold on the rock faces.
+3–6 s | Black-sand coast aurora: green and violet aurora curtains dance over a dark volcanic beach, waves rush in and out, and chunks of ice glitter in the wet sand.
+6–8 s | Red mesa cloud shadows: cumulus races across a high desert plain, cloud shadows sweep over red rock mesas, and the sky deepens from amber to indigo as the first stars appear.
+
+Audio: wind over rock, surf and ice crackle, open desert air; no voiceover, no music.
+Avoid: CG look, cartoon, people, buildings, readable text, subtitles, watermarks.
+
+Inspired by AI art gallery
 ```
 
 </details>

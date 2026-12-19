@@ -176,6 +176,22 @@ Cinematic horror-action short film set at an outdoor music concert at night, ope
 
 </details>
 
+<a id="x-2056969972556222690"></a>
+### Olympic Platform Diver Full Mid-Air Sequence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2056969972556222690&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2056969972556222690.jpg" width="260" alt="Olympic Platform Diver Full Mid-Air Sequence" title="Olympic Platform Diver Full Mid-Air Sequence"></a>
+
+[@Ratul_AI](https://x.com/Ratul_AI/status/2056969972556222690) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2056969972556222690&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Female Olympic diver from platform takeoff to mid-air perfect dive into blue pool, full sequence action, colorful swimsuit, dynamic shot.
+```
+
+</details>
+
 <a id="x-2092285935056568787"></a>
 ### A mage freezes a storm and rewinds the forest
 
@@ -877,6 +893,48 @@ Premium AAA quality, photorealistic cinematic rendering, pure speed and freedom 
 
 </details>
 
+<a id="x-2133803394443665787"></a>
+### Blackout School Gym Kinetic Awakening Fight
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2133803394443665787&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2133803394443665787.jpg" width="260" alt="Blackout School Gym Kinetic Awakening Fight" title="Blackout School Gym Kinetic Awakening Fight"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2133803394443665787) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2133803394443665787&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a cinematic AAA supernatural martial-arts action scene in a dark Korean high-school gymnasium during an emergency blackout.
+
+CHARACTER: SO-YEON ("image_1") — preserve her exact face, identity, body and appearance throughout. Small-framed Korean woman, messy black hair, oversized black hoodie, black sweatpants and black Converse. Exactly one So-Yeon.
+
+SCENE: Five delinquent male classmates surround and bully her. One grabs her hoodie and shoves her against metal bleachers. She looks frightened and apologizes. Another punches her stomach.
+
+AWAKENING: Her nervous system involuntarily absorbs and redirects physical momentum. Her body automatically counters every attack with terrifying precision. She remains confused and frightened, never consciously controlling her power.
+
+COMBAT: Fast, continuous karate, taekwondo and pencak silat choreography. Fluid parries, wrist redirects, punches, elbows, sweeps, side kicks and spinning back kicks. She defeats all five attackers through instinctive movements without staged poses or pauses.
+
+IMPACT BLOOM VFX: Every decisive contact produces a brief white-hot flash with pale-blue edges, followed by physically grounded kinetic shockwaves. Dust rings erupt across the wooden floor, basketballs bounce, chairs scatter, papers fly, windows tremble and gym equipment rattles. No magical beams, fire, plasma or glowing aura.
+
+30-SECOND PROGRESSION:
+
+- 0–6s: Bullying, humiliation and first unexpected kinetic counter.
+- 6–15s: Her body automatically parries and strikes multiple attackers.
+- 15–21s: Rapid martial-arts combinations defeat the remaining attackers.
+- 21–26s: The leader launches a final attack. She absorbs the impact and unleashes a powerful spinning back kick.
+- 26–30s: Massive final Impact Bloom shakes the gym. The last attacker slides backward. Dust settles as So-Yeon stares at her trembling hands, terrified of her own power, then quietly walks toward the exit.
+
+CAMERA: Aggressive handheld pursuit, tight facial shots, low-angle tracking, whip-pans and realistic impact shake. Readable choreography with brief micro slow-motion only on decisive impacts.
+
+AUDIO: No music, subtitles or narration. Only Korean dialogue, breathing, footsteps, punches, metal rattling, wooden floor vibrations and environmental destruction.
+
+STRICT RULES: Photorealistic human actors, consistent identities, exactly five opponents, unarmed combat, realistic biomechanics, physically motivated VFX. No character duplication, CGI transformations, teleportation or fantasy effects.
+
+FINAL FEEL: A frightened schoolgirl discovers that her body has become an involuntary kinetic weapon. She is as terrified of her awakening as her attackers are.
+```
+
+</details>
+
 <a id="x-2090083594622435553"></a>
 ### A street girl transforms into a mech to fight a demon
 
@@ -897,6 +955,22 @@ The Transformation: She pulls off her headphones as radiant golden digital energ
 Action & Combat: The armored mecha hero activates powerful shoulder rocket thrusters, blasting off the ground into flight down a chaotic, smoke-filled urban street to battle the towering monsters with fiery energy blasts.
 
 Aesthetics: High-end blockbuster movie style, photorealistic textures, dramatic cinematic lighting, dynamic camera motion, and 8k resolution
+```
+
+</details>
+
+<a id="x-2125965504036982938"></a>
+### Rainy Temple Courtyard Slow-Motion Kick
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125965504036982938&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2125965504036982938.jpg" width="260" alt="Rainy Temple Courtyard Slow-Motion Kick" title="Rainy Temple Courtyard Slow-Motion Kick"></a>
+
+[@AyeshaEvie](https://x.com/AyeshaEvie/status/2125965504036982938) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125965504036982938&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Cinematic slow-motion martial arts action shot set in pouring rain outside a traditional East Asian temple courtyard with dark stone steps and curved tiled eaves. A muscular young man with styled brown hair, glasses, a gold necklace, and an unbuttoned black suit jacket with rolled sleeves (no shirt) and black pants leaps horizontally into a mid-air side kick, sending a burst of mist and water droplets flying. He lands hard in a wide, low combat stance, holding a sleek metal blade back in his right hand with his left arm extended forward as a massive explosion of water spray, mist, and small debris erupts beside him. Cool moody lighting, dramatic rain streaks, water dripping from his jacket and arm, high-speed action cinematography, shallow depth of field, fading to black at the end.
 ```
 
 </details>
@@ -1247,6 +1321,38 @@ A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy gr
 [00:11-00:15] 镜头3：惊悚回马枪（The Punchline）。 动作：已经走到门口的主角似乎感觉到了不对劲，猛地回头看向镜子。 结果：镜子此时已经完全恢复正常，空空荡荡，只照出对面的墙壁。主角一脸茫然且后怕，对着房间里环视了一下，露出惊悚的表情。画面在主角的懵逼脸中定格（恐怖片效果）。
 
 原版提示词见原帖👇
+```
+
+</details>
+
+<a id="x-2131307618748526700"></a>
+### Christmas Ski Resort Lift and Sled Chase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131307618748526700&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2131307618748526700.jpg" width="260" alt="Christmas Ski Resort Lift and Sled Chase" title="Christmas Ski Resort Lift and Sled Chase"></a>
+
+[@Hassanlaurent](https://x.com/Hassanlaurent/status/2131307618748526700) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131307618748526700&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a hyper-realistic, cinematic Christmas adventure action short film set in a magical snowy mountain resort at night. The entire environment is decorated with glowing Christmas lights, giant Christmas trees, festive cabins, snow-covered rooftops, and beautiful winter scenery.
+
+**Scene 1 (0–4s):** A young woman wearing a cream winter jacket and black pants runs through a crowded Christmas ski resort. Behind her, a large group of people dressed in festive winter outfits chase her. She looks back with a surprised expression. Cinematic tracking camera, realistic running movements.
+
+**Scene 2 (4–8s):** She desperately grabs the metal frame of a moving ski lift chair and hangs underneath it while it travels above the snowy resort. Another man grabs on behind her. A dramatic aerial camera captures the dangerous and funny situation.
+
+**Scene 3 (8–12s):** The woman swings beneath the ski lift, passing above beautifully decorated wooden Christmas cabins. Snow-covered mountains and warm golden lights create a magical cinematic atmosphere.
+
+**Scene 4 (12–16s):** She loses her grip and slides down a snow-covered rooftop, landing on a festive wooden terrace. People rush after her as she struggles to escape.
+
+**Scene 5 (16–20s):** She spots a bright red snow sled near a giant Christmas tree, jumps onto it, and quickly pushes herself forward. A man tries to follow her.
+
+**Scene 6 (20–25s):** She races downhill on the red sled through a beautiful Christmas village. The camera follows closely from behind, capturing flying snow, glowing Christmas trees, decorated cabins, and a spectacular festive landscape.
+
+**Final Shot:** A wide cinematic aerial shot reveals the woman sledding toward a giant illuminated Christmas tree in the middle of a magical snowy resort.
+
+**Visual Style:** Ultra-realistic Hollywood action comedy, photorealistic characters, natural body movements, dynamic camera angles, smooth tracking shots, realistic snow physics, cinematic lighting, detailed winter clothing, warm Christmas lights contrasting with cool blue nighttime snow, 4K quality, seamless scene transitions, 16:9 widescreen cinematic composition.
 ```
 
 </details>

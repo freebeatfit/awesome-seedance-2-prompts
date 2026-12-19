@@ -624,6 +624,146 @@ FINAL FEELING: A fun, effortlessly romantic road-trip memory. Two people in love
 
 </details>
 
+<a id="x-2131685642929356895"></a>
+### Emotional Airport Farewell K-Drama Scene
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131685642929356895&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2131685642929356895.jpg" width="260" alt="Emotional Airport Farewell K-Drama Scene" title="Emotional Airport Farewell K-Drama Scene"></a>
+
+[@aniyaintel](https://x.com/aniyaintel/status/2131685642929356895) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131685642929356895&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a strictly ultra-photorealistic emotional live-action drama featuring a beautiful young Korean woman who unexpectedly discovers that her boyfriend is leaving the country without telling her. Focus on heartbreak, realistic human emotions, subtle facial expressions, natural crying, and cinematic storytelling. No exaggerated acting or artificial expressions.
+
+MAIN CHARACTER
+
+A naturally beautiful Korean woman in her early 20s, long straight black hair with soft bangs, expressive dark brown eyes, realistic skin texture, minimal makeup, wearing a fitted white sweater, light-blue jeans, and white sneakers.
+
+Maintain identical facial identity, hairstyle, clothing, body proportions, and accessories throughout the entire sequence.
+
+OTHER CHARACTERS
+
+Boyfriend: A handsome Korean man in his mid-20s, short black hair, wearing a dark navy jacket, white T-shirt, black trousers, and sneakers. Carrying a travel suitcase.
+
+Location: A modern international airport during the evening, with large glass windows, departure screens, travelers, luggage carts, bright terminal lighting, and aircraft visible outside.
+
+SCENE — THE LAST GOODBYE
+
+0–5 SECONDS
+
+The young woman walks quickly through the airport carrying a small handbag. She looks around anxiously, searching for someone.
+
+She suddenly notices her boyfriend standing near the departure gates with a suitcase.
+
+She smiles slightly and starts walking toward him.
+
+But then she notices his passport and boarding pass in his hand.
+
+Her smile slowly disappears.
+
+5–10 SECONDS
+
+The camera follows her as she approaches him.
+
+She notices that he is looking toward the departure gate rather than toward her.
+
+She quietly asks:
+
+"Where are you going?"
+
+He turns around and freezes.
+
+His expression immediately changes.
+
+He struggles to make eye contact.
+
+She looks at his suitcase, then back at his face.
+
+10–16 SECONDS
+
+A realistic close-up captures her eyes filling with tears.
+
+She takes a shaky breath.
+
+"You're leaving... without telling me?"
+
+He lowers his eyes and remains silent.
+
+She gives a small, disbelieving laugh as tears begin rolling down her cheeks.
+
+He quietly responds:
+
+"I'm sorry. I didn't know how to tell you."
+
+16–22 SECONDS
+
+She steps closer, her lips trembling.
+
+She looks directly into his eyes.
+
+"After everything... this is how you say goodbye?"
+
+He tries to hold her hand.
+
+She slowly pulls it away.
+
+Her voice breaks as she says:
+
+"I waited for you every single day."
+
+The airport announcements continue naturally in the background.
+
+22–27 SECONDS
+
+He looks devastated and tries to explain.
+
+She wipes her tears with the back of her hand.
+
+For a brief moment, they simply stare at each other.
+
+She whispers:
+
+"Just promise me you'll remember me."
+
+He struggles to speak, but no words come out.
+
+27–30 SECONDS
+
+The boarding announcement sounds.
+
+He slowly picks up his suitcase and walks toward the departure gate.
+
+She remains standing still, crying quietly.
+
+He turns around one final time.
+
+Their eyes meet across the terminal.
+
+She forces a tiny smile through her tears.
+
+The camera holds on her emotional face as he disappears into the boarding area.
+
+End with her standing alone in the busy airport.
+
+CAMERA & VISUAL STYLE
+
+- Ultra-realistic Hollywood-quality live-action cinematography.
+- Natural handheld camera movements.
+- Emotional close-ups capturing subtle facial expressions.
+- Realistic tears, trembling lips, eye movements, and breathing.
+- Soft cinematic airport lighting and realistic reflections.
+- Natural background crowd movement.
+- Shallow depth of field during emotional moments.
+- Authentic Korean dialogue with accurate lip synchronization.
+- Natural ambient airport sounds and boarding announcements.
+- No subtitles, no text overlays, no background music overpowering dialogue.
+- No cuts that disrupt emotional continuity.
+```
+
+</details>
+
 <a id="x-2125519396420432258"></a>
 ### Fifteen-second rapid-fire sports commercial montage
 
@@ -1136,6 +1276,67 @@ Maintain exactly the same woman's face, hairstyle, clothing, and backpack throug
 
 </details>
 
+<a id="x-2080117119694602738"></a>
+### High-Energy Puffer Jacket Studio Fashion Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080117119694602738&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2080117119694602738.jpg" width="260" alt="High-Energy Puffer Jacket Studio Fashion Commercial" title="High-Energy Puffer Jacket Studio Fashion Commercial"></a>
+
+[@sophiaparkerr_](https://x.com/sophiaparkerr_/status/2080117119694602738) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080117119694602738&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 15-second high energy luxury fashion commercial  featuring a stylish young woman wearing a white, black, and red color block FILA puffer jacket with a high stand collar, front zipper, quilted padding, and iconic chest logo. Film inside a premium fashion studio with a clean white seamless backdrop, professional softbox lighting, dramatic rim lights, and subtle haze for cinematic depth.
+
+Shot on ARRI Alexa 35, Cooke Anamorphic lenses, ultra-realistic 4K HDR, 120fps slow motion for selected moments, crisp editorial color grading, shallow depth of field, premium sportswear campaign aesthetic.
+
+Sequence
+
+0–2 sec
+Rapid macro cuts of the jacket:
+
+ Close-up of the FILA logo
+ Zipper being pulled up
+ Puffy quilted texture
+ Sleeve color blocking
+ Light gliding across the fabric
+
+2–5 sec
+The model throws the jacket onto her shoulders in one fluid motion, then quickly zips it up. Fast dolly push-in with dynamic lighting transitions.
+
+5–8 sec
+Confident runway walk toward the camera. Quick alternating shots:
+
+ Full-body tracking shot
+ Low-angle hero shot
+ Side profile
+ Close-up of the jacket moving naturally
+
+8–12 sec
+Quick fashion poses:
+
+ Adjusting the collar
+ Hands in pockets
+ Looking over the shoulder
+ Half spin
+ Slow-motion hair movement
+ Camera circles around the model
+
+12–15 sec
+Hero ending. The model stops in the center of the studio, confidently facing the camera. Slow push-in as the jacket fills the frame. End with a clean luxury brand reveal and space for the FILA logo.
+
+Style
+
+Luxury sportswear campaign, modern streetwear fashion, premium studio production, Vogue editorial, energetic editing, fast-paced cuts every 0.5–1 second, cinematic lighting, ultra-realistic fabric texture, dramatic highlights, smooth gimbal movement, subtle handheld energy, premium commercial quality, stylish, youthful, confident, visually striking.
+
+Audio
+
+Modern upbeat electronic instrumental with cinematic bass and rhythmic beats. No voiceover. No dialogue. No ambient sounds. No subtitles. Music synchronized with every fast cut for maximum impact.
+```
+
+</details>
+
 <a id="x-2127273617645789496"></a>
 ### Post-Apocalyptic Rainy Street Mech Suit-Up
 
@@ -1347,6 +1548,44 @@ Scene 2 (2.5–5s): A yellow-green tourist tram passes behind her. She waves exc
 Scene 3 (5–7.5s): With the turquoise ocean behind her, she makes a tiny finger heart, then giggles shyly as the camera approaches.
 
 Scene 4 (7.5–10s): She playfully reaches for the camera, laughs, and ends with a cute smile while pointing at the ocean.
+```
+
+</details>
+
+<a id="x-2124736942377972169"></a>
+### Golden Hour Park Wedding Portrait Film
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124736942377972169&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2124736942377972169.jpg" width="260" alt="Golden Hour Park Wedding Portrait Film" title="Golden Hour Park Wedding Portrait Film"></a>
+
+[@ZaraIrahh](https://x.com/ZaraIrahh/status/2124736942377972169) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124736942377972169&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+SEEDANCE 2.5 — 30 seconds, 16:9.
+
+<<image1 = woman; <<image2 = man. Lock and preserve both characters' facial identities, hairstyles, ages, skin tones, and body proportions.
+
+A lush, tree-filled park near sunset, with green grass, large tree trunks, and golden sunlight filtering through the leaves. Long shadows, warm color tones, and a softly blurred background.
+
+The woman wears a white satin off-shoulder wedding gown, featuring a lace-up corset back, a voluminous skirt, and a long train. The man wears a black suit, white shirt, black bow tie, and black shoes.
+
+00–07 seconds:
+Full shot from behind the woman. The camera slowly follows her as she walks across the grass, then slightly turns her head to the side. The wedding dress train sweeps across the ground with realistic fabric weight and movement. The golden evening light illuminates her hair and the folds of the satin dress.
+
+07–15 seconds:
+Cut to a wide shot. The man is on the right, leaning against a tree with one knee bent. The woman approaches from the left, leaning slightly toward him, with her dress flowing behind her. They smile at each other, move closer, and share a brief kiss. The man then straightens up, no longer leaning against the tree.
+
+15–22 seconds:
+Cut to a wide shot filmed through softly blurred foreground leaves. They stand together on the grass near the tree. The man stands behind the woman, wrapping both arms around her waist. The woman places her hands over his and turns her head with a smile. The leaves move gently, naturally framing the couple.
+
+22–30 seconds:
+Cut to a medium close-up. The woman turns to face the man. The man supports her waist and back as she gently leans backward. The woman places her palm against the side of his head. They share a soft, romantic kiss with their eyes closed. Hold this pose until the end, keeping all movements natural and realistic.
+
+Audio: No music, dialogue, or narration. Only gentle wind, rustling leaves, distant birds, footsteps on grass, the subtle rustling of satin fabric, and soft breathing. Maintain continuous ambient sound across all shots.
+
+Maintain consistent character identities, hands, wedding dress details, and lighting throughout the entire video. No subtitles or watermarks.
 ```
 
 </details>
@@ -2129,6 +2368,22 @@ A highly realistic 12-second vertical UGC-style commercial filmed on a smartphon
 
 </details>
 
+<a id="x-2095038505046978886"></a>
+### Jeweled Spider Brooch Transforming Into Necklace
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095038505046978886&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2095038505046978886.jpg" width="260" alt="Jeweled Spider Brooch Transforming Into Necklace" title="Jeweled Spider Brooch Transforming Into Necklace"></a>
+
+[@juliaevee](https://x.com/juliaevee/status/2095038505046978886) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095038505046978886&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Hyper-realistic cinematic video of a woman wearing a strapless royal blue dress. A large, ornate gold spider brooch—encrusted with emerald green and sapphire blue enamel and dazzling diamonds—begins crawling up her hand, wrist, and across her chest. As she watches it with an anxious, startled expression, the spider transforms dynamically: its legs spread out into an elaborate, multi-tiered bib necklace of vibrant blue, purple, and green gemstones with a giant central sapphire. Her expression shifts from fear to awe and delight as she smiles at the stunning luxury necklace. Soft studio lighting, high contrast, smooth motion, 8k resolution.
+```
+
+</details>
+
 <a id="x-2103788406392213575"></a>
 ### A mugshot-style fashion editorial
 
@@ -2254,6 +2509,27 @@ Creare 10-second ultra-realistic Douyin-style makeup transformation of the same 
 
 </details>
 
+<a id="x-2128748328028713215"></a>
+### Luxury Menswear Studio and Night Street Ad
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128748328028713215&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2128748328028713215.jpg" width="260" alt="Luxury Menswear Studio and Night Street Ad" title="Luxury Menswear Studio and Night Street Ad"></a>
+
+[@Creator_arti11](https://x.com/Creator_arti11/status/2128748328028713215) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128748328028713215&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Short Video Prompt:
+
+A handsome young male fashion model wearing a premium black outfit, walking confidently in a cinematic dark studio, followed by stylish poses on a modern city street at night. Transition into warm indoor close-up shots showing his facial expressions and outfit details. Ultra-realistic face, natural movements, luxury fashion commercial, cinematic lighting, professional camera angles, 4K quality. Add text: “Discover Your Style. Wear Your Confidence.”
+
+#madewithmanto
+#mantobydashverse
+```
+
+</details>
+
 <a id="x-2091392675912221176"></a>
 ### Air-fried chicken and fries in one basket
 
@@ -2369,6 +2645,34 @@ Maintain consistent facial identity, hairstyle, body proportions, and clothing t
 
 </details>
 
+<a id="x-2121619116687593667"></a>
+### Luminous Blue Butterfly Couture Campaign
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121619116687593667&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2121619116687593667.jpg" width="260" alt="Luminous Blue Butterfly Couture Campaign" title="Luminous Blue Butterfly Couture Campaign"></a>
+
+[@TaliaAariz](https://x.com/TaliaAariz/status/2121619116687593667) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121619116687593667&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a luxurious, cinematic fantasy fashion campaign inspired by an ethereal blue butterfly collection. A beautiful female model with long flowing hair walks gracefully through a futuristic midnight-blue runway, wearing an elegant translucent silver-blue couture gown decorated with delicate floral embroidery, sparkling crystals, and butterfly-inspired details.
+
+Cut to an extreme macro close-up of her neckline, revealing a delicate blue butterfly pendant resting against her skin. A breathtaking luminous blue butterfly lands on an intricately designed luxury silver handbag with quilted butterfly-wing textures and sparkling blue gemstones.
+
+The scene transitions into a magical enchanted forest at night. The model stands in the center of a circular field of glowing blue butterflies. Thousands of tiny luminous butterflies swirl around her, forming a giant spiraling vortex of sparkling blue light. The butterflies rise dramatically into the sky like a magical waterfall, surrounding her in an extraordinary fantasy spectacle.
+
+Show cinematic macro shots of glowing blue butterfly jewelry attached to an ancient tree, followed by an overhead shot of the model surrounded by hundreds of floating luminous butterflies. Capture elegant details of her flowing sheer gown, delicate footsteps, and a close-up of her hand holding the sculptural butterfly handbag.
+
+End with an aerial cinematic shot as glowing butterflies fill the enchanted forest and illuminate the night.
+
+Visual style: Ultra-realistic luxury fashion commercial, high-end editorial cinematography, magical realism, deep midnight-blue color palette, silver highlights, luminous cyan butterflies, sophisticated couture styling, ARRI Alexa 65, 85mm macro lens, smooth slow motion, dramatic lighting, volumetric light, shallow depth of field, intricate textures, photorealistic 4K, seamless cinematic transitions, premium luxury brand advertising aesthetic.
+
+#Flova_ai #CCPJAPAN
+```
+
+</details>
+
 <a id="x-2091393149805756450"></a>
 ### A serum ad on a dark mirror surface
 
@@ -2415,6 +2719,22 @@ Create a realistic 10-second vertical beauty product video showing hands opening
 
 ```text
 A cinematic 3D product commercial for a luxury fragrance set against a sun-drenched Mediterranean coastal cliff overlooking vibrant turquoise water, hyper-realistic, 8k resolution, photorealistic lighting, ray-traced glass reflections, shot on 35mm anamorphic lens, 60fps smooth action: Extreme macro shot starting on the thick clear glass base of a square fragrance bottle with light refracting across stone, smooth tilt-up to reveal the pale green liquid inside, the silver metallic Medusa seal centered on the front, and the silver engraved cap. Small white jasmine blossoms and olive leaves frame the bottle on a rugged stone ledge. Dynamic cut to a close-up of green olives hanging from lush branches with glowing sunbeams piercing through against a deep blue sky. Rapid transition showing the silver bottle cap smoothly popping off into the sky, revealing the nozzle, followed by an ultra-macro shot of the nozzle spraying a fine mist of fragrance in slow motion as sunlight catches the microscopic droplets. Fast forward-zooming whip shot moving through a breezy Mediterranean olive grove, emerging out onto a high cliff ledge where the perfume sits above a shimmering ocean cove. A crystal-clear glass sphere expands and engulfs the scene with glowing green olive leaves swirling through the air around it. Final centered hero shot of the fragrance bottle sitting proudly on the sunlit stone ledge, subtle water reflections beneath it, olive branches framing the top, bright lens flare streaming from above, hyper-detailed commercial aesthetic.
+```
+
+</details>
+
+<a id="x-2064221412420948212"></a>
+### São Paulo Rooftop Night Stunt Jump UGC
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2064221412420948212&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2064221412420948212.jpg" width="260" alt="São Paulo Rooftop Night Stunt Jump UGC" title="São Paulo Rooftop Night Stunt Jump UGC"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2064221412420948212) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2064221412420948212&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+@ Img use attached photo as the main character, preserve exact face and identity throughout. Vertical 9:16 raw smartphone UGC footage, handheld, no stabilization, nighttime in São Paulo, Brazil, dense high-rise skyline with hundreds of lit apartment windows, blinking red tower lights, deep navy-black sky. Rooftop helipad 25 floors high with olive-green surface, white H and yellow circle. Main character stands near the edge while 3–4 male friends cheer and film on phones. He suddenly jumps from the rooftop and enters a fast freefall, camera tracking from above as building facades blur past and the street rushes closer. Aerial view looking straight down reveals a giant rectangular elastic stunt pad on the street surrounded by bright blue and rainbow LED lights; he falls directly toward its center. Massive impact: the elastic surface stretches dramatically downward, LEDs flare, camera shakes, then launches him explosively back upward. Tracking shot follows him soaring alongside the building past floor after floor of lit windows, face visible, exhilarated expression, arms spread, clothes and hair whipping in the wind. He reaches rooftop height and silhouettes briefly against the night sky before landing back on the helipad. Friends rush toward him celebrating, jumping, shouting, filming on phones, ending in a chaotic group hug full of genuine excitement and laughter. Style: authentic viral thrill-seeking UGC, realistic physics, low-light sensor grain, handheld shake in every shot, natural motion blur, dangerous spontaneous energy, no color grading, no filters, no cinematic look, no VFX, no slow motion, no AI faces, no unrealistic physics.
 ```
 
 </details>
@@ -2525,6 +2845,52 @@ She gets up, waves toward the camcorder and walks away down the lane. The camera
 Audio: Summer insects, birds, footsteps, distant scooters, children playing football, wind through leaves, casual conversation and natural neighborhood ambience. No music.
 
 Goal: Feel like an ordinary summer afternoon accidentally captured by a friend on an early-2000s camcorder — spontaneous, imperfect, warm, nostalgic and genuinely real.
+```
+
+</details>
+
+<a id="x-2130151487766761898"></a>
+### Midnight Tokyo MiniDV Street Influencer Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130151487766761898&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2130151487766761898.jpg" width="260" alt="Midnight Tokyo MiniDV Street Influencer Vlog" title="Midnight Tokyo MiniDV Street Influencer Vlog"></a>
+
+[@hey_am_cherry](https://x.com/hey_am_cherry/status/2130151487766761898) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130151487766761898&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a highly realistic 30-second cinematic late-night Tokyo street vlog featuring a gorgeous adult European brunette lifestyle influencer in her mid-20s. She has long glossy dark-brown hair in a loose high ponytail, beautiful expressive eyes, glowing natural skin, soft-glam makeup and an athletic feminine figure. She wears a stylish oversized cream jacket, fitted white top, dark denim mini skirt, black ankle boots and carries a small shoulder bag.
+
+CAMERA & VISUAL STYLE: Handheld 16mm MiniDV camcorder aesthetic, natural camera shake, imperfect framing, occasional optical zooms, slight motion blur, autofocus delays, subtle vintage tape grain and authentic neon street lighting. Mix arm-length selfie footage, spontaneous environmental shots and fixed external angles with natural jump cuts. Never show the camera or its setup.
+
+SETTING: A quiet Tokyo neighborhood around midnight. Colorful Japanese convenience store, glowing vending machines, narrow neon-lit streets, small ramen shop, Japanese signboards and a pedestrian crossing. Realistic Japanese city atmosphere with very few pedestrians.
+
+SCENE SEQUENCE:
+
+0–3s: Walking selfie on a Tokyo sidewalk, smiling at the lens: "Okay, I seriously needed a little midnight adventure!"
+
+3–6s: Turns the camera toward the glowing convenience store entrance: "And obviously... I found my favorite place."
+
+6–9s: Inside the convenience store, browsing colorful drinks and snacks: "Why does everything here look so cute?"
+
+9–12s: Holds up a colorful Japanese drink, looks at the camera: "I have absolutely no idea what this tastes like."
+
+12–15s: Outside, takes her first sip and reacts with a surprised smile: "Wait... that's actually really good!"
+
+15–18s: Walking selfie past glowing vending machines: "Tokyo at night just hits differently."
+
+18–21s: Stops outside a small ramen shop, showing the steaming ramen bowl: "Okay, this smells incredible."
+
+21–24s: Tastes the ramen, closes her eyes briefly and smiles: "Oh my god, this is exactly what I needed."
+
+24–27s: Walking beneath neon signs, laughing naturally: "I said a quick walk... three hours ago!"
+
+27–30s: Turns toward the camera, waves goodbye while walking down the illuminated street: "Alright, see you on my next adventure. Bye!"
+
+CONTINUITY: Maintain identical facial features, hairstyle, outfit, body proportions and appearance across every scene. Preserve consistent Tokyo surroundings, believable interactions with objects, realistic walking movements, natural lip synchronization and authentic facial reactions.
+
+FINAL QUALITY: Photorealistic candid Instagram travel influencer vlog, spontaneous personality, authentic Japanese midnight atmosphere, natural dialogue delivery, realistic ambient city sounds, professional visual continuity and genuine vintage MiniDV texture. Avoid glossy commercial aesthetics, artificial poses, excessive cinematic effects and slideshow-like transitions.
 ```
 
 </details>
@@ -3202,6 +3568,41 @@ Overall mood: Decent, confident, youthful, elegant, productive college morning. 
 
 </details>
 
+<a id="x-2124722927023378763"></a>
+### Golden Autumn Street Fashion Model Showcase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124722927023378763&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2124722927023378763.jpg" width="260" alt="Golden Autumn Street Fashion Model Showcase" title="Golden Autumn Street Fashion Model Showcase"></a>
+
+[@Hassanlaurent](https://x.com/Hassanlaurent/status/2124722927023378763) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124722927023378763&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a realistic, high-quality cinematic fashion model video in vertical 9:16 format.
+A beautiful young Asian woman with long dark brown hair stands on an elegant city sidewalk surrounded by golden autumn trees. She wears a stylish beige blazer, light purple top, black tailored trousers, and elegant beige heels.
+She confidently poses like a professional fashion model, slowly walking toward the camera, smiling naturally, waving her hand, turning gracefully to show her outfit, and playfully moving her hair. Then the camera smoothly moves closer for beautiful fashion close-ups as she smiles and poses with her hands on her waist.
+Beautiful golden-hour sunlight, falling autumn leaves, luxury fashion commercial aesthetic, realistic skin texture, natural body movements, smooth cinematic camera motion, sharp details, professional photography, consistent face and outfit.
+```
+
+</details>
+
+<a id="x-2132952589603860800"></a>
+### Snowy Railroad Crossing Tractor Rescue
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132952589603860800&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2132952589603860800.jpg" width="260" alt="Snowy Railroad Crossing Tractor Rescue" title="Snowy Railroad Crossing Tractor Rescue"></a>
+
+[@axnatuh](https://x.com/axnatuh/status/2132952589603860800) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132952589603860800&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Vertical 9:16 high fixed camera above a snowy rural railroad crossing on an overcast winter day, 11 seconds. A beige pickup truck with steam pouring from the hood is stalled on the crossing towing a metal horse trailer, a brown horse looks out of the trailer window. Crossing lights flash red. A freight train with bright headlights approaches from far down the straight track. A red farm tractor with a front loader drives in from the left and pushes the trailer and truck off the rails to the right. Seconds later the red locomotive and a long line of cars thunder through the crossing toward the camera. Light snow falling, realistic physics, documentary feel
+```
+
+</details>
+
 <a id="x-2089169790237814791"></a>
 ### 4D cinema screen dragon fire bursting into crowd
 
@@ -3319,6 +3720,27 @@ Generated video: premium UGC-style bitbyte ad showing a young professional takin
 
 </details>
 
+<a id="x-2116387165341110470"></a>
+### Underground Garage Motorsport Perfume Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116387165341110470&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2116387165341110470.jpg" width="260" alt="Underground Garage Motorsport Perfume Commercial" title="Underground Garage Motorsport Perfume Commercial"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2116387165341110470) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116387165341110470&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create an ultra-realistic, cinematic luxury motorsport fashion commercial featuring a beautiful young woman wearing a premium white, black, and red racing suit with professional racing boots and gloves. She confidently walks through a dramatic underground racing garage surrounded by powerful black sports cars, atmospheric smoke, and glowing red LED lights.
+Begin with a cinematic wide shot as she walks confidently toward the camera, holding a racing helmet. Show dramatic close-ups of her racing outfit, embroidered logos, helmet details, and confident facial expression.
+Include a premium red-and-black luxury perfume bottle displayed in a dramatic close-up, surrounded by subtle smoke, reflections, and cinematic lighting.
+Use smooth camera movements, slow-motion walking shots, dynamic close-ups, realistic fabric textures, glossy reflections, dramatic shadows, and professional commercial cinematography.
+Visual Style: Photorealistic, luxury motorsport aesthetic, bold red lighting, 8K details, HDR, shallow depth of field, cinematic atmosphere, vertical 9:16 composition.
+Important: Maintain consistent character identity, outfit design, product appearance, and realistic proportions throughout the video.
+```
+
+</details>
+
 <a id="x-2124834716192747660"></a>
 ### Miniature Two-Story Luxury Mansion DIY Timelapse
 
@@ -3331,6 +3753,30 @@ Generated video: premium UGC-style bitbyte ad showing a young professional takin
 
 ```text
 Watch a stunning miniature two-story luxury mansion come to life through realistic DIY construction, satisfying building timelapses, creative craftsmanship, and cinematic architectural details.
+```
+
+</details>
+
+<a id="x-2130518312232931400"></a>
+### Futuristic Dark Showroom Leather Backpack Ad
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130518312232931400&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2130518312232931400.jpg" width="260" alt="Futuristic Dark Showroom Leather Backpack Ad" title="Futuristic Dark Showroom Leather Backpack Ad"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2130518312232931400) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130518312232931400&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a cinematic luxury fashion commercial featuring a premium burgundy leather backpack with black front pockets and elegant silver zippers. Set the scene inside a futuristic dark luxury showroom with subtle burgundy LED lighting.
+
+Start with a black-gloved hand holding a sleek remote control, revealing the backpack on a large illuminated display. Slowly zoom in to showcase the premium leather texture, metallic logo, detailed stitching, smooth zippers, and spacious interior compartments.
+
+Transition to a stylish model wearing a black futuristic outfit and helmet, carrying the backpack confidently. Use dramatic camera movements, smooth cinematic transitions, luxury product close-ups, realistic reflections, and premium commercial lighting.
+
+End with a stunning hero shot of the backpack and elegant text: "OWN YOUR STYLE".
+
+Ultra-realistic 3D product advertising, 4K quality, luxury brand aesthetic, cinematic atmosphere, sophisticated color grading.
 ```
 
 </details>
@@ -3431,6 +3877,24 @@ Lip Sync: "Yeah, worth staying up for. Night."
 
 </details>
 
+<a id="x-2121808985217266135"></a>
+### Crocodile Leather Luxury Handbag Trio Showcase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121808985217266135&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2121808985217266135.jpg" width="260" alt="Crocodile Leather Luxury Handbag Trio Showcase" title="Crocodile Leather Luxury Handbag Trio Showcase"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2121808985217266135) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121808985217266135&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a high-end luxury handbag commercial for a premium fashion brand. A sophisticated female model with slicked-back dark hair wears an elegant dark burgundy leather outfit, showcasing a collection of crocodile-textured leather handbags in burgundy, ivory, and black. 
+Start with an extreme close-up of the model holding a glossy burgundy handbag, highlighting its crocodile texture, golden hardware, and intricate stitching. Transition into elegant full-body fashion poses against a clean minimalist white studio background. Show artistic product shots of handbags displayed on marble surfaces with soft atmospheric smoke, delicate gold chain details, and dramatic close-ups. Finish with a premium collection showcase featuring all three handbag colors.
+Ultra-realistic luxury fashion photography, cinematic studio lighting, editorial Vogue aesthetic, sophisticated composition, smooth camera movements, realistic leather textures, premium commercial production, 4K, vertical 9:16. No extra text, no watermark.
+```
+
+</details>
+
 <a id="x-2081218658618188267"></a>
 ### Retro VHS-style treadmill cardio vlog in an indoor gym
 
@@ -3496,6 +3960,38 @@ POV 第一人称视角，由 CHASE 自己拍摄。她偶尔手持拍摄，偶尔
 
 ```text
 Create a cinematic luxury perfume commercial featuring a sophisticated black ribbed glass perfume bottle with elegant gold detailing. Begin with a dramatic splash of crystal-clear water surrounding the bottle, followed by swirling atmospheric smoke. Show an extreme macro close-up highlighting the bottle's glossy ribbed texture, gold accents, and delicate water droplets. Transition into a warm luxury interior with soft golden lighting, then create a spectacular golden liquid splash rising around the bottle in slow motion. Finish with the perfume bottle standing elegantly against a warm champagne-gold background. Ultra-realistic product photography, premium fragrance advertisement, dramatic lighting, fluid motion, 4K cinematic quality, refined luxury aesthetic. Keep the bottle design consistent throughout.
+```
+
+</details>
+
+<a id="x-2130848341428998239"></a>
+### Japanese Classroom Surprise Baseball Comedy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130848341428998239&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2130848341428998239.jpg" width="260" alt="Japanese Classroom Surprise Baseball Comedy" title="Japanese Classroom Surprise Baseball Comedy"></a>
+
+[@AizaAi12](https://x.com/AizaAi12/status/2130848341428998239) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130848341428998239&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a realistic, cinematic school-life video set in a beautiful Japanese-style classroom during daylight.
+ A young female student with long dark hair sits at her desk near a large classroom window, quietly studying and writing in her notebook.
+
+ Show a close-up of her hand writing with a pencil while she concentrates deeply on her studies.
+
+A female teacher wearing a formal black outfit walks into the classroom and stands confidently near the blackboard.
+
+Show the exterior of a modern school building under a clear blue sky.
+
+Suddenly, a baseball flies rapidly toward a female student's face, creating a funny and unexpected surprised reaction.
+
+Show a playful classroom moment where students react with surprise and excitement while the teacher watches
+ End with a peaceful cinematic shot of the girl sitting at her desk, writing in her notebook near the window.
+
+Visual Style: Ultra-realistic cinematic photography, natural facial expressions, authentic school atmosphere, soft daylight, detailed classroom environment, smooth camera movements, realistic physics, shallow depth of field, 4K UHD, 16:9 aspect ratio.
+
+Important: Maintain consistent characters, realistic body movements, natural expressions, and smooth transitions between scenes.
 ```
 
 </details>
@@ -4383,6 +4879,22 @@ Seedance 2.0 Mini｜《三十年阳寿》
 十五、Negative Prompt
 
 blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, watermark, text, error; deformed, mutated, bad anatomy, poorly drawn hands, bad composition, out of frame, disfigured; inconsistent character, changing clothes, face morphing, background shift, glitching cuts, disappearing props
+```
+
+</details>
+
+<a id="x-2132605451040891241"></a>
+### Airport Baggage Claim Suitcase Stowaway Footage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132605451040891241&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2132605451040891241.jpg" width="260" alt="Airport Baggage Claim Suitcase Stowaway Footage" title="Airport Baggage Claim Suitcase Stowaway Footage"></a>
+
+[@TheMidCrown](https://x.com/TheMidCrown/status/2132605451040891241) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132605451040891241&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Vertical 9:16 handheld phone footage, 24 seconds, busy airport baggage claim with a curved black conveyor belt, bright ceiling lights and departure screens overhead, travelers crowded along the belt with their phones up. A heavy black hard-shell suitcase slides down the belt, and two police officers in dark uniforms lift it off and carry it onto the floor. More officers gather around as they set it down, unzip it and open the lid. A man in muddy olive coveralls and boots is curled up inside, his boots pointing up and his hands over his face. The crowd forms a half circle, filming. The man slowly sits up, climbs out of the suitcase, stands up straight and tilts his head back, staring at the ceiling with his arms hanging, while four officers stand around him. Then he suddenly lunges at an officer and they grapple next to the open suitcase. The camera whips away in a fast blur across the hall and ends on a person in a dark blue jacket running across the polished floor. Natural camera shake, realistic physics, bystander documentary feel, loud airport ambience, crowd murmur and shouting
 ```
 
 </details>
@@ -5837,6 +6349,60 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 
 </details>
 
+<a id="x-2125852522367823926"></a>
+### Red Hooded Dress and Floating Gold Spheres
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125852522367823926&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2125852522367823926.jpg" width="260" alt="Red Hooded Dress and Floating Gold Spheres" title="Red Hooded Dress and Floating Gold Spheres"></a>
+
+[@CodesWithAli](https://x.com/CodesWithAli/status/2125852522367823926) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125852522367823926&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a 15-second ultra-realistic cinematic fashion film.
+
+A beautiful young woman wearing an elegant flowing deep-red hooded dress walks slowly through a luxurious modern architectural hallway with tall glass windows and dramatic natural lighting. Several enormous polished golden spheres float and move gracefully around her, creating a surreal luxury fashion atmosphere.
+
+Scene & Motion:
+
+- 0–5 seconds: The woman slowly walks forward, her red dress flowing naturally with every step.
+- 5–10 seconds: A giant reflective golden sphere moves smoothly across the foreground while the camera follows her.
+- 10–15 seconds: The camera gradually pulls back to reveal multiple floating golden spheres surrounding the woman in the magnificent hallway.
+
+Visual Style: High-end luxury fashion commercial, photorealistic 3D visuals, deep red fabric, reflective metallic gold, elegant architecture, cinematic shadows, warm sunlight, realistic reflections and premium editorial aesthetics.
+
+Camera: Smooth cinematic tracking shot, slow dolly movement, wide-angle composition, professional fashion-film cinematography.
+
+Important: Maintain consistent character appearance and outfit throughout. Realistic fabric physics, smooth sphere movement, no flickering, no distorted body parts, no text, no logos. Make it look like a professional luxury fashion advertisement.
+```
+
+</details>
+
+<a id="x-2132659909326155878"></a>
+### Rainy Street Red Umbrella Korean School Drama
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132659909326155878&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2132659909326155878.jpg" width="260" alt="Rainy Street Red Umbrella Korean School Drama" title="Rainy Street Red Umbrella Korean School Drama"></a>
+
+[@AizaAi12](https://x.com/AizaAi12/status/2132659909326155878) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132659909326155878&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Create a cinematic, ultra-realistic Korean school drama scene featuring a beautiful young Korean woman with long dark hair, wearing a stylish black off-shoulder top, grey knitted arm warmers, a black pleated mini skirt, and carrying a red handbag.
+
+The story unfolds through multiple cinematic scenes: the girl standing inside a school building, walking through rainy streets holding a bright red umbrella, interacting with school students, and experiencing unexpected funny and dramatic moments. Include emotional facial expressions, natural interactions, surprised reactions, and playful classroom moments.
+
+Show atmospheric rainy streets, modern Korean school interiors, subway stations, and cinematic close-up shots. Capture beautiful reflections on wet streets, realistic raindrops, natural body movements, and expressive eyes.
+
+Visual Style: Ultra-realistic Korean K-drama cinematography, professional film production, natural skin textures, cinematic lighting, smooth camera movements, shallow depth of field, detailed environments, and realistic character expressions.
+
+Quality: 4K UHD, 24 FPS, cinematic color grading, highly detailed, realistic motion, and consistent character appearance throughout.
+```
+
+</details>
+
 <a id="x-2087723707443843262"></a>
 ### Silent orbiting-light emotional kitchen monologue
 
@@ -6672,6 +7238,22 @@ blurry, bad quality, low quality, low resolution, noisy, jpeg artifacts, waterma
 
 </details>
 
+<a id="x-2132976754486837716"></a>
+### Rooftop Futuristic Flying Car Liftoff POV
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132976754486837716&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2132976754486837716.jpg" width="260" alt="Rooftop Futuristic Flying Car Liftoff POV" title="Rooftop Futuristic Flying Car Liftoff POV"></a>
+
+[@TheMidCrown](https://x.com/TheMidCrown/status/2132976754486837716) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132976754486837716&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Vertical 9:16 handheld phone footage, 30 seconds, sunny morning on a concrete rooftop with a huge hazy city skyline of skyscrapers behind it. In the foreground a film crew in dark clothes films the scene with phones held up and a cinema camera on a tripod with a small monitor. A sleek white futuristic car with a glowing red light bar across the rear sits on the roof, then slowly drives away from the camera toward the edge. Glowing thrusters light up under it, a cloud of dust blows across the roof, and the car lifts off and flies out over the neighboring buildings, getting smaller and smaller until it disappears into the haze, leaving a thin trail of smoke in the sky. The crew watches it go with their phones raised, then two crew members turn and high five. Realistic physics, natural camera shake, bystander documentary feel, wind and city ambience, a low engine hum fading into the distance
+```
+
+</details>
+
 <a id="x-2089899904252747793"></a>
 ### Goggled pillion dog rocket &amp; minigun chase
 
@@ -6704,6 +7286,24 @@ The camera stays locked to the speeding motorcycle for the whole fifteen seconds
 一部极具视觉张力的30秒高级品牌概念短片。开场采用超现实的颠倒视角，镜头随重力翻转，展现模特穿着复古麂皮靴的双脚轻踏在起伏的赤色沙丘上，微距镜头特写靴子表面的磨砂绒感与沾染的粗糙红沙颗粒。随后切入一系列充满失重感与梦幻色彩的蒙太奇：年轻的男女模特在暗流涌动的琥珀色风沙与冷冽的边缘轮廓光中轻盈向后坠落；镜头迅速切入面部的极锐利特写——风沙吹拂过沾着微小金沙的睫毛，模特佩戴着复古金属框架墨镜，弧形镜片中清晰地反射出荒野的烈日与风暴。随后，佩戴着做旧厚重银戒的手指，轻柔拂过粗粝沧桑的岩壁与随风狂舞的芦苇丛。
 画面大量运用极具表现力的镜头语言：通过极低视角的微距镜头，透过边缘虚化且剔透的天然矿石晶体仰拍深邃的浩瀚星空与肆意穿行的探险者。在宏大场景中密集穿插高质感的局部特写：风中猎猎作响的粗纺亚麻衬衫纹理、模特紧绷冷峻的下颌线，以及颈部肌肤在逆光下闪烁的汗水光泽。结合鱼眼镜头、快速的旋转运镜与丝滑的视觉错位转场，营造出前卫且充满野性张力的神秘动感。
 短片高潮处，镜头极具戏剧性地拉远，打破‘第四面墙’，揭示这其实是一个搭建了巨型LED星轨环形天幕与真实红沙阵列的高级虚拟影棚，将旷野的苍茫感与先锋的工业片场感完美碰撞。结尾处节奏放缓，回归细腻的质感特写：一位披发女子倚靠在复古越野车旁，镜头缓缓扫过车身斑驳剥落的重金属烤漆，女子随性地让掌心的细沙从指缝间滑落。清冷而皎洁的月光（Moonlight）侧光精准勾勒出做旧皮革外套粗犷的面料毛孔、重金属拉链折射的冷光，以及女子冷峻立体的面部轮廓。整体呈现复古胶片级的色彩美学，深邃的幽夜蓝与炽热的矿石橘交织，画面大气、自由，充满极高质感的品牌张力。最后画面中央优雅浮现“seedance”文字。
+```
+
+</details>
+
+<a id="x-2086097705340964918"></a>
+### Minimal Concrete Studio Garment Product Showcase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2086097705340964918&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2086097705340964918.jpg" width="260" alt="Minimal Concrete Studio Garment Product Showcase" title="Minimal Concrete Studio Garment Product Showcase"></a>
+
+[@insmind_com](https://x.com/insmind_com/status/2086097705340964918) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2086097705340964918&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use the uploaded product image as the main reference. Keep the same garment, logo, colors, shape, proportions, fabric, and visible details throughout. Do not change the product or add extra clothing. Start with a close-up fabric reveal, then show the full product from the front in a pale gray concrete display space. Use clean cuts to show the fabric texture, main seam or panel, logo, and collar or other key detail. Return to the full front view, then add one thin warm-white light line moving around the product with a few small particles. Keep the product stable and front-facing. End in a tighter gray display space with the same product centered. Use slow camera movement, soft lighting, realistic fabric texture, and clear product details. No people, no voice-over, no extra objects.
+
+See the final version 👏
 ```
 
 </details>

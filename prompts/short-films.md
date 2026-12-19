@@ -2,6 +2,38 @@
 
 [Back to the gallery](../README.md#short-films)
 
+<a id="x-2054056372321587555"></a>
+### Night Stadium Broadcast Crowd Candid Shot
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056372321587555&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2054056372321587555.jpg" width="260" alt="Night Stadium Broadcast Crowd Candid Shot" title="Night Stadium Broadcast Crowd Candid Shot"></a>
+
+[@Ciri_ai](https://x.com/Ciri_ai/status/2054056372321587555) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056372321587555&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Ultra-realistic sports broadcast still of a glamorous woman sitting in a packed football stadium crowd during a night match, wearing a dark brown sleeveless high-neck satin top and black square earrings, shoulder-length light brown/blonde hair styled in soft waves. She is casually drinking from a tall blue aluminum can while holding a half-eaten cheeseburger in the other hand. Around her are fans in bright yellow and blue football jerseys and scarves, creating strong team-color contrast. The scene feels candid and cinematic, captured mid-game from a TV broadcast camera angle with shallow depth of field. Include realistic stadium seating, crowded audience atmosphere, broadcast overlay graphics in the top-left corner showing a live football score and match timer, and a sports network watermark in the top-right. Natural arena lighting, detailed skin texture, sharp focus on the woman, slightly blurred background crowd, authentic live sports broadcast aesthetic, 16:9 composition.
+```
+
+</details>
+
+<a id="x-2054177744419000812"></a>
+### El Clasico Live Broadcast Fan Close-Up
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054177744419000812&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2054177744419000812.jpg" width="260" alt="El Clasico Live Broadcast Fan Close-Up" title="El Clasico Live Broadcast Fan Close-Up"></a>
+
+[@Sairah_0](https://x.com/Sairah_0/status/2054177744419000812) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054177744419000812&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A high-definition, realistic broadcast shot of a young woman sitting in a crowded football stadium during a Real Madrid vs. Barcelona match. She has long, straight black hair, pale skin with light freckles, and striking blue eyes with cat-eye eyeliner. She is wearing a white Real Madrid home jersey. The scene captures her sitting pensively with her hand on her chin, occasionally looking around and tucking her hair behind her ear. Cinematic lighting, shallow depth of field with the crowd blurred in the background. In the top corner, a realistic sports scoreboard displays '64:30 RMA 2-1 BAR' with a 'bein SPORTS 1 LIVE' logo. The video has the slight grain and motion of a professional TV camera broadcast."
+```
+
+</details>
+
 <a id="x-2020687040853975223"></a>
 ### Rainy Street Breakup &amp; Ring Reveal Mini-Drama
 
@@ -148,6 +180,26 @@ A hyper-realistic cinematic shot in a dimly lit underground concrete parking gar
 A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature made entirely of twisted branches, roots, and sharp thorns, encountering a beautiful translucent glass-like humanoid figure with an iridescent rainbow sheen inside an abandoned vintage room. The two figures slowly approach and interact with each other, creating an emotional and mysterious atmosphere. A glowing pink energy begins to emerge as the wooden creature reaches toward the transparent figure. Dreamlike movements, intricate organic textures, soft volumetric light, dramatic shadows, shallow depth of field, atmospheric cinematic lighting, photorealistic details, haunting visual storytelling, slow fluid camera movements, ultra-realistic fantasy filmmaking, 4K.
 
 #AIart #AI #Visualart
+```
+
+</details>
+
+<a id="x-2054056420061098114"></a>
+### KBO Baseball Stadium Candid Fan Cam Moment
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056420061098114&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2054056420061098114.jpg" width="260" alt="KBO Baseball Stadium Candid Fan Cam Moment" title="KBO Baseball Stadium Candid Fan Cam Moment"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2054056420061098114) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056420061098114&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A young Korean woman sits naturally in the audience during a live baseball game. She appears calm and focused on the match. Fans around her wave cheering sticks and react to the game in a lively, authentic stadium environment. Real KBO telephoto broadcast camera style, shallow depth of field, subtle handheld micro shake, natural live TV framing, and authentic Korean stadium lighting with real broadcast overlays (scoreboard, team logos, sponsor graphics, compression artifacts).
+After a few seconds, she realizes the fan cam is focused on her. She slowly turns toward the camera with a shy, slightly surprised smile, gently tucks her hair behind her ear, then looks down briefly in an embarrassed way. Nearby fans notice and react naturally, smiling and laughing softly.
+Authentic stadium ambience with loud crowd noise, thunder sticks, announcer echo, and commentator presence. Korean commentator softly says:
+“와… 정말 아름다우시네요…”
+No cinematic look, no posing, no beauty filters, no dramatic lighting, no slow motion, no cuts, pure candid, unscripted live sports broadcast realism.
 ```
 
 </details>
@@ -467,6 +519,22 @@ Create a surreal, ultra-realistic haute couture fashion film featuring an elegan
 
 </details>
 
+<a id="x-2129869933492195369"></a>
+### Golden-Hour Glass Atrium Luxury Handbag Campaign
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129869933492195369&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2129869933492195369.jpg" width="260" alt="Golden-Hour Glass Atrium Luxury Handbag Campaign" title="Golden-Hour Glass Atrium Luxury Handbag Campaign"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2129869933492195369) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129869933492195369&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She walks confidently through a modern luxury glass building during golden hour. Warm sunlight streams through floor-to-ceiling windows, creating beautiful golden reflections and dramatic shadows. Include close-up shots of the handbag, gold details, and stylish poses. High-end fashion advertisement, editorial photography, natural skin texture, cinematic lighting, luxury aesthetic, ultra-realistic 4K quality.
+```
+
+</details>
+
 <a id="x-2093560634822762971"></a>
 ### Fingertips trace a rainy car window at night
 
@@ -499,6 +567,22 @@ A colossal giant appears, striding through a lake; the ground shakes with every 
 A flying dragon appears, performing aerial acrobatics; the giant tries to catch it with his arms, but the dragon manages to dodge the giant's attempts to stomp on it.
 
 A fast-paced action scene with realistic cinematography.
+```
+
+</details>
+
+<a id="x-2096098378744471985"></a>
+### Mustard Dress Twirling on Bustling City Sidewalk
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096098378744471985&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2096098378744471985.jpg" width="260" alt="Mustard Dress Twirling on Bustling City Sidewalk" title="Mustard Dress Twirling on Bustling City Sidewalk"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2096098378744471985) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096098378744471985&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful young woman in a flowing mustard-yellow sleeveless dress dramatically twirling on a crowded sidewalk, her long wavy brown hair flowing in the wind, surrounded by flying pigeons, yellow taxis, pedestrians, and tall urban buildings. Dynamic movement, elegant pose, natural facial features, realistic fabric motion, golden daylight, shallow depth of field, cinematic composition, professional fashion photography, photorealistic, ultra-detailed, HDR, 8K, 85mm lens, f/1.8, natural color grading, vertical.
 ```
 
 </details>

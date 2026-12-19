@@ -436,6 +436,22 @@ Negative prompt: cartoon, anime, low quality, blurry, face change, different per
 
 </details>
 
+<a id="x-2129953905542881622"></a>
+### Snowy Summit Capricorn Guardian Fantasy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129953905542881622&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2129953905542881622.jpg" width="260" alt="Snowy Summit Capricorn Guardian Fantasy" title="Snowy Summit Capricorn Guardian Fantasy"></a>
+
+[@codewithhajra](https://x.com/codewithhajra/status/2129953905542881622) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129953905542881622&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Use as the exact facial reference. Preserve her identity and natural facial features in every shot. Stable face throughout. No beautification, no deformation, no de-aging, no stylization. WARDROBE (by description): A sleek, skin-tight black jumpsuit, elegant and fitted, with a refined silhouette. Over it, a luxurious floor-length deep red fur coat, rich and plush, with thick lustrous fur, worn open so the black jumpsuit remains clearly visible. Tall black high stiletto heels, polished. The red fur coat moves naturally in the mountain wind. Light snow settles on the shoulders and fur. Everything fitted and elegant. Wardrobe and footwear identical in every frame, never redesigned. LOCATION: A dramatic, majestic snowy mountain summit high above the clouds. A narrow rocky mountain ledge covered with fresh snow, surrounded by enormous snow-covered peaks. Deep valleys filled with rolling clouds below. Powerful mountain wind carries fine snow through the air. A breathtaking cinematic winter landscape with a luxurious, mysterious atmosphere. CAPRICORN DESIGN: A gigantic mythical black mountain goat with a powerful muscular body, four strong realistic goat legs, thick luxurious black fur and enormous majestic curved golden horns. The horns are massive, elegant and naturally curved, with a polished metallic gold appearance. Intense intelligent eyes, imposing noble presence. Realistic goat anatomy, natural proportions and believable physical weight. The animal is majestic and powerful, like an ancient guardian of the mountains. Its horns remain golden and identical in every shot. SHOT 1 — 0:00–0:03 The woman in the black fitted jumpsuit, luxurious floor-length red fur coat and tall black stiletto heels stands on the edge of a dramatic snowy mountain summit, facing away from the camera. Vast snow-covered mountain peaks and a sea of clouds stretch below her. The camera starts behind her in a wide cinematic shot, slowly pushes forward and slightly to the side. She slowly turns her head and upper body toward the camera, revealing her face. Her red fur coat and hair move dramatically in the powerful mountain wind. Fine snow blows across the rocky ledge. Majestic cinematic atmosphere. SHOT 2 — 0:03–0:06 The mountain suddenly trembles subtly. Behind the woman, a gigantic mythical black mountain goat with enormous curved golden horns leaps down from a high snowy rock formation and lands powerfully on the mountain ledge. Its four strong legs absorb the impact naturally. A spectacular burst of snow scatters outward from its hooves. Its thick black fur and massive golden horns move with realistic physical weight. The camera captures the dramatic landing in a wide shot with a subtle physical camera shake. The woman remains calm and confident in the foreground. SHOT 3 — 0:06–0:09 The woman slowly turns toward the gigantic black mountain goat. She confidently extends one hand toward it. The goat approaches her and gently lowers its enormous head. She reaches out and touches one of its massive golden horns with her hand. A warm golden glow travels naturally along the horn. At the same moment, the clouds behind them begin to part, revealing a breathtaking golden sunrise between the mountain peaks. She looks at the goat with a calm, confident smile. The camera makes a smooth cinematic push-in, capturing her face, hand and the golden horns. SHOT 4 — 0:09–0:12 The woman is now seated majestically on an enormous luxurious throne made of polished black stone and gold, positioned on the mountain summit above the clouds. She wears the same black jumpsuit, floor-length red fur coat and black stiletto heels. The gigantic black mountain goat with its enormous golden horns stands proudly beside her throne like a royal guardian. In front of her is an elegant black-and-gold birthday cake with a single burning candle. No symbols, no decorations, no writing on the cake.
+```
+
+</details>
+
 <a id="x-2112049724396310833"></a>
 ### 2003 Korean MiniDV Blind-Date Prep Vlog
 
@@ -728,6 +744,278 @@ Camera: Fast push-ins, tracking shots, low-angle orbits, overhead movements, whi
 
 </details>
 
+<a id="x-2125167395849568292"></a>
+### 10-Shot Japan Cinematic Travel Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125167395849568292&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2125167395849568292.jpg" width="260" alt="10-Shot Japan Cinematic Travel Vlog" title="10-Shot Japan Cinematic Travel Vlog"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2125167395849568292) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125167395849568292&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+JAPAN CINEMATIC TRAVEL VLOG | 30 sec | 16:9
+
+Create a photorealistic live-action travel film with Japanese scenery, authentic locations, natural movement and light. Keep @image1 identical: exact face, hair, beard, skin tone and proportions; olive jacket, white T-shirt, black cargo pants, white sneakers, backpack and wristwatch. No identity or outfit changes.
+
+10 connected shots, 3 seconds each:
+
+1. 00:00–00:03 Tokyo Shibuya Crossing: he smiles among pedestrians and neon signs. 28mm backward tracking, blue hour.
+2. 00:03–00:06 Mount Fuji: he turns toward camera, amazed. 24mm wide push-in, lake reflections, sunrise.
+3. 00:06–00:09 Chureito Pagoda: he gestures toward pagoda with Fuji behind. 35mm lateral tracking, morning light.
+4. 00:09–00:12 Kyoto: he walks past wooden houses and lanterns. 35mm backward tracking, warm afternoon.
+5. 00:12–00:15 Arashiyama Bamboo Forest: he looks up among tall bamboo. 35mm Steadicam, sunbeams, natural greens.
+6. 00:15–00:18 Fushimi Inari: he speaks to camera beneath red Torii gates. 50mm backward tracking.
+7. 00:18–00:21 Osaka Dotonbori: he gestures toward neon signs and canal. 24mm lateral tracking, realistic night reflections.
+8. 00:21–00:24 Tokyo Tower: he points upward. 24mm low-angle tilt, blue-hour sky.
+9. 00:24–00:27 Tokyo skyline: he turns to camera. 35mm smooth orbit, sunset colors.
+10. 00:27–00:30 Japan finale: he smiles with mountains behind. 40mm slow dolly-out, fade to black at 30 sec.
+
+Keep landmarks accurate, movement smooth and reflections realistic. Audio: uplifting travel music with Japanese-inspired instruments; add traffic, footsteps, crowds, birds, wind and water. Lower music under dialogue; accurate lip-sync.
+
+NEGATIVE: anime, cartoon, CGI look, plastic skin, identity/outfit drift, duplicate people, distorted hands, extra fingers, unnatural movement, fake landmarks, warped buildings, impossible physics, flicker, camera shake, oversaturation, text, subtitles, watermark or logos.
+
+Exactly 30 seconds, 10 shots, 16:9.
+```
+
+</details>
+
+<a id="x-2121972843881881841"></a>
+### Misty Pavilion Silver vs. Gold Sword Duel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121972843881881841&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2121972843881881841.jpg" width="260" alt="Misty Pavilion Silver vs. Gold Sword Duel" title="Misty Pavilion Silver vs. Gold Sword Duel"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2121972843881881841) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121972843881881841&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+MIRROR WATER VS. LUNAR ECLIPSE
+
+SEEDANCE 2.5 | 30 SECONDS | 16:9
+
+Create a photorealistic live-action Hollywood sword battle with ARRI Alexa cinematography, realistic anatomy, natural skin, wet clothing, cinematic rain, atmospheric fog, and physical movements. No anime, cartoon, or video-game style.
+
+CHARACTERS
+
+@image1 — MALE PROTAGONIST
+
+Preserve exact face, hairstyle, body, original clothing, and identity. Weapon: slender straight sword. Agile, precise, fast, skilled in counterattacks. Uses cold silver mirror-water energy. MUST WIN.
+
+@image2 — MALE ANTAGONIST
+
+Preserve exact face, hairstyle, body, original clothing, and identity. Weapon: larger sword. Aggressive, powerful, relentless close-range fighter. Uses warm golden lunar eclipse energy. MUST LOSE.
+
+No identity, face, gender, or outfit changes.
+
+ENVIRONMENT — MISTY WATER PAVILION
+
+Three physically connected levels:
+
+1. UPPER: Damaged oriental wooden pavilion, curved roofs, bronze bells, wet pillars, heavy rain.
+2. MIDDLE: Eroded cliffs, Z-shaped wooden corridors, bridges, balconies, giant bamboo-paper lanterns.
+3. LOWER: Blue-green stone courtyard, reflective pools, ancient wooden halls, damaged walls.
+
+Both fighters must physically jump and fall between levels. No teleportation.
+
+VFX
+
+@image1: Dense silver particles, reflective droplets, mercury threads, refractive water, glowing sword edges.
+
+@image2: Dense golden particles, crescent fragments, metallic threads, pressure waves, glowing sword edges.
+
+Both auras remain attached to bodies and weapons throughout. Particles compress, redirect, and scatter during collisions. Silver and gold must never mix.
+
+IMPACT SYSTEM
+
+- Level 1: Fast sword contacts and particle sparks.
+- Level 2: Destruction of wood, lanterns, railings, and bridges.
+- Level 3: Two iconic collisions showing weapon contact, body reactions, momentum, and environmental destruction.
+
+Add one black-and-white frame lasting 1–2 frames immediately after each iconic impact.
+
+EXACT 30-SECOND TIMELINE
+
+01 | 00:00–01.6: Immediate sword clash on upper pavilion.
+
+02 | 01.6–03.5: Fast combat, broken pillars, vibrating bells.
+
+03 | 03.5–05.4: @image1 jumps outward; @image2 pursues.
+
+04 | 05.4–07.5: Both descend toward cliffside corridors while fighting midair.
+
+05 | 07.5–10.2: High-speed combat through giant lanterns.
+
+06 | 10.2–13.0: Giant lantern explodes; first iconic Level 3 collision.
+
+07 | 13.0–15.9: Fight descends through Z-shaped wooden corridors.
+
+08 | 15.9–18.5: Suspended bridge collapses; both fighters fall.
+
+09 | 18.5–21.0: Both land in lower courtyard and immediately resume fighting.
+
+10 | 21.0–23.5: @image1 raises reflective water into cutting planes; @image2 attacks.
+
+11 | 23.5–28.4 — FINAL CLASH: Both unleash their strongest attacks. @image1's silver mirror-water energy overpowers @image2's golden lunar eclipse defense. @image2's sword is redirected, his balance breaks, and he is thrown backward across the wet courtyard. Strongest Level 3 impact. Clearly establish @image1's victory.
+
+12 | 28.4–30.0 — FINAL SHOT: Medium shot of @image1 standing victorious with stable silver aura and sword. @image2 kneels defeated in the background with unstable golden aura.
+
+FINAL RULES
+
+Exactly 30 seconds, 16:9, two adult male fighters, consistent reference identities and outfits, fast readable choreography, continuous body-attached VFX, realistic destruction, and seamless three-level transitions.
+
+FINAL WINNER: @image1 — THE PROTAGONIST.
+```
+
+</details>
+
+<a id="x-2125536475467120854"></a>
+### Shibuya Shadow Monster Katana Battle
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125536475467120854&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2125536475467120854.jpg" width="260" alt="Shibuya Shadow Monster Katana Battle" title="Shibuya Shadow Monster Katana Battle"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2125536475467120854) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125536475467120854&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+SEEDANCE 2.5 PRO — EXACTLY 10 SECONDS — 16:9 — 24 FPS — 4K UHD
+
+STYLE: Ultra-photorealistic live-action Hollywood AAA blockbuster, dark fantasy, extreme realism, premium cinematography, world-class fight choreography, realistic physics and cinematic VFX. No video game appearance.
+
+CHARACTER — @image1: Use as the exact main character reference. Preserve facial identity, hairstyle, beard, body proportions, armor, clothing, cape, boots, accessories and katana. Absolute identity lock. No redesign, duplication or flickering.
+
+LOCATION — @image2: Use as the exact Shibuya Crossing environment reference. Preserve architecture, billboards, roads, vehicles, geography and bright daytime lighting. Maintain location continuity while realistic destruction increases.
+
+MONSTERS — @image3: Preserve exact shadow creature designs, proportions, black smoky textures, glowing purple eyes and distinctive features. All monsters must match this reference.
+
+ACTION — NONSTOP COMBAT:
+
+0–2s: Character sprints across Shibuya, draws katana while the camera tracks backward. Shadow creatures erupt from asphalt. A powerful horizontal slash destroys one in black smoke.
+
+2–4s: Three creatures attack simultaneously. Character dodges, counterattacks with katana, delivers an aerial kick, lands and finishes another with an upward slash. Every impact must visibly connect.
+
+4–6s: A gigantic shadow monster charges between vehicles. Character slides beneath its claws, leaps and delivers a devastating diagonal aerial slash. Monster explodes into black smoke, purple particles and asphalt debris.
+
+6–8s: Character charges into a horde, executing continuous spinning slashes, evasive footwork, aerial backflip and powerful finishing attack. Creatures are thrown backward and dissolve into smoke.
+
+8–10s: A gigantic purple monster charges. Character sprints up its arm, leaps toward its head and delivers a two-handed katana slash. Massive shockwave destroys the monster. Character lands in the foreground, sword extended, cape flying. End with a clear, recognizable face matching @image1.
+
+CAMERA: Aggressive FPV handheld, fast tracking, low angles, whip pans, dynamic circular movement, intense facial close-ups, realistic motion blur and purposeful camera shake. Synchronize every movement with combat.
+
+VFX: Realistic destruction, volumetric smoke, flying asphalt, purple energy, natural sunlight and physically accurate debris.
+
+AUDIO: No BGM. Synchronized footsteps, katana draw, sword whooshes, monster growls, impacts, cracking asphalt, debris, wind and final shockwave.
+
+CONTINUITY: Exactly 10 seconds, 16:9, 24 FPS, 4K UHD. Preserve character, monster and location references throughout. Realistic anatomy, stable proportions, continuous lighting and uninterrupted combat.
+
+NEGATIVE: Anime, cartoon, game graphics, plastic CGI, blurry faces, identity changes, costume changes, duplicate characters, extra limbs, deformed anatomy, disappearing weapons, unrealistic physics, weak impacts, excessive slow motion, static action, random cuts, flickering, glitches, text, subtitles, watermark.
+```
+
+</details>
+
+<a id="x-2122201520599122207"></a>
+### Early-2000s DV Camcorder Terrace Yoga
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122201520599122207&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2122201520599122207.jpg" width="260" alt="Early-2000s DV Camcorder Terrace Yoga" title="Early-2000s DV Camcorder Terrace Yoga"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2122201520599122207) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122201520599122207&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+Preserve image’s exact identity, face, hairstyle, skin tone, body proportions, and reference outfit throughout. Authentic early-2000s Southeast Asian/Korean home-video atmosphere.
+
+Location: Simple residential house terrace with concrete steps, worn yoga mat, low boundary wall, potted plants, tangled overhead wires, soft morning light. No commercial activity.
+
+- 0–3s: Chaotic handheld camera swings, thumb briefly covers lens. Friend whispers, “Is it recording?”
+- 3–6s: She sits cross-legged on the mat, closes eyes, breathes calmly.
+- 6–9s: Raises arms and slowly folds forward into a stretch.
+- 9–12s: Notices camera, gives a shy finger wave and smile.
+- 12–16s: Moves into downward dog, naturally adjusting her heels.
+- 16–22s: Two curious kids peek over the wall, hide, then reappear giggling and waving. She laughs and waves back.
+- 22–26s: Rolls up mat and sits on the terrace steps.
+- 26–30s: Holds hot tea, blows on it, takes a sip, smiles directly at camera. Abrupt cut to black.
+
+Visual style: Extremely raw, shaky handheld early-2000s DV camcorder footage. Unplanned framing, accidental cropping, autofocus hunting, exposure pumping, motion blur, rolling shutter, digital noise, compression artifacts, faded desaturated colors, washed-out highlights. Imperfect amateur home-video realism.
+
+Audio: Natural ambience only—birds, breeze, distant motorcycles, camera handling, whispered conversation, laughter, children giggling, breathing, mat movement and tea glass clink. No music.
+
+Strictly avoid: Posing, commercial aesthetics, cinematic glamour, stabilization, perfect composition, modern color grading.
+```
+
+</details>
+
+<a id="x-2123060264694132917"></a>
+### Luxury Hotel Lobby Assassin Fight Sequence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123060264694132917&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2123060264694132917.jpg" width="260" alt="Luxury Hotel Lobby Assassin Fight Sequence" title="Luxury Hotel Lobby Assassin Fight Sequence"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2123060264694132917) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123060264694132917&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE LAST ASSASSIN — CINEMATIC ACTION
+
+ENGINE DIRECTIVE:
+Create an exactly 30-second, 16:9 hyper-realistic Hollywood action sequence, 60 FPS target, inside a luxurious golden hotel lobby.
+
+REFERENCES:
+@image1 = Male protagonist identity and body.
+@image2 = Male antagonist.
+@image3 = Luxury hotel environment.
+
+IDENTITY LOCK: Preserve @image1's exact face, hairstyle, beard, skin texture and physique. Never alter identity.
+
+PROTAGONIST: Black tactical jacket, black inner shirt, black cargo trousers, combat boots and wristwatch. Compact black combat knife.
+
+ANTAGONIST: Muscular male, short dark hair, beard, facial scar, fitted black business suit, white shirt, loosened black tie and matte-black handgun. Two additional male security fighters in matching suits.
+
+ENVIRONMENT: Grand luxury hotel lobby, cream-and-gold marble walls, decorative columns, crystal chandeliers, dark wooden reception desk and reflective marble floor. Warm golden cinematic lighting. Preserve architecture and layout.
+
+CINEMATOGRAPHY: Hollywood martial arts, extreme macro close-ups of eyes, hands, weapons, shoes and facial expressions. Dynamic tracking, low angles, 180-degree camera orbits, shallow depth of field, realistic impacts, detailed fabric physics and dramatic slow motion.
+
+TIMELINE
+
+00–03: Protagonist stands in hotel lobby. Camera pushes into extreme eye macro. Security guards approach.
+
+03–06: First attacker charges. Protagonist dodges, counterstrikes and throws him onto marble.
+
+06–09: Macro shots of shoes, knife grip, eyes and facial expressions. Second attacker grabs from behind; protagonist escapes and counters.
+
+09–12: Dramatic slow-motion spinning kick. Attacker falls. Realistic blazer and hair movement.
+
+12–15: Antagonist raises handgun near reception. Macro weapon and eye shots. Gunshot hits marble column; protagonist takes cover.
+
+15–18: Protagonist emerges, performs a close-quarters disarming maneuver. Handgun slides across marble.
+
+18–21: Two security fighters attack from opposite directions. Camera orbits protagonist as he counters both.
+
+21–24: Extreme eye macro followed by dramatic slow-motion spinning kick. Final antagonist falls.
+
+24–27: Camera glides across fallen fighters and dropped weapon. Protagonist adjusts his jacket and tie.
+
+27–30: Golden cinematic close-up. Protagonist turns toward camera and gives a confident sideways glance. Dramatic ending.
+
+AUDIO
+
+Original Hollywood action soundtrack: deep bass, orchestral strings, aggressive percussion. Synchronized punches, kicks, footsteps, fabric movement, gunshots, metallic sounds and environmental ambience.
+
+CONTINUITY RULES
+
+Preserve @image1, @image2 and @image3 throughout. Consistent faces, outfits, weapons and architecture. Slow motion at 09–12 and 21–24. Realistic physics, natural movement, cinematic transitions. No distorted faces, duplicated limbs, teleportation, random changes, subtitles or watermarks.
+
+FINAL RESULT: One seamless 30-second photorealistic Hollywood assassin fight with spectacular macro cinematography, slow-motion combat and premium blockbuster visuals.
+```
+
+</details>
+
 <a id="x-2125121857737388449"></a>
 ### Korean Cinema Multiplex Zombie Outbreak Horror
 
@@ -820,6 +1108,120 @@ Use immersive, realistic environmental audio only: muffled cinema screening ambi
 
 </details>
 
+<a id="x-2125463931384909872"></a>
+### Convertible Countryside Drive with Baby Alpaca
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125463931384909872&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2125463931384909872.jpg" width="260" alt="Convertible Countryside Drive with Baby Alpaca" title="Convertible Countryside Drive with Baby Alpaca"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2125463931384909872) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125463931384909872&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+A young woman (Image 1 for exact face and hair) sits low in the driver's seat of a pastel-blue open-top convertible parked outside a rustic countryside farmhouse, cradling a fluffy cream-colored baby alpaca. She lifts it toward the camera, smiles affectionately and says: "우리 애기에요."
+
+**Six hard-cut scenes, always the exact same locked framing:**
+
+1. **Farmhouse:** She places the alpaca on the passenger seat over a soft blanket, fastens her seatbelt and starts the engine. The alpaca's ears swivel. She asks: "준비됐어?" The alpaca softly hums.
+
+2. **Driving:** The car cruises along a sunny country road surrounded by sunflowers and green fields. Wind blows her hair and ruffles the alpaca's fleece. She laughs and yells: "으아, 내 머리!"
+
+3. **Snack time:** She holds up a small alpaca treat. The alpaca eagerly stretches its neck and hums. She teases: "간식 줄까?!"
+
+4. **Countryside:** At a quiet crossroads, she rests her chin on her hand, looks at the sky and sighs: "오늘 날씨가 진짜.."
+
+5. **Arrival:** The car stops beside a sunflower meadow. Engine off, scenery still. She smiles at the camera, reaches toward the lens and says: "도착! 다녀올게요." Her hand covers the lens and the video ends.
+
+**Visual continuity:** Keep her face and hairstyle exactly as @Image 1, never its background. The same pastel-blue convertible, cream leather interior, white stitching, chrome trim and retro dashboard throughout. The same small cream baby alpaca in every scene. Roof completely open at all times — absolutely no roof or roof panels.
+
+**Camera:** One fixed, slightly wide-angle viewpoint positioned low on the center console, showing both occupants. Identical framing and focal length in every cut. No camera movement, zoom, reframing or visible filming equipment.
+
+**Style:** Photorealistic live-action, authentic self-filmed countryside vlog. Natural skin pores, individual alpaca wool fibers, subtle film grain, realistic daylight and motion. No beauty filters, CGI, 3D-rendered appearance or artificial gloss. Sharp details even during motion.
+
+**Audio:** Diegetic sound only. No background music whatsoever. Natural Korean dialogue with visible lips perfectly synchronized, engine startup, road and wind noise, birdsong and the alpaca's soft humming. No voiceover.
+
+No subtitles, text, logos, watermarks, reference sheets or duplicated subjects.
+```
+
+</details>
+
+<a id="x-2121182211361619988"></a>
+### Golden Gate Bridge Collapse Motorcycle Jump
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121182211361619988&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2121182211361619988.jpg" width="260" alt="Golden Gate Bridge Collapse Motorcycle Jump" title="Golden Gate Bridge Collapse Motorcycle Jump"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2121182211361619988) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121182211361619988&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+THE LAST RIDE — GOLDEN GATE COLLAPSE
+
+SEEDANCE 2.5 | EXACTLY 30 SECONDS | 16:9 | PHOTOREALISTIC HOLLYWOOD ACTION
+
+Create one continuous, ultra-realistic Hollywood action sequence with cinematic ARRI Alexa 65 aesthetics, anamorphic lenses, realistic physics, dramatic golden-hour lighting and high-detail VFX.
+
+REFERENCE ASSIGNMENTS:
+
+- @image1 = Male protagonist's exact face, hairstyle, beard and body identity.
+- @image2 = Matte-black military attack helicopter.
+- @image3 = Golden Gate Bridge environment.
+
+PROTAGONIST & WARDROBE:
+Preserve @image1's exact masculine facial features, dark wavy hairstyle, beard, skin texture and body proportions. He wears a fitted sleeveless white tank top, loose white trousers and white sneakers. No identity changes.
+
+MOTORCYCLE:
+Glossy black muscular sportbike with angular LED headlights, metallic engine, black alloy wheels and realistic suspension. Maintain identical design throughout.
+
+ANTAGONIST:
+Use @image2's exact matte-black military attack helicopter with armored cockpit, spinning rotors, targeting sensors, autocannon and rocket pods. Maintain consistent appearance and low-altitude pursuit.
+
+ENVIRONMENT:
+Use @image3's Golden Gate Bridge with orange-red suspension towers, steel cables, asphalt roadway, abandoned cars and deep ocean below. Late-afternoon golden sunlight, coastal wind, realistic smoke and atmospheric haze.
+
+TIMELINE
+
+00:00–00:03 | THE CHASE
+Low frontal tracking shot. The man accelerates his black motorcycle across the bridge while the military helicopter approaches behind him.
+
+00:03–00:06 | FIRST ATTACK
+The helicopter opens fire. Bullets strike the asphalt, creating sparks and massive explosions on both sides. The rider performs evasive maneuvers.
+
+00:06–00:09 | COLLAPSE
+The roadway cracks and buckles. Concrete, asphalt and abandoned vehicles explode into the air. The rider accelerates through the destruction.
+
+00:09–00:12 | CLOSE-UP
+Dramatic close-up of his determined face, preserving @image1 identity. Fireballs and thick black smoke illuminate the background.
+
+00:12–00:15 | THE GAP
+Wide aerial reveal of a massive collapsed bridge section. Twisted steel hangs over the ocean. The rider approaches the broken edge.
+
+00:15–00:18 | MOTORCYCLE LAUNCH
+Side-angle tracking shot as the motorcycle uses the tilted concrete edge as a ramp and launches into open air.
+
+00:18–00:21 | EPIC MID-AIR JUMP
+Wide side and rear camera angles show the rider crossing the enormous ocean gap while massive sections of the Golden Gate Bridge collapse behind him. Steel cables snap, concrete falls and huge ocean splashes erupt below.
+
+00:21–00:24 | LANDING
+The motorcycle approaches the intact roadway and both tires land with realistic suspension compression.
+
+00:24–00:27 | RECOVERY
+Low side-tracking shot showing dust, gravel and suspension rebound as the rider regains control.
+
+00:27–00:30 | FINAL ESCAPE
+Dramatic frontal tracking shot as he accelerates away, leaving the collapsing bridge and distant helicopter behind.
+
+AUDIO: Original Hollywood orchestral action score, aggressive motorcycle engine, helicopter rotors, gunfire, explosions, cracking concrete, snapping steel, rushing wind and ocean waves, perfectly synchronized.
+
+NEGATIVE PROMPT: Face changes, identity distortion, body morphing, duplicate characters, incorrect motorcycle anatomy, unrealistic physics, floating wheels, inconsistent helicopter, cartoon effects, artificial CGI appearance, random scene changes, text and watermarks.
+
+FINAL DIRECTIVE: Maintain exact character identity, vehicle design, location continuity, realistic destruction and physically believable action throughout exactly 30 seconds.
+```
+
+</details>
+
 <a id="x-2106251329085874184"></a>
 ### Seoul&#x27;s first snow on a 2000s DV camcorder
 
@@ -884,6 +1286,58 @@ MUSIC: Energetic upbeat street dance music, approximately 129 BPM. Synchronize e
 CAMERA: Vertical full-body shot, slight low angle, front-facing, entire body and shoes visible, stable framing, no cuts or excessive zoom.
 
 REALISM: Natural anatomy, realistic foot contact, balanced movements, natural braid and clothing motion, cinematic nighttime lighting.
+```
+
+</details>
+
+<a id="x-2122266663987155105"></a>
+### 10-Shot New York City Travel Documentary
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122266663987155105&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2122266663987155105.jpg" width="260" alt="10-Shot New York City Travel Documentary" title="10-Shot New York City Travel Documentary"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2122266663987155105) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122266663987155105&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+EXACT 30 SECONDS
+
+Aspect Ratio: 16:9
+
+Create an ultra-photorealistic live-action cinematic travel vlog featuring the exact male identity from @image1 exploring New York City, USA. Preserve his exact facial identity, hairstyle, beard, skin tone and body proportions. Maintain the same olive-green travel jacket, white T-shirt, black cargo trousers, white sneakers, black backpack and wristwatch in every shot. Use the facial close-up panels of @image1 for identity consistency and the headless full-body panels for wardrobe and body proportions.
+
+Create a professional 30-second travel documentary with 10 visually distinct shots, realistic human performance, cinematic multi-angle cinematography and smooth narrative continuity.
+
+00:00–00:03 — Times Square: Medium-wide 28mm handheld backward tracking shot. The vlogger smiles and gestures toward enormous digital billboards while yellow taxis and pedestrians move naturally behind him.
+
+00:03–00:06 — Brooklyn Bridge: Wide 24mm stabilized backward tracking shot as he walks along the pedestrian walkway with historic stone towers, suspension cables and Manhattan skyline.
+
+00:06–00:09 — Statue of Liberty: 50mm cinematic push-in at a New York Harbor viewpoint. The vlogger points toward the monument while realistic ferries and water reflections appear in the background.
+
+00:09–00:12 — Manhattan Streets: Dynamic 35mm lateral tracking shot. A yellow taxi passes naturally as the vlogger walks and speaks to camera.
+
+00:12–00:15 — Central Park: Smooth 35mm Steadicam push-in as he explores tree-lined pathways with green landscapes and distant skyscrapers.
+
+00:15–00:18 — Vlogger Close-Up: Intimate 85mm close-up with sharp eye focus, realistic facial expressions, natural dialogue and soft green background.
+
+00:18–00:21 — Empire State Building: Dramatic 24mm low-angle upward tilt revealing the iconic skyscraper as the vlogger looks upward and gestures toward it.
+
+00:21–00:24 — Midtown Manhattan: 50mm smooth backward tracking shot as he walks through towering skyscrapers while speaking directly to the audience.
+
+00:24–00:27 — Brooklyn Waterfront: Spectacular 35mm semicircular 180-degree orbit revealing the Manhattan skyline across the East River during golden hour.
+
+00:27–00:30 — Final Closing: 40mm slow cinematic dolly-out as the vlogger walks beside the waterfront, turns toward the camera and smiles with the glowing Manhattan skyline behind him. Fade to black exactly at 30 seconds.
+
+Cinematography: Professional cinema-camera aesthetics, realistic lens characteristics, natural depth of field, smooth physically achievable camera movement, cinematic composition, authentic motion blur and subtle film grain.
+
+Lighting: Natural daylight transitioning subtly into golden-hour warmth. Realistic shadows, physically accurate reflections and consistent environmental lighting.
+
+Audio: Original upbeat cinematic travel music combining acoustic guitar, electronic percussion, bass and orchestral strings. Gradually build the score, soften it during dialogue, reach an emotional peak during the skyline reveal and finish with a warm orchestral chord. Include authentic New York traffic, yellow taxi engines, horns, pedestrians, footsteps, harbor breeze and river ambience. Natural synchronized dialogue with clear voice priority.
+
+Performance: Natural walking, realistic hand gestures, authentic facial expressions, subtle eye movement, confident travel-vlogger personality and believable interaction with the environment.
+
+Continuity: Same face, beard, hairstyle, clothing, backpack, accessories and body proportions in all 10 shots. Maintain realistic geography, consistent lighting and seamless visual progression. No random locations or unnecessary characters.
 ```
 
 </details>
@@ -1310,6 +1764,36 @@ Scene: Sunny morning outside a wooden house in a small Missouri town. Tom slowly
 Ultra-cinematic FPV drone flight through New York City during golden hour, hyper-realistic, seamless continuous camera movement, one uninterrupted shot, no cuts, no teleportation, aggressive speed ramp transitions, realistic inertia, dynamic acceleration and smooth deceleration. Begin with a breathtaking ultra-wide aerial establishing shot of the entire Manhattan skyline from above the harbor. The camera instantly accelerates toward Lower Manhattan, descending between skyscrapers at extreme speed. Approach One World Trade Center, smoothly slow down and perform a precise cinematic 360° orbit around the tower, then immediately accelerate through the urban canyon with intense parallax and motion blur. Continue flying at high speed above streets and between buildings toward the Statue of Liberty, rapidly decelerate and execute a smooth 360° orbit around the monument before accelerating once again across New York Harbor back toward Midtown Manhattan. Fly low above avenues and skyscrapers, racing directly into Times Square. Smoothly reduce speed for a spectacular 360° orbit around the giant LED billboards and surrounding towers, preserving fluid camera motion. Exit the orbit with an explosive speed ramp, rapidly climbing above Manhattan into a magnificent panoramic aerial view of the skyline at sunset. End with the camera continuing forward over the city as the skyline fills the frame. Ultra-smooth FPV motion, premium travel commercial, IMAX cinematic quality, HDR, 8K, volumetric sunlight, realistic reflections, atmospheric haze, high-detail architecture, natural colors, dynamic motion blur, stable horizon, seamless transitions, no people focus, no text, no logos, no glitches, no flickering, continuous cinematic flight.
 
 #Seedance2 #DroneShoot #Cinematic
+```
+
+</details>
+
+<a id="x-2097285583643279669"></a>
+### Vintage European Garden Bridal Couture Runway
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097285583643279669&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="../previews/x-2097285583643279669.jpg" width="260" alt="Vintage European Garden Bridal Couture Runway" title="Vintage European Garden Bridal Couture Runway"></a>
+
+[@itslilyta](https://x.com/itslilyta/status/2097285583643279669) · **[Try on Freebeat →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097285583643279669&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>Prompt</summary>
+
+```text
+cinematic luxury bridal fashion runway film, set on an enchanting outdoor garden runway inspired by vintage European cottagecore aesthetics. The entire runway is surrounded by lush greenery, blooming white and pastel flowers, wildflowers, climbing roses, tall elegant trees, soft grass and delicate butterflies naturally flying through the scene. The atmosphere feels like an expensive vintage European garden fashion show, romantic, dreamy, timeless and slightly magical.
+
+A breathtaking female haute couture bridal model walks confidently and gracefully toward the camera. She wears an extraordinary custom-made PURE WHITE wedding gown, entirely white with absolutely no colored fabric. The gown is crafted from luxurious silk, delicate translucent tulle, fine couture lace and layered flowing fabric, completely embellished with thousands of tiny sparkling crystal and diamond-like details. Intricate white-on-white embroidery covers the bodice, with elegant off-shoulder details, a sculpted couture silhouette and an enormous cathedral-length flowing train.
+
+She wears an extravagant diamond necklace, matching diamond earrings, an elegant sparkling bridal tiara and a long translucent white veil. Her face is ethereally beautiful and almost unreal, with perfectly symmetrical high-fashion features, flawless yet realistic skin texture, natural expression and sophisticated bridal elegance.
+
+0–4s: Wide cinematic establishing shot. The bride emerges from a charming ivy-covered garden entrance and slowly begins walking along the outdoor runway. The runway is surrounded by abundant flowers, ancient trees, lush greenery and butterflies gently flying around her. Vintage European cottagecore atmosphere, soft morning sunlight filtering through the trees, subtle film grain, dreamy natural haze.
+
+4–8s: The camera smoothly tracks backward in front of her, capturing her entire body. Her pure white couture gown and enormous cathedral train flow naturally with every step. The silk, tulle and lace move realistically in the gentle garden breeze. Thousands of crystals catch the sunlight and sparkle naturally. Small butterflies occasionally pass through the foreground.
+
+8–12s: The camera slowly moves closer from a medium shot into an elegant close-up, revealing her ethereal face, sparkling diamond necklace, tiara, translucent veil and extremely intricate white crystal embroidery. Soft sunlight creates beautiful highlights across the diamonds while flowers and greenery become creamy bokeh in the background. She maintains a calm, elegant and confident expression.
+
+12–15s: The camera gently moves slightly around her as she reaches the end of the garden runway and makes a graceful subtle turn. The enormous white cathedral train sweeps beautifully across the flower-covered path, revealing its full dramatic scale. Butterflies flutter around the train as sunlight shines through the translucent veil. A breathtaking final luxury bridal fashion moment, like a vintage European couture film.
+
+Photorealistic human movement, realistic walking motion, realistic silk and tulle fabric physics, physically accurate veil and train movement, natural wind interaction, realistic sparkling crystals, premium haute couture craftsmanship, pure white bridal color palette, outdoor natural lighting, vintage European cottagecore aesthetic, romantic garden atmosphere, soft cinematic film grain, subtle vintage lens characteristics, dreamy shallow depth of field, sophisticated fashion photography, elegant composition, luxurious but natural, timeless, ethereal, cinematic 8K, no text, no logo, no watermark, no modern buildings, no indoor runway, no colored wedding gown.
 ```
 
 </details>

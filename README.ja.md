@@ -3,10 +3,10 @@
 # Awesome Seedance 2.0 / 2.5 Prompts
 
 <p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2087386090315616601&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2087386090315616601.jpg" width="240" alt="Cyberpunk holographic dance performance through hand-framed portals" title="Cyberpunk holographic dance performance through hand-framed portals"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2083422886686031982&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2083422886686031982.jpg" width="240" alt="Two-idol K-pop music video, shot by shot" title="Two-idol K-pop music video, shot by shot"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2084992037313507340&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2084992037313507340.jpg" width="240" alt="Luxury pop duo editorial music video" title="Luxury pop duo editorial music video"></a></p>
-<p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107685928647160275&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107685928647160275.jpg" width="240" alt="Tree guardian summoned against a dark-fantasy demon horde" title="Tree guardian summoned against a dark-fantasy demon horde"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2020687040853975223&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2020687040853975223.jpg" width="240" alt="Rainy Street Breakup &amp; Ring Reveal Mini-Drama" title="Rainy Street Breakup &amp; Ring Reveal Mini-Drama"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110654938472952253&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110654938472952253.jpg" width="240" alt="Husky Meets Tiny Bunnies in Sunset Snow" title="Husky Meets Tiny Bunnies in Sunset Snow"></a></p>
+<p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2107685928647160275&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2107685928647160275.jpg" width="240" alt="Tree guardian summoned against a dark-fantasy demon horde" title="Tree guardian summoned against a dark-fantasy demon horde"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056372321587555&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2054056372321587555.jpg" width="240" alt="Night Stadium Broadcast Crowd Candid Shot" title="Night Stadium Broadcast Crowd Candid Shot"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2110654938472952253&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2110654938472952253.jpg" width="240" alt="Husky Meets Tiny Bunnies in Sunset Snow" title="Husky Meets Tiny Bunnies in Sunset Snow"></a></p>
 <p align="center"><a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2108760866422415701&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2108760866422415701.jpg" width="240" alt="Subway train-door shatter and dustbin payback" title="Subway train-door shatter and dustbin payback"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2113841913065615450&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2113841913065615450.jpg" width="240" alt="Seoul subway platform coffee-splash and bin-slam comedy" title="Seoul subway platform coffee-splash and bin-slam comedy"></a> <a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2079189509586260101&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2079189509586260101.jpg" width="240" alt="A beach day filmed on a phone" title="A beach day filmed on a phone"></a></p>
 
-**140 人のクリエイターによる 394 件のプロンプトを毎日更新**
+**152 人のクリエイターによる 446 件のプロンプトを毎日更新**
 
 **[▶ 今すぐ動画を作る →](https://freebeat.ai/seedance-ai-video-generator?utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
 
@@ -27,13 +27,13 @@ ByteDance の Seedance 2.0 および **Seedance 2.5**（高速版 **Seedance 2.5
 ## 目次
 
 - [ミュージックビデオ・パフォーマンス](#music-videos) (9)
-- [アクション・冒険](#action) (70)
-- [短編映画](#short-films) (48)
-- [アニメ・ファンタジー](#animation) (75)
-- [広告・ファッション](#ads-fashion) (92)
+- [アクション・冒険](#action) (74)
+- [短編映画](#short-films) (53)
+- [アニメ・ファンタジー](#animation) (89)
+- [広告・ファッション](#ads-fashion) (111)
 - [会話・コメディ](#dialogue-comedy) (13)
 - [日常](#everyday-life) (38)
-- [カメラワーク・エフェクト](#camera-effects) (45)
+- [カメラワーク・エフェクト](#camera-effects) (55)
 - [その他](#more) (4)
 - [スキルとしてインストール](#install-as-a-skill)
 - [プロンプトを追加](#add-a-prompt)
@@ -283,6 +283,24 @@ Cinematic horror-action short film set at an outdoor music concert at night, ope
 ```
 
 [プロンプト全文を見る](prompts/action.md#x-2108459477649543194)
+
+</details>
+
+<a id="x-2056969972556222690"></a>
+### Olympic Platform Diver Full Mid-Air Sequence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2056969972556222690&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2056969972556222690.jpg" width="260" alt="Olympic Platform Diver Full Mid-Air Sequence" title="Olympic Platform Diver Full Mid-Air Sequence"></a>
+
+[@Ratul_AI](https://x.com/Ratul_AI/status/2056969972556222690) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2056969972556222690&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Female Olympic diver from platform takeoff to mid-air perfect dive into blue pool, full sequence action, colorful swimsuit, dynamic shot.…
+```
+
+[プロンプト全文を見る](prompts/action.md#x-2056969972556222690)
 
 </details>
 
@@ -871,6 +889,26 @@ A lone rider in a light green helmet and dark riding gear pilots a babypink spor
 
 </details>
 
+<a id="x-2133803394443665787"></a>
+### Blackout School Gym Kinetic Awakening Fight
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2133803394443665787&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2133803394443665787.jpg" width="260" alt="Blackout School Gym Kinetic Awakening Fight" title="Blackout School Gym Kinetic Awakening Fight"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2133803394443665787) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2133803394443665787&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a cinematic AAA supernatural martial-arts action scene in a dark Korean high-school gymnasium during an emergency blackout.
+
+CHARACTER: SO-YEON ("image_1") — preserve her exact face, identity, body and appearance throughout. Small-framed Korea…
+```
+
+[プロンプト全文を見る](prompts/action.md#x-2133803394443665787)
+
+</details>
+
 <a id="x-2090083594622435553"></a>
 ### A street girl transforms into a mech to fight a demon
 
@@ -888,6 +926,24 @@ The Threat: She stops and looks up tow…
 ```
 
 [プロンプト全文を見る](prompts/action.md#x-2090083594622435553)
+
+</details>
+
+<a id="x-2125965504036982938"></a>
+### Rainy Temple Courtyard Slow-Motion Kick
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125965504036982938&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125965504036982938.jpg" width="260" alt="Rainy Temple Courtyard Slow-Motion Kick" title="Rainy Temple Courtyard Slow-Motion Kick"></a>
+
+[@AyeshaEvie](https://x.com/AyeshaEvie/status/2125965504036982938) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125965504036982938&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Cinematic slow-motion martial arts action shot set in pouring rain outside a traditional East Asian temple courtyard with dark stone steps and curved tiled eaves. A muscular young man with styled brown hair, glasses, a gold necklace, and an unbuttone…
+```
+
+[プロンプト全文を見る](prompts/action.md#x-2125965504036982938)
 
 </details>
 
@@ -1059,6 +1115,24 @@ A dark cinematic medieval fantasy battle in a ruined wasteland under a cloudy gr
 ```
 
 [プロンプト全文を見る](prompts/action.md#x-2021777584913363052)
+
+</details>
+
+<a id="x-2131307618748526700"></a>
+### Christmas Ski Resort Lift and Sled Chase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131307618748526700&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2131307618748526700.jpg" width="260" alt="Christmas Ski Resort Lift and Sled Chase" title="Christmas Ski Resort Lift and Sled Chase"></a>
+
+[@Hassanlaurent](https://x.com/Hassanlaurent/status/2131307618748526700) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131307618748526700&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a hyper-realistic, cinematic Christmas adventure action short film set in a magical snowy mountain resort at night. The entire environment is decorated with glowing Christmas lights, giant Christmas trees, festive cabins, snow-covered rooftops…
+```
+
+[プロンプト全文を見る](prompts/action.md#x-2131307618748526700)
 
 </details>
 
@@ -1506,6 +1580,42 @@ Cinematic dark fantasy wuxia action scene, low angle dynamic tracking shot. A ma
 <a id="short-films"></a>
 ## 短編映画
 
+<a id="x-2054056372321587555"></a>
+### Night Stadium Broadcast Crowd Candid Shot
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056372321587555&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2054056372321587555.jpg" width="260" alt="Night Stadium Broadcast Crowd Candid Shot" title="Night Stadium Broadcast Crowd Candid Shot"></a>
+
+[@Ciri_ai](https://x.com/Ciri_ai/status/2054056372321587555) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056372321587555&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Ultra-realistic sports broadcast still of a glamorous woman sitting in a packed football stadium crowd during a night match, wearing a dark brown sleeveless high-neck satin top and black square earrings, shoulder-length light brown/blonde hair styled…
+```
+
+[プロンプト全文を見る](prompts/short-films.md#x-2054056372321587555)
+
+</details>
+
+<a id="x-2054177744419000812"></a>
+### El Clasico Live Broadcast Fan Close-Up
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054177744419000812&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2054177744419000812.jpg" width="260" alt="El Clasico Live Broadcast Fan Close-Up" title="El Clasico Live Broadcast Fan Close-Up"></a>
+
+[@Sairah_0](https://x.com/Sairah_0/status/2054177744419000812) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054177744419000812&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+A high-definition, realistic broadcast shot of a young woman sitting in a crowded football stadium during a Real Madrid vs. Barcelona match. She has long, straight black hair, pale skin with light freckles, and striking blue eyes with cat-eye eyeline…
+```
+
+[プロンプト全文を見る](prompts/short-films.md#x-2054177744419000812)
+
+</details>
+
 <a id="x-2020687040853975223"></a>
 ### Rainy Street Breakup &amp; Ring Reveal Mini-Drama
 
@@ -1615,6 +1725,24 @@ A surreal dark-fantasy cinematic scene featuring a mysterious humanoid creature 
 ```
 
 [プロンプト全文を見る](prompts/short-films.md#x-2121100826894590435)
+
+</details>
+
+<a id="x-2054056420061098114"></a>
+### KBO Baseball Stadium Candid Fan Cam Moment
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056420061098114&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2054056420061098114.jpg" width="260" alt="KBO Baseball Stadium Candid Fan Cam Moment" title="KBO Baseball Stadium Candid Fan Cam Moment"></a>
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2054056420061098114) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2054056420061098114&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+A young Korean woman sits naturally in the audience during a live baseball game. She appears calm and focused on the match. Fans around her wave cheering sticks and react to the game in a lively, authentic stadium environment. Real KBO telephoto broa…
+```
+
+[プロンプト全文を見る](prompts/short-films.md#x-2054056420061098114)
 
 </details>
 
@@ -1929,6 +2057,24 @@ Create a surreal, ultra-realistic haute couture fashion film featuring an elegan
 
 </details>
 
+<a id="x-2129869933492195369"></a>
+### Golden-Hour Glass Atrium Luxury Handbag Campaign
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129869933492195369&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2129869933492195369.jpg" width="260" alt="Golden-Hour Glass Atrium Luxury Handbag Campaign" title="Golden-Hour Glass Atrium Luxury Handbag Campaign"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2129869933492195369) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129869933492195369&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+A cinematic photorealistic luxury fashion campaign featuring a stylish young woman with straight black hair and bangs, wearing a black leather jacket, elegant brown trousers, and carrying a sophisticated ivory leather handbag with gold hardware. She …
+```
+
+[プロンプト全文を見る](prompts/short-films.md#x-2129869933492195369)
+
+</details>
+
 <a id="x-2093560634822762971"></a>
 ### Fingertips trace a rainy car window at night
 
@@ -1964,6 +2110,24 @@ A flying dragon appears, performing aerial acrobatics; the giant tries to catch 
 ```
 
 [プロンプト全文を見る](prompts/short-films.md#x-2083219828471382503)
+
+</details>
+
+<a id="x-2096098378744471985"></a>
+### Mustard Dress Twirling on Bustling City Sidewalk
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096098378744471985&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2096098378744471985.jpg" width="260" alt="Mustard Dress Twirling on Bustling City Sidewalk" title="Mustard Dress Twirling on Bustling City Sidewalk"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2096098378744471985) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2096098378744471985&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Ultra-realistic cinematic street-fashion scene in a busy modern city, a graceful young woman in a flowing mustard-yellow sleeveless dress dramatically twirling on a crowded sidewalk, her long wavy brown hair flowing in the wind, surrounded by flying …
+```
+
+[プロンプト全文を見る](prompts/short-films.md#x-2096098378744471985)
 
 </details>
 
@@ -2421,6 +2585,26 @@ Create an ultra-realistic cinematic video of a beautiful black-and-white Siberia
 
 </details>
 
+<a id="x-2061102860004098310"></a>
+### 90s Retro Animated Anubis Flower Gift Scene
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061102860004098310&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2061102860004098310.jpg" width="260" alt="90s Retro Animated Anubis Flower Gift Scene" title="90s Retro Animated Anubis Flower Gift Scene"></a>
+
+[@migrok293703](https://x.com/migrok293703/status/2061102860004098310) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061102860004098310&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+经典的90年代迪士尼动画风格。
+
+场景一：在埃及的一座宫殿里，镜头切换到王座厅内部，我们看到：威严的胡狼神阿努比斯端坐在王座上，一群下属（士兵、顾问和一些卑微的仆人，都是人类）跪在他面前。他漫不经心地挥了挥手，轻蔑地对他们说：“现在离开。”然后便懒洋洋地靠回王座，一副百无聊赖的样子。…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2061102860004098310)
+
+</details>
+
 <a id="x-2118187360525414673"></a>
 ### Thirty-second tsunami motorboat rescue in a coastal village
 
@@ -2550,6 +2734,25 @@ SCENE 1 (0–3 SECONDS):…
 ```
 
 [プロンプト全文を見る](prompts/animation.md#x-2125830511646081486)
+
+</details>
+
+<a id="x-2058146351326593219"></a>
+### Korean High School Classroom Action Fight Scene
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2058146351326593219&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2058146351326593219.jpg" width="260" alt="Korean High School Classroom Action Fight Scene" title="Korean High School Classroom Action Fight Scene"></a>
+
+[@iam_mian7](https://x.com/iam_mian7/status/2058146351326593219) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2058146351326593219&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Main Character:
+A beautiful Korean high school girl wearing a realistic Korean summer school uniform (하복). Natural skin texture with no beauty retouching. Hair becomes messy during combat, with expressive emotional acting. Facial proportions remain f…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2058146351326593219)
 
 </details>
 
@@ -2781,6 +2984,24 @@ Create a 21-second vertical 9:16 cinematic stop-motion animation. A tiny humanoi
 
 </details>
 
+<a id="x-2132132872106414101"></a>
+### Shipwrecked Giantess Island Rescue Film
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132132872106414101&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2132132872106414101.jpg" width="260" alt="Shipwrecked Giantess Island Rescue Film" title="Shipwrecked Giantess Island Rescue Film"></a>
+
+[@devgetsit](https://x.com/devgetsit/status/2132132872106414101) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132132872106414101&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Horizontal 16:9 video, 26 seconds, eight shots with hard cuts, a scene from a live-action adventure feature film shot on location on a remote tropical island. Shot on 35mm film with real lenses by a professional cinematographer: subtle film grain, na…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2132132872106414101)
+
+</details>
+
 <a id="x-2113908264387981758"></a>
 ### Secret cottage bond with a pink-skinned baby dragon
 
@@ -2796,6 +3017,26 @@ A cinematic dark-fantasy medieval scene inside a rustic stone cottage. A young w
 ```
 
 [プロンプト全文を見る](prompts/animation.md#x-2113908264387981758)
+
+</details>
+
+<a id="x-2130312395847238038"></a>
+### Magical Santa Perfume Christmas Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130312395847238038&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130312395847238038.jpg" width="260" alt="Magical Santa Perfume Christmas Commercial" title="Magical Santa Perfume Christmas Commercial"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2130312395847238038) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130312395847238038&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a spectacular 30-second Hollywood-quality Christmas commercial titled "SANTA'S MAGICAL CHRISTMAS SURPRISE" for AURORA ETERNAL CHRISTMAS luxury perfume.
+
+IMPORTANT: Follow the uploaded 3×4 storyboard exactly. Recreate all 12 panels in their ori…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2130312395847238038)
 
 </details>
 
@@ -2857,6 +3098,26 @@ A cinematic 3D anime action sequence featuring a blindfolded woman with long pas
 
 </details>
 
+<a id="x-2125206906918838398"></a>
+### Pocket Watch Miniature Civilization Time-Lapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125206906918838398&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125206906918838398.jpg" width="260" alt="Pocket Watch Miniature Civilization Time-Lapse" title="Pocket Watch Miniature Civilization Time-Lapse"></a>
+
+[@itxabdullaa](https://x.com/itxabdullaa/status/2125206906918838398) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125206906918838398&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+{
+  "type": "video_prompt",
+  "title": "THE CLOCKMAKER OF TIME",…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2125206906918838398)
+
+</details>
+
 <a id="x-2088848553863233935"></a>
 ### Hand-drawn comfort cooking: grilled chicken
 
@@ -2872,6 +3133,26 @@ A cozy Studio Ghibli-inspired cinematic cooking animation showing a delicious gr
 ```
 
 [プロンプト全文を見る](prompts/animation.md#x-2088848553863233935)
+
+</details>
+
+<a id="x-2061371826320933043"></a>
+### Cyberpunk Post-Apocalyptic 15s Action Sequence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061371826320933043&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2061371826320933043.jpg" width="260" alt="Cyberpunk Post-Apocalyptic 15s Action Sequence" title="Cyberpunk Post-Apocalyptic 15s Action Sequence"></a>
+
+[@iam_mian7](https://x.com/iam_mian7/status/2061371826320933043) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2061371826320933043&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+A high-octane 15-second cinematic action sequence featuring a stylish young Asian man with long, flowing silver-blue hair and sharp facial features, in a dark cyberpunk post-apocalyptic world.
+
+He is wearing a black leather jacket, tactical pants, an…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2061371826320933043)
 
 </details>
 
@@ -3098,6 +3379,24 @@ She wears the black-and-white tennis-inspired bodysuit, layered pearl n…
 
 </details>
 
+<a id="x-2080973878705434901"></a>
+### Amalfi Coast Luxury Diamond Necklace Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080973878705434901&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080973878705434901.jpg" width="260" alt="Amalfi Coast Luxury Diamond Necklace Commercial" title="Amalfi Coast Luxury Diamond Necklace Commercial"></a>
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2080973878705434901) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080973878705434901&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a 15-second hyper-realistic cinematic luxury jewelry commercial in 16:9, featuring an elegant East Asian woman with long, glossy platinum-blonde wavy hair styled in a classic 1950s pin-up look, flawless porcelain skin, soft glamorous makeup, r…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2080973878705434901)
+
+</details>
+
 <a id="x-2105619247393321169"></a>
 ### 2D Doodle Chef Makes Giant Popcorn Bowl
 
@@ -3320,6 +3619,44 @@ MAIN CHARACTER:…
 
 </details>
 
+<a id="x-2129802151841177818"></a>
+### Watercolor Sketchbook Fox Comes Alive
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129802151841177818&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2129802151841177818.jpg" width="260" alt="Watercolor Sketchbook Fox Comes Alive" title="Watercolor Sketchbook Fox Comes Alive"></a>
+
+[@AIwithkhan](https://x.com/AIwithkhan/status/2129802151841177818) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129802151841177818&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+One continuous magical shot, no cuts. A tiny adorable 2D ink-and-watercolor orange fox wearing a red scarf comes alive on a cream sketchbook page. A real hand with a watercolor brush paints everything, and every brushstroke instantly transforms into …
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2129802151841177818)
+
+</details>
+
+<a id="x-2106000754922184872"></a>
+### Y2K Pink Vanity Glam Editorial Magazine Reel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106000754922184872&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2106000754922184872.jpg" width="260" alt="Y2K Pink Vanity Glam Editorial Magazine Reel" title="Y2K Pink Vanity Glam Editorial Magazine Reel"></a>
+
+[@Caden_Flux](https://x.com/Caden_Flux/status/2106000754922184872) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2106000754922184872&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Use the provided character image as the strict identity and styling reference. Keep the exact same woman, face, hair, body proportions, makeup, outfit, and accessories throughout the entire video. Photorealistic live-action, not animation or 3D.
+
+0–3…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2106000754922184872)
+
+</details>
+
 <a id="x-2076979039747920309"></a>
 ### A 3D cartoon girl bakes cupcakes
 
@@ -3474,6 +3811,24 @@ BGMなし、セリフなし、字幕なし、文字なし、環境音あり。�
 
 </details>
 
+<a id="x-2129809291804819585"></a>
+### Seoul Street Ice Cream Prank Revenge
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129809291804819585&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2129809291804819585.jpg" width="260" alt="Seoul Street Ice Cream Prank Revenge" title="Seoul Street Ice Cream Prank Revenge"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2129809291804819585) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129809291804819585&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+A photorealistic Korean revenge-comedy scene on a busy Seoul street. A stylish young Korean woman in a white crop top and denim shorts walks happily, eating a soft-serve ice cream. A mischievous young man approaches from behind and suddenly pours wat…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2129809291804819585)
+
+</details>
+
 <a id="x-2076415711375970372"></a>
 ### Making a pressed-flower bookmark, anime ASMR
 
@@ -3529,6 +3884,24 @@ STYLE: Bright sunny desert highway surrounded by enormous red sandstone cliffs, 
 ```
 
 [プロンプト全文を見る](prompts/animation.md#x-2128342031504445454)
+
+</details>
+
+<a id="x-2130190595054608751"></a>
+### Watercolor Sketchbook Baby Penguin Adventure
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130190595054608751&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130190595054608751.jpg" width="260" alt="Watercolor Sketchbook Baby Penguin Adventure" title="Watercolor Sketchbook Baby Penguin Adventure"></a>
+
+[@AIwithSynthia](https://x.com/AIwithSynthia/status/2130190595054608751) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130190595054608751&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a magical watercolor storybook animation in one continuous shot, with no cuts. A tiny adorable baby penguin with fluffy black-and-white feathers, sparkling blue eyes, orange feet, and a red knitted scarf magically comes alive on a cream sketch…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2130190595054608751)
 
 </details>
 
@@ -3760,6 +4133,26 @@ Create an epic ultra-realistic 3D fantasy action movie set in an ancient Chinese
 
 </details>
 
+<a id="x-2131207404570509423"></a>
+### Baby Pink Dragon Countryside Baking Fantasy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131207404570509423&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2131207404570509423.jpg" width="260" alt="Baby Pink Dragon Countryside Baking Fantasy" title="Baby Pink Dragon Countryside Baking Fantasy"></a>
+
+[@AizaAi12](https://x.com/AizaAi12/status/2131207404570509423) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131207404570509423&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a magical, ultra-realistic 3D animated fantasy video featuring a cute baby pink dragon and a beautiful young woman baking together outdoors in a peaceful countryside setting.
+
+A beautiful young woman wearing a white blouse sits at a rustic woo…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2131207404570509423)
+
+</details>
+
 <a id="x-2088043186677542968"></a>
 ### 21:9 anamorphic desert-planet sci-fi trailer
 
@@ -3795,6 +4188,42 @@ A 15-second cinematic sci-fi epic movie-trailer montage on a vast desert planet,
 ```
 
 [プロンプト全文を見る](prompts/animation.md#x-2021635240985604526)
+
+</details>
+
+<a id="x-2121229090678313268"></a>
+### Golden-Hour Paris Streetwear Five-Scene Campaign
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121229090678313268&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121229090678313268.jpg" width="260" alt="Golden-Hour Paris Streetwear Five-Scene Campaign" title="Golden-Hour Paris Streetwear Five-Scene Campaign"></a>
+
+[@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi/status/2121229090678313268) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121229090678313268&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+A 15-second hyper-realistic cinematic fashion campaign video. European woman, fair glowing skin, sharp features, wavy blonde hair in sleek high ponytail, small dark rectangular sunglasses, pearl drop earring, oversized light blue black-red graphic st…
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2121229090678313268)
+
+</details>
+
+<a id="x-2130820388313571433"></a>
+### Wild Nature Three-Scene Landscape Timelapse
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130820388313571433&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130820388313571433.jpg" width="260" alt="Wild Nature Three-Scene Landscape Timelapse" title="Wild Nature Three-Scene Landscape Timelapse"></a>
+
+[@Alyssa4aicreate](https://x.com/Alyssa4aicreate/status/2130820388313571433) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130820388313571433&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+16:9, 8 seconds. Nature-documentary-grade, photoreal landscape timelapse: real camera, natural light, no CG game look, no oversaturated dreamy rendering, no subtitles, no readable text. Wild Western landscapes, fast-motion timelapse, three scenes in …
+```
+
+[プロンプト全文を見る](prompts/animation.md#x-2130820388313571433)
 
 </details>
 
@@ -4046,6 +4475,24 @@ Aspect Ratio: 16:9 (Landscape)…
 
 </details>
 
+<a id="x-2131685642929356895"></a>
+### Emotional Airport Farewell K-Drama Scene
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131685642929356895&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2131685642929356895.jpg" width="260" alt="Emotional Airport Farewell K-Drama Scene" title="Emotional Airport Farewell K-Drama Scene"></a>
+
+[@aniyaintel](https://x.com/aniyaintel/status/2131685642929356895) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2131685642929356895&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a strictly ultra-photorealistic emotional live-action drama featuring a beautiful young Korean woman who unexpectedly discovers that her boyfriend is leaving the country without telling her. Focus on heartbreak, realistic human emotions, subtl…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2131685642929356895)
+
+</details>
+
 <a id="x-2125519396420432258"></a>
 ### Fifteen-second rapid-fire sports commercial montage
 
@@ -4234,6 +4681,24 @@ Scene 1 (0–5 seconds):…
 
 </details>
 
+<a id="x-2080117119694602738"></a>
+### High-Energy Puffer Jacket Studio Fashion Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080117119694602738&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2080117119694602738.jpg" width="260" alt="High-Energy Puffer Jacket Studio Fashion Commercial" title="High-Energy Puffer Jacket Studio Fashion Commercial"></a>
+
+[@sophiaparkerr_](https://x.com/sophiaparkerr_/status/2080117119694602738) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2080117119694602738&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a 15-second high energy luxury fashion commercial  featuring a stylish young woman wearing a white, black, and red color block FILA puffer jacket with a high stand collar, front zipper, quilted padding, and iconic chest logo. Film inside a pre…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2080117119694602738)
+
+</details>
+
 <a id="x-2127273617645789496"></a>
 ### Post-Apocalyptic Rainy Street Mech Suit-Up
 
@@ -4359,6 +4824,26 @@ Create a 10-second ultra-realistic 4K video, 16:9 landscape, 60 FPS. A cute adul
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2113151262103621812)
+
+</details>
+
+<a id="x-2124736942377972169"></a>
+### Golden Hour Park Wedding Portrait Film
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124736942377972169&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124736942377972169.jpg" width="260" alt="Golden Hour Park Wedding Portrait Film" title="Golden Hour Park Wedding Portrait Film"></a>
+
+[@ZaraIrahh](https://x.com/ZaraIrahh/status/2124736942377972169) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124736942377972169&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+SEEDANCE 2.5 — 30 seconds, 16:9.
+
+<<image1 = woman; <<image2 = man. Lock and preserve both characters' facial identities, hairstyles, ages, skin tones, and body proportions.…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2124736942377972169)
 
 </details>
 
@@ -4509,6 +4994,24 @@ A highly realistic 12-second vertical UGC-style commercial filmed on a smartphon
 
 </details>
 
+<a id="x-2095038505046978886"></a>
+### Jeweled Spider Brooch Transforming Into Necklace
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095038505046978886&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2095038505046978886.jpg" width="260" alt="Jeweled Spider Brooch Transforming Into Necklace" title="Jeweled Spider Brooch Transforming Into Necklace"></a>
+
+[@juliaevee](https://x.com/juliaevee/status/2095038505046978886) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2095038505046978886&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Hyper-realistic cinematic video of a woman wearing a strapless royal blue dress. A large, ornate gold spider brooch—encrusted with emerald green and sapphire blue enamel and dazzling diamonds—begins crawling up her hand, wrist, and across her chest. …
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2095038505046978886)
+
+</details>
+
 <a id="x-2103788406392213575"></a>
 ### A mugshot-style fashion editorial
 
@@ -4546,6 +5049,26 @@ Creare 10-second ultra-realistic Douyin-style makeup transformation of the same 
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2108101531426083045)
+
+</details>
+
+<a id="x-2128748328028713215"></a>
+### Luxury Menswear Studio and Night Street Ad
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128748328028713215&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2128748328028713215.jpg" width="260" alt="Luxury Menswear Studio and Night Street Ad" title="Luxury Menswear Studio and Night Street Ad"></a>
+
+[@Creator_arti11](https://x.com/Creator_arti11/status/2128748328028713215) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2128748328028713215&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Short Video Prompt:
+
+A handsome young male fashion model wearing a premium black outfit, walking confidently in a cinematic dark studio, followed by stylish poses on a modern city street at night. Transition into warm indoor close-up shots showing hi…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2128748328028713215)
 
 </details>
 
@@ -4624,6 +5147,24 @@ Create a 27-second ultra-realistic cinematic beauty and skincare commercial in v
 
 </details>
 
+<a id="x-2121619116687593667"></a>
+### Luminous Blue Butterfly Couture Campaign
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121619116687593667&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121619116687593667.jpg" width="260" alt="Luminous Blue Butterfly Couture Campaign" title="Luminous Blue Butterfly Couture Campaign"></a>
+
+[@TaliaAariz](https://x.com/TaliaAariz/status/2121619116687593667) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121619116687593667&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a luxurious, cinematic fantasy fashion campaign inspired by an ethereal blue butterfly collection. A beautiful female model with long flowing hair walks gracefully through a futuristic midnight-blue runway, wearing an elegant translucent silve…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2121619116687593667)
+
+</details>
+
 <a id="x-2091393149805756450"></a>
 ### A serum ad on a dark mirror surface
 
@@ -4676,6 +5217,24 @@ A cinematic 3D product commercial for a luxury fragrance set against a sun-drenc
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2091760321866186908)
+
+</details>
+
+<a id="x-2064221412420948212"></a>
+### São Paulo Rooftop Night Stunt Jump UGC
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2064221412420948212&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2064221412420948212.jpg" width="260" alt="São Paulo Rooftop Night Stunt Jump UGC" title="São Paulo Rooftop Night Stunt Jump UGC"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2064221412420948212) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2064221412420948212&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+@ Img use attached photo as the main character, preserve exact face and identity throughout. Vertical 9:16 raw smartphone UGC footage, handheld, no stabilization, nighttime in São Paulo, Brazil, dense high-rise skyline with hundreds of lit apartment …
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2064221412420948212)
 
 </details>
 
@@ -4734,6 +5293,24 @@ Lo…
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2092087220207493341)
+
+</details>
+
+<a id="x-2130151487766761898"></a>
+### Midnight Tokyo MiniDV Street Influencer Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130151487766761898&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130151487766761898.jpg" width="260" alt="Midnight Tokyo MiniDV Street Influencer Vlog" title="Midnight Tokyo MiniDV Street Influencer Vlog"></a>
+
+[@hey_am_cherry](https://x.com/hey_am_cherry/status/2130151487766761898) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130151487766761898&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a highly realistic 30-second cinematic late-night Tokyo street vlog featuring a gorgeous adult European brunette lifestyle influencer in her mid-20s. She has long glossy dark-brown hair in a loose high ponytail, beautiful expressive eyes, glow…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2130151487766761898)
 
 </details>
 
@@ -5057,6 +5634,43 @@ Scene 1 — 0–5 sec | Wake Up…
 
 </details>
 
+<a id="x-2124722927023378763"></a>
+### Golden Autumn Street Fashion Model Showcase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124722927023378763&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2124722927023378763.jpg" width="260" alt="Golden Autumn Street Fashion Model Showcase" title="Golden Autumn Street Fashion Model Showcase"></a>
+
+[@Hassanlaurent](https://x.com/Hassanlaurent/status/2124722927023378763) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2124722927023378763&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a realistic, high-quality cinematic fashion model video in vertical 9:16 format.
+A beautiful young Asian woman with long dark brown hair stands on an elegant city sidewalk surrounded by golden autumn trees. She wears a stylish beige blazer, li…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2124722927023378763)
+
+</details>
+
+<a id="x-2132952589603860800"></a>
+### Snowy Railroad Crossing Tractor Rescue
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132952589603860800&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2132952589603860800.jpg" width="260" alt="Snowy Railroad Crossing Tractor Rescue" title="Snowy Railroad Crossing Tractor Rescue"></a>
+
+[@axnatuh](https://x.com/axnatuh/status/2132952589603860800) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132952589603860800&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Vertical 9:16 high fixed camera above a snowy rural railroad crossing on an overcast winter day, 11 seconds. A beige pickup truck with steam pouring from the hood is stalled on the crossing towing a metal horse trailer, a brown horse looks out of the…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2132952589603860800)
+
+</details>
+
 <a id="x-2089169790237814791"></a>
 ### 4D cinema screen dragon fire bursting into crowd
 
@@ -5150,6 +5764,24 @@ Generated video: premium UGC-style bitbyte ad showing a young professional takin
 
 </details>
 
+<a id="x-2116387165341110470"></a>
+### Underground Garage Motorsport Perfume Commercial
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116387165341110470&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2116387165341110470.jpg" width="260" alt="Underground Garage Motorsport Perfume Commercial" title="Underground Garage Motorsport Perfume Commercial"></a>
+
+[@AIwithMinal](https://x.com/AIwithMinal/status/2116387165341110470) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2116387165341110470&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create an ultra-realistic, cinematic luxury motorsport fashion commercial featuring a beautiful young woman wearing a premium white, black, and red racing suit with professional racing boots and gloves. She confidently walks through a dramatic underg…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2116387165341110470)
+
+</details>
+
 <a id="x-2124834716192747660"></a>
 ### Miniature Two-Story Luxury Mansion DIY Timelapse
 
@@ -5165,6 +5797,26 @@ Watch a stunning miniature two-story luxury mansion come to life through realist
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2124834716192747660)
+
+</details>
+
+<a id="x-2130518312232931400"></a>
+### Futuristic Dark Showroom Leather Backpack Ad
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130518312232931400&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130518312232931400.jpg" width="260" alt="Futuristic Dark Showroom Leather Backpack Ad" title="Futuristic Dark Showroom Leather Backpack Ad"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2130518312232931400) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130518312232931400&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a cinematic luxury fashion commercial featuring a premium burgundy leather backpack with black front pockets and elegant silver zippers. Set the scene inside a futuristic dark luxury showroom with subtle burgundy LED lighting.
+
+Start with a bl…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2130518312232931400)
 
 </details>
 
@@ -5222,6 +5874,24 @@ A late-night, intimate vlog montage shot with a wide-angle lens in a dimly lit k
 
 </details>
 
+<a id="x-2121808985217266135"></a>
+### Crocodile Leather Luxury Handbag Trio Showcase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121808985217266135&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121808985217266135.jpg" width="260" alt="Crocodile Leather Luxury Handbag Trio Showcase" title="Crocodile Leather Luxury Handbag Trio Showcase"></a>
+
+[@AIwithRubii](https://x.com/AIwithRubii/status/2121808985217266135) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121808985217266135&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a high-end luxury handbag commercial for a premium fashion brand. A sophisticated female model with slicked-back dark hair wears an elegant dark burgundy leather outfit, showcasing a collection of crocodile-textured leather handbags in burgund…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2121808985217266135)
+
+</details>
+
 <a id="x-2081218658618188267"></a>
 ### Retro VHS-style treadmill cardio vlog in an indoor gym
 
@@ -5257,6 +5927,26 @@ Create a cinematic luxury perfume commercial featuring a sophisticated black rib
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2123825895358279903)
+
+</details>
+
+<a id="x-2130848341428998239"></a>
+### Japanese Classroom Surprise Baseball Comedy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130848341428998239&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2130848341428998239.jpg" width="260" alt="Japanese Classroom Surprise Baseball Comedy" title="Japanese Classroom Surprise Baseball Comedy"></a>
+
+[@AizaAi12](https://x.com/AizaAi12/status/2130848341428998239) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2130848341428998239&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a realistic, cinematic school-life video set in a beautiful Japanese-style classroom during daylight.
+ A young female student with long dark hair sits at her desk near a large classroom window, quietly studying and writing in her notebook.
+…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2130848341428998239)
 
 </details>
 
@@ -5297,6 +5987,24 @@ Seedance 2.0 Mini｜《三十年阳寿》
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#x-2117152909758730271)
+
+</details>
+
+<a id="x-2132605451040891241"></a>
+### Airport Baggage Claim Suitcase Stowaway Footage
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132605451040891241&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2132605451040891241.jpg" width="260" alt="Airport Baggage Claim Suitcase Stowaway Footage" title="Airport Baggage Claim Suitcase Stowaway Footage"></a>
+
+[@TheMidCrown](https://x.com/TheMidCrown/status/2132605451040891241) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132605451040891241&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Vertical 9:16 handheld phone footage, 24 seconds, busy airport baggage claim with a curved black conveyor belt, bright ceiling lights and departure screens overhead, travelers crowded along the belt with their phones up. A heavy black hard-shell suit…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2132605451040891241)
 
 </details>
 
@@ -5378,6 +6086,46 @@ Seedance 2.0 Mini｜《今日放假》
 
 </details>
 
+<a id="x-2125852522367823926"></a>
+### Red Hooded Dress and Floating Gold Spheres
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125852522367823926&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125852522367823926.jpg" width="260" alt="Red Hooded Dress and Floating Gold Spheres" title="Red Hooded Dress and Floating Gold Spheres"></a>
+
+[@CodesWithAli](https://x.com/CodesWithAli/status/2125852522367823926) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125852522367823926&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a 15-second ultra-realistic cinematic fashion film.
+
+A beautiful young woman wearing an elegant flowing deep-red hooded dress walks slowly through a luxurious modern architectural hallway with tall glass windows and dramatic natural lighting. …
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2125852522367823926)
+
+</details>
+
+<a id="x-2132659909326155878"></a>
+### Rainy Street Red Umbrella Korean School Drama
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132659909326155878&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2132659909326155878.jpg" width="260" alt="Rainy Street Red Umbrella Korean School Drama" title="Rainy Street Red Umbrella Korean School Drama"></a>
+
+[@AizaAi12](https://x.com/AizaAi12/status/2132659909326155878) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132659909326155878&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Create a cinematic, ultra-realistic Korean school drama scene featuring a beautiful young Korean woman with long dark hair, wearing a stylish black off-shoulder top, grey knitted arm warmers, a black pleated mini skirt, and carrying a red handbag.
+
+T…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2132659909326155878)
+
+</details>
+
 <a id="x-2087723707443843262"></a>
 ### Silent orbiting-light emotional kitchen monologue
 
@@ -5416,6 +6164,24 @@ Seedance 2.0 Mini｜《再认识一次》
 
 </details>
 
+<a id="x-2132976754486837716"></a>
+### Rooftop Futuristic Flying Car Liftoff POV
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132976754486837716&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2132976754486837716.jpg" width="260" alt="Rooftop Futuristic Flying Car Liftoff POV" title="Rooftop Futuristic Flying Car Liftoff POV"></a>
+
+[@TheMidCrown](https://x.com/TheMidCrown/status/2132976754486837716) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2132976754486837716&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Vertical 9:16 handheld phone footage, 30 seconds, sunny morning on a concrete rooftop with a huge hazy city skyline of skyscrapers behind it. In the foreground a film crew in dark clothes films the scene with phones held up and a cinema camera on a t…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2132976754486837716)
+
+</details>
+
 <a id="x-2089899904252747793"></a>
 ### Goggled pillion dog rocket &amp; minigun chase
 
@@ -5451,6 +6217,24 @@ The camera stays locked to the speeding motorcycle for the whole fifteen seconds
 ```
 
 [プロンプト全文を見る](prompts/ads-fashion.md#bytedance-red-dunes-boots)
+
+</details>
+
+<a id="x-2086097705340964918"></a>
+### Minimal Concrete Studio Garment Product Showcase
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2086097705340964918&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2086097705340964918.jpg" width="260" alt="Minimal Concrete Studio Garment Product Showcase" title="Minimal Concrete Studio Garment Product Showcase"></a>
+
+[@insmind_com](https://x.com/insmind_com/status/2086097705340964918) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2086097705340964918&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Use the uploaded product image as the main reference. Keep the same garment, logo, colors, shape, proportions, fabric, and visible details throughout. Do not change the product or add extra clothing. Start with a close-up fabric reveal, then show the…
+```
+
+[プロンプト全文を見る](prompts/ads-fashion.md#x-2086097705340964918)
 
 </details>
 
@@ -6624,6 +7408,24 @@ PART 1…
 
 </details>
 
+<a id="x-2129953905542881622"></a>
+### Snowy Summit Capricorn Guardian Fantasy
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129953905542881622&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2129953905542881622.jpg" width="260" alt="Snowy Summit Capricorn Guardian Fantasy" title="Snowy Summit Capricorn Guardian Fantasy"></a>
+
+[@codewithhajra](https://x.com/codewithhajra/status/2129953905542881622) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2129953905542881622&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Use as the exact facial reference. Preserve her identity and natural facial features in every shot. Stable face throughout. No beautification, no deformation, no de-aging, no stylization. WARDROBE (by description): A sleek, skin-tight black jumpsuit,…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2129953905542881622)
+
+</details>
+
 <a id="x-2112049724396310833"></a>
 ### 2003 Korean MiniDV Blind-Date Prep Vlog
 
@@ -6762,6 +7564,106 @@ Feature the sam…
 
 </details>
 
+<a id="x-2125167395849568292"></a>
+### 10-Shot Japan Cinematic Travel Vlog
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125167395849568292&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125167395849568292.jpg" width="260" alt="10-Shot Japan Cinematic Travel Vlog" title="10-Shot Japan Cinematic Travel Vlog"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2125167395849568292) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125167395849568292&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+JAPAN CINEMATIC TRAVEL VLOG | 30 sec | 16:9
+
+Create a photorealistic live-action travel film with Japanese scenery, authentic locations, natural movement and light. Keep @image1 identical: exact face, hair, beard, skin tone and proportions; olive jac…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2125167395849568292)
+
+</details>
+
+<a id="x-2121972843881881841"></a>
+### Misty Pavilion Silver vs. Gold Sword Duel
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121972843881881841&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121972843881881841.jpg" width="260" alt="Misty Pavilion Silver vs. Gold Sword Duel" title="Misty Pavilion Silver vs. Gold Sword Duel"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2121972843881881841) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121972843881881841&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+MIRROR WATER VS. LUNAR ECLIPSE
+
+SEEDANCE 2.5 | 30 SECONDS | 16:9…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2121972843881881841)
+
+</details>
+
+<a id="x-2125536475467120854"></a>
+### Shibuya Shadow Monster Katana Battle
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125536475467120854&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125536475467120854.jpg" width="260" alt="Shibuya Shadow Monster Katana Battle" title="Shibuya Shadow Monster Katana Battle"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2125536475467120854) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125536475467120854&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+SEEDANCE 2.5 PRO — EXACTLY 10 SECONDS — 16:9 — 24 FPS — 4K UHD
+
+STYLE: Ultra-photorealistic live-action Hollywood AAA blockbuster, dark fantasy, extreme realism, premium cinematography, world-class fight choreography, realistic physics and cinematic …
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2125536475467120854)
+
+</details>
+
+<a id="x-2122201520599122207"></a>
+### Early-2000s DV Camcorder Terrace Yoga
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122201520599122207&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122201520599122207.jpg" width="260" alt="Early-2000s DV Camcorder Terrace Yoga" title="Early-2000s DV Camcorder Terrace Yoga"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2122201520599122207) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122201520599122207&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+Preserve image’s exact identity, face, hairstyle, skin tone, body proportions, and reference outfit throughout. Authentic early-2000s Southeast Asian/Korean home-video atmosphere.
+
+Location: Simple residential house terrace with concrete steps, worn …
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2122201520599122207)
+
+</details>
+
+<a id="x-2123060264694132917"></a>
+### Luxury Hotel Lobby Assassin Fight Sequence
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123060264694132917&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2123060264694132917.jpg" width="260" alt="Luxury Hotel Lobby Assassin Fight Sequence" title="Luxury Hotel Lobby Assassin Fight Sequence"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2123060264694132917) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2123060264694132917&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+THE LAST ASSASSIN — CINEMATIC ACTION
+
+ENGINE DIRECTIVE:…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2123060264694132917)
+
+</details>
+
 <a id="x-2125121857737388449"></a>
 ### Korean Cinema Multiplex Zombie Outbreak Horror
 
@@ -6779,6 +7681,44 @@ Create an exactly 30-second ultra-photorealistic live-action Korean zombie-horro
 ```
 
 [プロンプト全文を見る](prompts/camera-effects.md#x-2125121857737388449)
+
+</details>
+
+<a id="x-2125463931384909872"></a>
+### Convertible Countryside Drive with Baby Alpaca
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125463931384909872&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2125463931384909872.jpg" width="260" alt="Convertible Countryside Drive with Baby Alpaca" title="Convertible Countryside Drive with Baby Alpaca"></a>
+
+[@doctorwasif](https://x.com/doctorwasif/status/2125463931384909872) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2125463931384909872&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+A young woman (Image 1 for exact face and hair) sits low in the driver's seat of a pastel-blue open-top convertible parked outside a rustic countryside farmhouse, cradling a fluffy cream-colored baby alpaca. She lifts it toward the camera, smiles aff…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2125463931384909872)
+
+</details>
+
+<a id="x-2121182211361619988"></a>
+### Golden Gate Bridge Collapse Motorcycle Jump
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121182211361619988&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2121182211361619988.jpg" width="260" alt="Golden Gate Bridge Collapse Motorcycle Jump" title="Golden Gate Bridge Collapse Motorcycle Jump"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2121182211361619988) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2121182211361619988&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+THE LAST RIDE — GOLDEN GATE COLLAPSE
+
+SEEDANCE 2.5 | EXACTLY 30 SECONDS | 16:9 | PHOTOREALISTIC HOLLYWOOD ACTION…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2121182211361619988)
 
 </details>
 
@@ -6817,6 +7757,26 @@ Style: Photorealistic, cinematic nighttime street photography.…
 ```
 
 [プロンプト全文を見る](prompts/camera-effects.md#x-2123258038459273373)
+
+</details>
+
+<a id="x-2122266663987155105"></a>
+### 10-Shot New York City Travel Documentary
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122266663987155105&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2122266663987155105.jpg" width="260" alt="10-Shot New York City Travel Documentary" title="10-Shot New York City Travel Documentary"></a>
+
+[@Xaroon_x](https://x.com/Xaroon_x/status/2122266663987155105) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2122266663987155105&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+EXACT 30 SECONDS
+
+Aspect Ratio: 16:9…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2122266663987155105)
 
 </details>
 
@@ -7095,6 +8055,24 @@ Ultra-cinematic FPV drone flight through New York City during golden hour, hyper
 ```
 
 [プロンプト全文を見る](prompts/camera-effects.md#x-2081427105435255093)
+
+</details>
+
+<a id="x-2097285583643279669"></a>
+### Vintage European Garden Bridal Couture Runway
+
+<a href="https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097285583643279669&amp;utm_source=github&amp;utm_medium=awesome_repo&amp;utm_campaign=seedance2"><img src="previews/x-2097285583643279669.jpg" width="260" alt="Vintage European Garden Bridal Couture Runway" title="Vintage European Garden Bridal Couture Runway"></a>
+
+[@itslilyta](https://x.com/itslilyta/status/2097285583643279669) · **[Freebeat で試す →](https://freebeat.ai/seedance-ai-video-generator?prompt_id=x-2097285583643279669&utm_source=github&utm_medium=awesome_repo&utm_campaign=seedance2)**
+
+<details>
+<summary>プロンプト</summary>
+
+```text
+cinematic luxury bridal fashion runway film, set on an enchanting outdoor garden runway inspired by vintage European cottagecore aesthetics. The entire runway is surrounded by lush greenery, blooming white and pastel flowers, wildflowers, climbing ro…
+```
+
+[プロンプト全文を見る](prompts/camera-effects.md#x-2097285583643279669)
 
 </details>
 
